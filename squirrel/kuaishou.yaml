@@ -5,34 +5,34 @@ patch:
   "preset_color_schemes/pinshuo_kuaishou_light":
     name: "拼说快手浅色 / Pinshuo Kuaishou Light"
     author: "Pinshuo-org"
-    text_color: 0x121724
-    back_color: 0xf3f6fc
-    border_color: 0xcbced5
-    hilited_text_color: 0x121724
-    hilited_back_color: 0xcbd9fd
-    candidate_text_color: 0x121724
-    candidate_back_color: 0xf3f6fc
-    hilited_candidate_text_color: 0x121724
-    hilited_candidate_back_color: 0xcbd9fd
-    comment_text_color: 0x656971
-    hilited_comment_text_color: 0x495165
-    label_color: 0x053acc
-    hilited_candidate_label_color: 0x121724
+    text_color: 0x141624
+    back_color: 0xf3f5fc
+    border_color: 0xcbcdd5
+    hilited_text_color: 0x141624
+    hilited_back_color: 0xcfd5fd
+    candidate_text_color: 0x141624
+    candidate_back_color: 0xf3f5fc
+    hilited_candidate_text_color: 0x141624
+    hilited_candidate_back_color: 0xcfd5fd
+    comment_text_color: 0x666871
+    hilited_comment_text_color: 0x4c4f65
+    label_color: 0x172fcc
+    hilited_candidate_label_color: 0x141624
   "preset_color_schemes/pinshuo_kuaishou_dark":
     name: "拼说快手深色 / Pinshuo Kuaishou Dark"
     author: "Pinshuo-org"
-    text_color: 0xe4e9f2
-    back_color: 0x12151c
-    border_color: 0x383b43
-    hilited_text_color: 0xe4e9f2
-    hilited_back_color: 0x1b2a52
-    candidate_text_color: 0xe4e9f2
-    candidate_back_color: 0x12151c
-    hilited_candidate_text_color: 0xe4e9f2
-    hilited_candidate_back_color: 0x1b2a52
-    comment_text_color: 0x868a92
-    hilited_comment_text_color: 0xa8b0c2
-    label_color: 0x386eff
-    hilited_candidate_label_color: 0xe4e9f2
+    text_color: 0xe6e8f2
+    back_color: 0x13141c
+    border_color: 0x393a43
+    hilited_text_color: 0xe6e8f2
+    hilited_back_color: 0x1c2552
+    candidate_text_color: 0xe6e8f2
+    candidate_back_color: 0x13141c
+    hilited_candidate_text_color: 0xe6e8f2
+    hilited_candidate_back_color: 0x1c2552
+    comment_text_color: 0x878992
+    hilited_comment_text_color: 0xa9aec2
+    label_color: 0x385cff
+    hilited_candidate_label_color: 0xe6e8f2
   style/color_scheme: pinshuo_kuaishou_light
   style/color_scheme_dark: pinshuo_kuaishou_dark

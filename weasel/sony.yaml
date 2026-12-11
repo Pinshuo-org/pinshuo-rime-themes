@@ -5,31 +5,31 @@ patch:
   "preset_color_schemes/pinshuo_sony_light":
     name: "拼说索尼浅色 / Pinshuo Sony Light"
     author: "Pinshuo-org"
-    text_color: 0x241b15
-    back_color: 0xfbf7f4
-    border_color: 0xd4cfcc
-    hilited_text_color: 0x241b15
-    hilited_back_color: 0xf3e0cb
-    candidate_text_color: 0x241b15
-    candidate_back_color: 0xfbf7f4
-    hilited_candidate_text_color: 0x241b15
-    hilited_candidate_back_color: 0xf3e0cb
-    comment_text_color: 0x716b67
-    hilited_comment_text_color: 0x62564b
-    label_color: 0xcd6f00
+    text_color: 0x201b18
+    back_color: 0xf7f5f4
+    border_color: 0xd0cecc
+    hilited_text_color: 0x201b18
+    hilited_back_color: 0xdbd7d5
+    candidate_text_color: 0x201b18
+    candidate_back_color: 0xf7f5f4
+    hilited_candidate_text_color: 0x201b18
+    hilited_candidate_back_color: 0xdbd7d5
+    comment_text_color: 0x6d6a69
+    hilited_comment_text_color: 0x585351
+    label_color: 0x52463e
   "preset_color_schemes/pinshuo_sony_dark":
     name: "拼说索尼深色 / Pinshuo Sony Dark"
     author: "Pinshuo-org"
-    text_color: 0xf5eee8
-    back_color: 0x1f1814
-    border_color: 0x463f3a
-    hilited_text_color: 0xf5eee8
-    hilited_back_color: 0x4f361d
-    candidate_text_color: 0xf5eee8
-    candidate_back_color: 0x1f1814
-    hilited_candidate_text_color: 0xf5eee8
-    hilited_candidate_back_color: 0x4f361d
-    comment_text_color: 0x958e89
-    hilited_comment_text_color: 0xc3b7ab
-    label_color: 0xe8953b
+    text_color: 0xf2eeec
+    back_color: 0x1a1614
+    border_color: 0x413d3b
+    hilited_text_color: 0xf2eeec
+    hilited_back_color: 0x3f3834
+    candidate_text_color: 0xf2eeec
+    candidate_back_color: 0x1a1614
+    hilited_candidate_text_color: 0xf2eeec
+    hilited_candidate_back_color: 0x3f3834
+    comment_text_color: 0x918d8b
+    hilited_comment_text_color: 0xbcb7b5
+    label_color: 0xb4a59a
   style/color_scheme: pinshuo_sony_light  # 想用深色,改成 pinshuo_sony_dark

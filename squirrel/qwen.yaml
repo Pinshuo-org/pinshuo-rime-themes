@@ -5,34 +5,34 @@ patch:
   "preset_color_schemes/pinshuo_qwen_light":
     name: "拼说通义千问浅色 / Pinshuo Qwen Light"
     author: "Pinshuo-org"
-    text_color: 0x2b191b
-    back_color: 0xfcf5f6
-    border_color: 0xd6cdcf
-    hilited_text_color: 0x2b191b
-    hilited_back_color: 0xf9dbdd
-    candidate_text_color: 0x2b191b
-    candidate_back_color: 0xfcf5f6
-    hilited_candidate_text_color: 0x2b191b
-    hilited_candidate_back_color: 0xf9dbdd
+    text_color: 0x2b181c
+    back_color: 0xfcf4f6
+    border_color: 0xd6cccf
+    hilited_text_color: 0x2b181c
+    hilited_back_color: 0xfdd8e1
+    candidate_text_color: 0x2b181c
+    candidate_back_color: 0xfcf4f6
+    hilited_candidate_text_color: 0x2b181c
+    hilited_candidate_back_color: 0xfdd8e1
     comment_text_color: 0x74696b
-    hilited_comment_text_color: 0x695355
-    label_color: 0xe1575c
-    hilited_candidate_label_color: 0x2b191b
+    hilited_comment_text_color: 0x6a5157
+    label_color: 0xf24976
+    hilited_candidate_label_color: 0x2b181c
   "preset_color_schemes/pinshuo_qwen_dark":
     name: "拼说通义千问深色 / Pinshuo Qwen Dark"
     author: "Pinshuo-org"
-    text_color: 0xf8eaed
-    back_color: 0x241618
-    border_color: 0x4a3c3e
-    hilited_text_color: 0xf8eaed
-    hilited_back_color: 0x572f32
-    candidate_text_color: 0xf8eaed
-    candidate_back_color: 0x241618
-    hilited_candidate_text_color: 0xf8eaed
-    hilited_candidate_back_color: 0x572f32
-    comment_text_color: 0x998b8d
-    hilited_comment_text_color: 0xc8b2b5
-    label_color: 0xf78085
-    hilited_candidate_label_color: 0xf8eaed
+    text_color: 0xf8eaee
+    back_color: 0x241518
+    border_color: 0x4a3b3f
+    hilited_text_color: 0xf8eaee
+    hilited_back_color: 0x592d38
+    candidate_text_color: 0xf8eaee
+    candidate_back_color: 0x241518
+    hilited_candidate_text_color: 0xf8eaee
+    hilited_candidate_back_color: 0x592d38
+    comment_text_color: 0x998a8e
+    hilited_comment_text_color: 0xc8b1b7
+    label_color: 0xff789c
+    hilited_candidate_label_color: 0xf8eaee
   style/color_scheme: pinshuo_qwen_light
   style/color_scheme_dark: pinshuo_qwen_dark

@@ -5,31 +5,31 @@ patch:
   "preset_color_schemes/pinshuo_tesla_light":
     name: "拼说特斯拉浅色 / Pinshuo Tesla Light"
     author: "Pinshuo-org"
-    text_color: 0x19181e
-    back_color: 0xf5f5fb
-    border_color: 0xcdcdd3
-    hilited_text_color: 0x19181e
-    hilited_back_color: 0xd2d1f8
-    candidate_text_color: 0x19181e
-    candidate_back_color: 0xf5f5fb
-    hilited_candidate_text_color: 0x19181e
-    hilited_candidate_back_color: 0xd2d1f8
-    comment_text_color: 0x69696e
-    hilited_comment_text_color: 0x504f5f
-    label_color: 0x231ed1
+    text_color: 0x221d1a
+    back_color: 0xf6f3f1
+    border_color: 0xd0ccca
+    hilited_text_color: 0x221d1a
+    hilited_back_color: 0xd6ceef
+    candidate_text_color: 0x221d1a
+    candidate_back_color: 0xf6f3f1
+    hilited_candidate_text_color: 0x221d1a
+    hilited_candidate_back_color: 0xd6ceef
+    comment_text_color: 0x6e6b68
+    hilited_comment_text_color: 0x58525a
+    label_color: 0x3418d8
   "preset_color_schemes/pinshuo_tesla_dark":
     name: "拼说特斯拉深色 / Pinshuo Tesla Dark"
     author: "Pinshuo-org"
-    text_color: 0xededf1
-    back_color: 0x171516
-    border_color: 0x3e3c3d
-    hilited_text_color: 0xededf1
-    hilited_back_color: 0x23204b
-    candidate_text_color: 0xededf1
-    candidate_back_color: 0x171516
-    hilited_candidate_text_color: 0xededf1
-    hilited_candidate_back_color: 0x23204b
-    comment_text_color: 0x8d8c8e
-    hilited_comment_text_color: 0xb0b0bf
-    label_color: 0x4a44f2
+    text_color: 0xf4f1f0
+    back_color: 0x1f1a18
+    border_color: 0x45413f
+    hilited_text_color: 0xf4f1f0
+    hilited_back_color: 0x2a244c
+    candidate_text_color: 0xf4f1f0
+    candidate_back_color: 0x1f1a18
+    hilited_candidate_text_color: 0xf4f1f0
+    hilited_candidate_back_color: 0x2a244c
+    comment_text_color: 0x94908f
+    hilited_comment_text_color: 0xb7b4bf
+    label_color: 0x4d44f0
   style/color_scheme: pinshuo_tesla_light  # 想用深色,改成 pinshuo_tesla_dark

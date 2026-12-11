@@ -6,10 +6,10 @@ author: Pinshuo-org
 license: Apache-2.0
 # 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
 dark:
-  surface: "#14181f"
-  text: "#e8eef5"
-  accent: "#3b95e8"
+  surface: "#14161a"
+  text: "#eceef2"
+  accent: "#9aa5b4"
 light:
-  surface: "#f4f7fb"
-  text: "#151b24"
-  accent: "#006fcd"
+  surface: "#f4f5f7"
+  text: "#181b20"
+  accent: "#3e4652"

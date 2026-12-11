@@ -5,31 +5,31 @@ patch:
   "preset_color_schemes/pinshuo_nio_light":
     name: "拼说蔚来浅色 / Pinshuo NIO Light"
     author: "Pinshuo-org"
-    text_color: 0x212013
-    back_color: 0xfafaf2
-    border_color: 0xd3d3ca
-    hilited_text_color: 0x212013
-    hilited_back_color: 0xf0f0c9
-    candidate_text_color: 0x212013
-    candidate_back_color: 0xfafaf2
-    hilited_candidate_text_color: 0x212013
-    hilited_candidate_back_color: 0xf0f0c9
-    comment_text_color: 0x6f6f65
-    hilited_comment_text_color: 0x5f5e4a
-    label_color: 0x7c7c00
+    text_color: 0x241e13
+    back_color: 0xfbf8f2
+    border_color: 0xd4d1ca
+    hilited_text_color: 0x241e13
+    hilited_back_color: 0xf2eac9
+    candidate_text_color: 0x241e13
+    candidate_back_color: 0xfbf8f2
+    hilited_candidate_text_color: 0x241e13
+    hilited_candidate_back_color: 0xf2eac9
+    comment_text_color: 0x716d65
+    hilited_comment_text_color: 0x625b4a
+    label_color: 0x937a00
   "preset_color_schemes/pinshuo_nio_dark":
     name: "拼说蔚来深色 / Pinshuo NIO Dark"
     author: "Pinshuo-org"
-    text_color: 0xf2f1e7
-    back_color: 0x1b1a13
-    border_color: 0x424139
-    hilited_text_color: 0xf2f1e7
-    hilited_back_color: 0x494818
-    candidate_text_color: 0xf2f1e7
-    candidate_back_color: 0x1b1a13
-    hilited_candidate_text_color: 0xf2f1e7
-    hilited_candidate_back_color: 0x494818
-    comment_text_color: 0x919088
-    hilited_comment_text_color: 0xbfbea9
-    label_color: 0xd9d926
+    text_color: 0xf5f0e7
+    back_color: 0x221811
+    border_color: 0x483f38
+    hilited_text_color: 0xf5f0e7
+    hilited_back_color: 0x514217
+    candidate_text_color: 0xf5f0e7
+    candidate_back_color: 0x221811
+    hilited_candidate_text_color: 0xf5f0e7
+    hilited_candidate_back_color: 0x514217
+    comment_text_color: 0x968f87
+    hilited_comment_text_color: 0xc4bca9
+    label_color: 0xe6c729
   style/color_scheme: pinshuo_nio_light  # 想用深色,改成 pinshuo_nio_dark

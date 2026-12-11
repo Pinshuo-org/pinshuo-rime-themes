@@ -9,14 +9,14 @@ patch:
     back_color: 0xf8f6fc
     border_color: 0xd1ced5
     hilited_text_color: 0x1d1626
-    hilited_back_color: 0xe0d4f7
+    hilited_back_color: 0xe2d3f6
     candidate_text_color: 0x1d1626
     candidate_back_color: 0xf8f6fc
     hilited_candidate_text_color: 0x1d1626
-    hilited_candidate_back_color: 0xe0d4f7
+    hilited_candidate_back_color: 0xe2d3f6
     comment_text_color: 0x6c6872
-    hilited_comment_text_color: 0x584f65
-    label_color: 0x612bcb
+    hilited_comment_text_color: 0x584f64
+    label_color: 0x7027cb
     hilited_candidate_label_color: 0x1d1626
   "preset_color_schemes/pinshuo_instagram_dark":
     name: "拼说Instagram深色 / Pinshuo Instagram Dark"
@@ -25,14 +25,14 @@ patch:
     back_color: 0x171316
     border_color: 0x3e3a3e
     hilited_text_color: 0xeee9f3
-    hilited_back_color: 0x34254c
+    hilited_back_color: 0x37234a
     candidate_text_color: 0xeee9f3
     candidate_back_color: 0x171316
     hilited_candidate_text_color: 0xeee9f3
-    hilited_candidate_back_color: 0x34254c
+    hilited_candidate_back_color: 0x37234a
     comment_text_color: 0x8d8990
-    hilited_comment_text_color: 0xb6aec1
-    label_color: 0x9060f5
+    hilited_comment_text_color: 0xb7aec0
+    label_color: 0x9c56f0
     hilited_candidate_label_color: 0xeee9f3
   style/color_scheme: pinshuo_instagram_light
   style/color_scheme_dark: pinshuo_instagram_dark

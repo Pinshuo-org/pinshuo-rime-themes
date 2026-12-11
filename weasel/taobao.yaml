@@ -5,17 +5,17 @@ patch:
   "preset_color_schemes/pinshuo_taobao_light":
     name: "拼说淘宝浅色 / Pinshuo Taobao Light"
     author: "Pinshuo-org"
-    text_color: 0x121926
-    back_color: 0xf2f6fc
-    border_color: 0xcaced5
-    hilited_text_color: 0x121926
-    hilited_back_color: 0xc9dafd
-    candidate_text_color: 0x121926
-    candidate_back_color: 0xf2f6fc
-    hilited_candidate_text_color: 0x121926
-    hilited_candidate_back_color: 0xc9dafd
-    comment_text_color: 0x656a72
-    hilited_comment_text_color: 0x495366
+    text_color: 0x101826
+    back_color: 0xeef5fd
+    border_color: 0xc6cdd6
+    hilited_text_color: 0x101826
+    hilited_back_color: 0xc6d9fd
+    candidate_text_color: 0x101826
+    candidate_back_color: 0xeef5fd
+    hilited_candidate_text_color: 0x101826
+    hilited_candidate_back_color: 0xc6d9fd
+    comment_text_color: 0x636973
+    hilited_comment_text_color: 0x465267
     label_color: 0x003cbf
   "preset_color_schemes/pinshuo_taobao_dark":
     name: "拼说淘宝深色 / Pinshuo Taobao Dark"
@@ -31,5 +31,5 @@ patch:
     hilited_candidate_back_color: 0x1b2c52
     comment_text_color: 0x888c92
     hilited_comment_text_color: 0xaab2c3
-    label_color: 0x3373ff
+    label_color: 0x3372ff
   style/color_scheme: pinshuo_taobao_light  # 想用深色,改成 pinshuo_taobao_dark

@@ -5,34 +5,34 @@ patch:
   "preset_color_schemes/pinshuo_dingtalk_light":
     name: "拼说钉钉浅色 / Pinshuo DingTalk Light"
     author: "Pinshuo-org"
-    text_color: 0x291d13
-    back_color: 0xfcf8f3
-    border_color: 0xd6d1cb
-    hilited_text_color: 0x291d13
-    hilited_back_color: 0xfde5ca
-    candidate_text_color: 0x291d13
-    candidate_back_color: 0xfcf8f3
-    hilited_candidate_text_color: 0x291d13
-    hilited_candidate_back_color: 0xfde5ca
+    text_color: 0x2b1d14
+    back_color: 0xfcf6f3
+    border_color: 0xd6cfcb
+    hilited_text_color: 0x2b1d14
+    hilited_back_color: 0xf8dfca
+    candidate_text_color: 0x2b1d14
+    candidate_back_color: 0xfcf6f3
+    hilited_candidate_text_color: 0x2b1d14
+    hilited_candidate_back_color: 0xf8dfca
     comment_text_color: 0x746c66
-    hilited_comment_text_color: 0x68594a
-    label_color: 0xcc6e00
-    hilited_candidate_label_color: 0x291d13
+    hilited_comment_text_color: 0x69574b
+    label_color: 0xdb6800
+    hilited_candidate_label_color: 0x2b1d14
   "preset_color_schemes/pinshuo_dingtalk_dark":
     name: "拼说钉钉深色 / Pinshuo DingTalk Dark"
     author: "Pinshuo-org"
-    text_color: 0xf8f0e8
-    back_color: 0x241a14
-    border_color: 0x4a413a
-    hilited_text_color: 0xf8f0e8
-    hilited_back_color: 0x593b1e
-    candidate_text_color: 0xf8f0e8
-    candidate_back_color: 0x241a14
-    hilited_candidate_text_color: 0xf8f0e8
-    hilited_candidate_back_color: 0x593b1e
-    comment_text_color: 0x999089
-    hilited_comment_text_color: 0xc8baab
-    label_color: 0xffa53d
-    hilited_candidate_label_color: 0xf8f0e8
+    text_color: 0xf8efe8
+    back_color: 0x281c15
+    border_color: 0x4d423b
+    hilited_text_color: 0xf8efe8
+    hilited_back_color: 0x5c3921
+    candidate_text_color: 0xf8efe8
+    candidate_back_color: 0x281c15
+    hilited_candidate_text_color: 0xf8efe8
+    hilited_candidate_back_color: 0x5c3921
+    comment_text_color: 0x9a9089
+    hilited_comment_text_color: 0xc9b8ac
+    label_color: 0xff9645
+    hilited_candidate_label_color: 0xf8efe8
   style/color_scheme: pinshuo_dingtalk_light
   style/color_scheme_dark: pinshuo_dingtalk_dark

@@ -8,8 +8,8 @@ license: Apache-2.0
 dark:
   surface: "#16191d"
   text: "#e9edf2"
-  accent: "#4da6ff"
+  accent: "#94a3b8"
 light:
   surface: "#f5f7fa"
   text: "#181d24"
-  accent: "#1e90ff"
+  accent: "#475569"
