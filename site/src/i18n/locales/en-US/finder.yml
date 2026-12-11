@@ -16,6 +16,7 @@ hues:
   neutral: "Grey"
 sort: "Sort"
 sorts:
+  mixed: "Mixed colours"
   hue: "Hue"
   name: "Name"
   contrast: "Contrast"

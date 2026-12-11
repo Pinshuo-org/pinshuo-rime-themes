@@ -17,14 +17,23 @@ const isZh = LOCALE_META[locale].themeNames === "zh"
 type Theme = (typeof themeData.themes)[number]
 type Roles = Theme["light"]
 
-// The wall starts in hue order (reds first, greys last), so a cabinet with many drawers reads as a spectrum.
-const hueOrder = (theme: Theme) => (theme.hue === "neutral" ? 1000 : (theme.hueDeg + 22) % 360)
-const themes = [...themeData.themes].sort((a, b) => hueOrder(a) - hueOrder(b) || a.id.localeCompare(b.id))
-const total = themes.length
-
-// Hue families that actually have drawers, in spectrum order, with their counts.
 const familyOrder = ["red", "orange", "yellow", "green", "teal", "blue", "purple", "pink", "neutral"]
-const families = familyOrder.map((id) => ({ id, count: themes.filter((x) => x.hue === id).length })).filter((f) => f.count > 0)
+const groups = Object.groupBy(themeData.themes, (theme) => theme.hue)
+const families = familyOrder.flatMap((id) => {
+  const members = groups[id]
+  return members?.length ? [{ id, members, count: members.length, next: 0 }] : []
+})
+const total = themeData.themes.length
+const themes: Theme[] = []
+while (themes.length < total) {
+  const remaining = families.filter((family) => family.next < family.count)
+  // Spread each family's cards across the wall, preferring a different family to the previous card.
+  const choices = remaining.filter(({ id }) => id !== themes.at(-1)?.hue)
+  choices.sort((a, b) => (a.next + 0.5) / a.count - (b.next + 0.5) / b.count)
+  // A majority family needs this slot to avoid leaving adjacent cards at the end.
+  const family = choices.find(({ next, count }) => count - next > (total - themes.length) / 2) ?? choices[0] ?? remaining[0]
+  themes.push(family.members[family.next++])
+}
 
 // A drawer carries both colourways as custom properties; `light-dark()` picks one from the page's colour-scheme.
 const vars = (prefix: "l" | "d", r: Roles) =>
@@ -112,6 +121,7 @@ const idSlot = (text: string) =>
           <label class="sort">
             <span>{t.finder.sort}</span>
             <select id="sort" name="sort">
+              <option value="mixed">{t.finder.sorts.mixed}</option>
               <option value="hue">{t.finder.sorts.hue}</option>
               <option value="name">{t.finder.sorts.name}</option>
               <option value="contrast">{t.finder.sorts.contrast}</option>

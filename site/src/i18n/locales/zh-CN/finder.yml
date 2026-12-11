@@ -16,6 +16,7 @@ hues:
   neutral: "灰"
 sort: "排序"
 sorts:
+  mixed: "色系混排"
   hue: "色相"
   name: "名称"
   contrast: "对比度"

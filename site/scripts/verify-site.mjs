@@ -58,6 +58,8 @@ export function verifyTransit({ html, locales = LOCALES, defaultLocale = DEFAULT
 async function main() {
   const themes = JSON.parse(await readFile(path.join(root, "src/data/themes.json"), "utf8")).themes
   const themeIds = themes.map((t) => t.id)
+  const familySizes = Object.values(Object.groupBy(themes, (theme) => theme.hue)).map((group) => group.length)
+  const unavoidablePairs = Math.max(0, 2 * Math.max(0, ...familySizes) - themes.length - 1)
   const problems = []
   const pages = LOCALES.map((code) => ({ file: `dist/${code}/index.html`, lang: code, canonical: `${SITE_URL}/${code}/` }))
   for (const page of pages) {
@@ -68,6 +70,10 @@ async function main() {
     const html = await readFile(path.join(root, page.file), "utf8")
     const result = verifyPage({ html, lang: page.lang, canonical: page.canonical, themeIds })
     if (result.drawers !== themeIds.length) problems.push(`${page.file}: ${result.drawers} drawers, themes.json lists ${themeIds.length}`)
+    const hues = Array.from(html.matchAll(/<li class="drawer"[^>]* data-hue="([^"]+)"/gu), ([, hue]) => hue)
+    if (hues.length !== themeIds.length || hues.filter((hue, i) => hue === hues[i - 1]).length > unavoidablePairs) {
+      problems.push(`${page.file}: default order has avoidable same-family pairs`)
+    }
     problems.push(...result.problems.map((p) => `${page.file}: ${p}`))
   }
   if (!existsSync(path.join(root, "dist/index.html"))) problems.push("dist/index.html: missing")

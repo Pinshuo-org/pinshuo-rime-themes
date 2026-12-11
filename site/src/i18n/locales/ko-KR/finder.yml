@@ -16,6 +16,7 @@ hues:
   neutral: "회색"
 sort: "정렬"
 sorts:
+  mixed: "색상 섞기"
   hue: "색상"
   name: "이름"
   contrast: "대비"

@@ -3,7 +3,7 @@
 // No network requests, no storage except the saved light/dark choice, no tracking.
 
 type Mode = "light" | "dark"
-type SortKey = "hue" | "name" | "contrast"
+type SortKey = "mixed" | "hue" | "name" | "contrast"
 
 const root = document.documentElement
 const form = document.querySelector<HTMLFormElement>("[data-finder]")
@@ -58,7 +58,7 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)")
   const dark = matchMedia("(prefers-color-scheme: dark)")
 
-  const state = { q: "", hues: new Set<string>(), sort: "hue" as SortKey }
+  const state = { q: "", hues: new Set<string>(), sort: "mixed" as SortKey }
   const labOf = new Map<HTMLLIElement, { l: [number, number, number]; d: [number, number, number] }>()
   for (const li of items) labOf.set(li, { l: hexToOklab(li.dataset.accentL!), d: hexToOklab(li.dataset.accentD!) })
   const byId = new Map(items.map((li) => [li.dataset.id!, li]))
@@ -125,10 +125,11 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
     } else if (state.sort === "contrast") {
       const key = mode === "dark" ? "contrastD" : "contrastL"
       ordered = [...hits].sort((x, y) => Number(y.dataset[key]) - Number(x.dataset[key]))
+    } else if (state.sort === "hue") {
+      ordered = [...hits].sort((x, y) => Number(x.dataset.hue === "neutral") - Number(y.dataset.hue === "neutral") ||
+        Number(x.dataset.hueDeg) - Number(y.dataset.hueDeg) || x.dataset.id!.localeCompare(y.dataset.id!))
     } else {
-      ordered = [...hits].sort((x, y) => Number(x.dataset.hueDeg) - Number(y.dataset.hueDeg) || x.dataset.id!.localeCompare(y.dataset.id!))
-      // Greys sit at the end of the spectrum, as in the server-rendered order.
-      ordered.sort((x, y) => Number(x.dataset.hue === "neutral") - Number(y.dataset.hue === "neutral"))
+      ordered = hits
     }
     return { color, textHits, hits: new Set(hits), ordered }
   }

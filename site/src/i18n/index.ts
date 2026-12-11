@@ -50,7 +50,7 @@ export interface Messages {
     allHues: string
     hues: Record<string, string>
     sort: string
-    sorts: { hue: string; name: string; contrast: string }
+    sorts: { mixed: string; hue: string; name: string; contrast: string }
     appearance: string
     light: string
     dark: string

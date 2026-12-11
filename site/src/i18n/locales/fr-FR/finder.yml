@@ -16,6 +16,7 @@ hues:
   neutral: "Gris"
 sort: "Trier"
 sorts:
+  mixed: "Couleurs mélangées"
   hue: "Teinte"
   name: "Nom"
   contrast: "Contraste"
