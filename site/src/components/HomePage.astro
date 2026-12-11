@@ -1,0 +1,116 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro"
+import themeData from "@/data/themes.json"
+import { previewFor, type Mode } from "@/lib/previews"
+import { LOCALES, MESSAGES, homePath, type Locale } from "@/i18n"
+import { DOCS_URL, ISSUES_URL, ORG_URL, REPO_URL } from "../../site.config.mjs"
+
+interface Props {
+  locale: Locale
+}
+
+const { locale } = Astro.props
+const t = MESSAGES[locale]
+const other = LOCALES.find((code) => code !== locale)!
+const blob = (file: string) => `${REPO_URL}/blob/main/${file}`
+const tree = (dir: string) => `${REPO_URL}/tree/main/${dir}`
+const modes: Mode[] = ["light", "dark"]
+---
+
+<BaseLayout locale={locale}>
+  <header class="site-header">
+    <a class="brand" href={homePath(locale)}>
+      <img src="/favicon.svg" alt="" width="28" height="28" />
+      <span>{t.siteTitle}</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#themes">{t.nav.themes}</a>
+      <a href="#install">{t.nav.install}</a>
+      <a href={DOCS_URL}>{t.nav.docs}</a>
+      <a href={REPO_URL}>{t.nav.source}</a>
+      <a href={homePath(other)} hreflang={other} lang={other} aria-label={t.nav.language}>{t.nav.otherLocaleLabel}</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">{t.hero.eyebrow}</p>
+      <h1>{t.hero.title}</h1>
+      <p class="lead">{t.hero.lead}</p>
+      <ul class="platforms">
+        {t.hero.platforms.map((p) => <li><strong>{p.name}</strong><span>{p.frontend}</span></li>)}
+      </ul>
+      <a class="cta" href="#themes">{t.hero.cta}</a>
+    </section>
+
+    <section id="themes" class="section">
+      <h2>{t.themes.title}</h2>
+      <p class="lead">{t.themes.lead}</p>
+      <p class="note">{t.themes.previewNote}</p>
+      <div class="theme-list">
+        {themeData.themes.map((theme) => {
+          const name = locale === "zh-CN" ? theme.name : theme.nameEn
+          const previews = modes.map((mode) => ({ mode, preview: previewFor(theme.id, mode) }))
+          const hasPreview = previews.some((p) => p.preview)
+          return (
+            <article class="theme" id={theme.id}>
+              <header>
+                <h3>{name}</h3>
+                <code>{theme.id}</code>
+              </header>
+              {hasPreview ? (
+                <div class="previews">
+                  {previews.map(({ mode, preview }) =>
+                    preview ? (
+                      <figure>
+                        <img src={preview.url} width={preview.width} height={preview.height} loading="lazy" decoding="async" alt={`${name} ${mode === "light" ? t.themes.light : t.themes.dark}`} />
+                        <figcaption>{mode === "light" ? t.themes.light : t.themes.dark}</figcaption>
+                      </figure>
+                    ) : null,
+                  )}
+                </div>
+              ) : (
+                <p class="note">{t.themes.noPreview}</p>
+              )}
+              <div class="swatch-rows" aria-label={t.themes.swatches}>
+                {modes.map((mode) => (
+                  <div class="swatches" role="img" aria-label={`${mode === "light" ? t.themes.light : t.themes.dark}: ${theme[mode].surface} ${theme[mode].hl} ${theme[mode].accent} ${theme[mode].text}`}>
+                    <span class="mode">{mode === "light" ? t.themes.light : t.themes.dark}</span>
+                    {[theme[mode].surface, theme[mode].hl, theme[mode].accent, theme[mode].text].map((color) => <i style={`background:${color}`} title={color} />)}
+                  </div>
+                ))}
+              </div>
+              <p class="contrast">{t.themes.contrast(String(theme.light.textContrast), String(theme.dark.textContrast), String(theme.light.highlightContrast), String(theme.dark.highlightContrast))}</p>
+              <nav class="downloads" aria-label={`${t.themes.download} ${name}`}>
+                <a href={blob(theme.files.weasel)}>{t.themes.windows}</a>
+                <a href={blob(theme.files.squirrel)}>{t.themes.macos}</a>
+                <a href={tree(theme.files.fcitx5.light)}>{t.themes.linuxLight}</a>
+                <a href={tree(theme.files.fcitx5.dark)}>{t.themes.linuxDark}</a>
+              </nav>
+            </article>
+          )
+        })}
+      </div>
+    </section>
+
+    <section id="install" class="section">
+      <h2>{t.install.title}</h2>
+      <p class="lead">{t.install.lead}</p>
+      <p class="note">{t.install.unverified}</p>
+      <div class="install-grid">
+        {t.install.steps.map((s) => (
+          <section class="install-card">
+            <h3>{s.platform}<small>{s.frontend}</small></h3>
+            <ol>{s.items.map((item) => <li>{item}</li>)}</ol>
+          </section>
+        ))}
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>{t.footer.license}</span>
+    <a href={ORG_URL}>{t.footer.org}</a>
+    <a href={ISSUES_URL}>{t.footer.issues}</a>
+  </footer>
+</BaseLayout>

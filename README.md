@@ -26,6 +26,10 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 - **macOS(鼠须管)**:把 `squirrel/<id>.yaml` 里 `patch:` 下面的内容并进 `squirrel.custom.yaml`,重新部署。浅色和深色跟随系统。
 - **Linux(fcitx5-rime)**:把 `fcitx5/pinshuo-<id>-light` 或 `-dark` 整个目录复制到 `~/.local/share/fcitx5/themes/`,在 `~/.config/fcitx5/conf/classicui.conf` 里设 `Theme=pinshuo-<id>-light`(或 `-dark`),重启 fcitx5。
 
+## 展示站
+
+[rime-themes.hagicode.com](https://rime-themes.hagicode.com)(Astro 静态站,源码在 `site/`):每套主题的浅色、深色预览和各平台的下载链接。预览图是 AVIF,存放在 Cloudflare R2,不在仓库里。流程、命令和部署见 `AGENTS.md` 的"展示站"。
+
 ## 目录
 
 一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`(三个基色,深浅各一组),由脚本生成三个平台的产物并提交进仓库,用户直接下载即可:
@@ -35,14 +39,15 @@ themes/<id>/theme.yaml            源
 weasel/<id>.yaml                  小狼毫补丁(浅、深两个配色)
 squirrel/<id>.yaml                鼠须管补丁(浅、深两个配色)
 fcitx5/pinshuo-<id>-<light|dark>/ fcitx5 主题目录
-scripts/                          generate.py 生成,check.py 检查
+scripts/                          generate.py 生成,check.py 检查,previews.py 画预览图
+site/                             展示站(Astro),site/src/data/themes.json 是生成的数据
 ```
 
 改主题只改源,再运行 `python3 scripts/generate.py`,提交前运行 `python3 scripts/check.py`(需要 PyYAML)。详细约定见 `AGENTS.md`。
 
 ## 状态
 
-第一批五套主题已完成。还没有预览图和各平台的详细安装文档(`docs/install/`)。
+第一批五套主题已完成。展示站的代码和发布流程已写好,预览图的 R2 桶和站点上线还在准备中(见 `AGENTS.md` 的"部署状态")。还没有各平台的详细安装文档(`docs/install/`)。
 
 ## 许可证
 

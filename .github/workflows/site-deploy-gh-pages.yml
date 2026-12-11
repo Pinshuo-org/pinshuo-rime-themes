@@ -1,0 +1,156 @@
+name: Site Deploy gh-pages
+
+# Publishes the validated site/dist/ and wrangler.jsonc to the gh-pages branch.
+# The Cloudflare Worker `pinshuo-rime-themes` is connected to this repository with Workers Builds
+# and deploys from gh-pages with `npx wrangler deploy`; this workflow never calls Cloudflare itself.
+# The site is served at https://rime-themes.hagicode.com. Preview pictures are AVIF files in R2, not in this repository.
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: site-deploy-gh-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "24"
+  NODE_ENV: production
+  SITE_GH_PAGES_PAYLOAD_DIR: site/.deploy/gh-pages
+
+jobs:
+  build:
+    name: Prepare validated publication payload
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check themes and generated files
+        run: |
+          pip install pyyaml
+          python3 scripts/check.py
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: site/package.json
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+
+      - name: Install dependencies
+        working-directory: site
+        run: pnpm install --frozen-lockfile
+
+      - name: Verify install and lockfile stability
+        working-directory: site
+        run: |
+          test -d node_modules
+          git diff --exit-code -- pnpm-lock.yaml
+
+      - name: Registry neutrality
+        working-directory: site
+        run: pnpm run check:registry
+
+      - name: Tests
+        working-directory: site
+        run: pnpm test
+
+      # Every preview listed in src/data/previews.json must already be in R2 as AVIF. A listed picture that is not
+      # there would publish a broken image, so this stops the deploy before gh-pages is touched.
+      - name: Check the previews are reachable in R2
+        working-directory: site
+        run: pnpm run previews:check
+
+      - name: Build and verify site
+        working-directory: site
+        env:
+          # Hagilight prints the branch in the footer; CI checks out a detached HEAD, which would read "unknown".
+          HAGILIGHT_BUILD_BRANCH: ${{ github.ref_name }}
+        run: pnpm run verify
+
+      - name: Assemble gh-pages publication payload
+        working-directory: site
+        run: pnpm run deploy:payload
+
+      - name: Upload validated gh-pages payload
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-gh-pages-payload
+          path: ${{ env.SITE_GH_PAGES_PAYLOAD_DIR }}
+          include-hidden-files: true
+          if-no-files-found: error
+
+  deploy:
+    name: Publish validated snapshot to gh-pages
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      contents: write
+    environment:
+      name: site-production
+      url: https://rime-themes.hagicode.com
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+
+      - name: Download validated gh-pages payload
+        uses: actions/download-artifact@v4
+        with:
+          name: site-gh-pages-payload
+          path: .deploy/gh-pages
+
+      - name: Publish validated gh-pages payload
+        id: publish-gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./.deploy/gh-pages
+          force_orphan: true
+          enable_jekyll: false
+
+      - name: Warm deployment domains
+        id: warmup
+        run: node ./site/scripts/warm-deployment-domains.mjs --summary-markdown ./.deploy/site-warmup-summary.md
+
+      - name: Summarize deployment output
+        if: always()
+        env:
+          PUBLISH_OUTCOME: ${{ steps.publish-gh-pages.outcome }}
+          WARMUP_OUTCOME: ${{ steps.warmup.outcome }}
+          WARMUP_SUMMARY_MARKDOWN: ./.deploy/site-warmup-summary.md
+        run: |
+          echo "## Publication status" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Publication source: validated build artifact" >> "$GITHUB_STEP_SUMMARY"
+          echo "- \`gh-pages\` publication: ${PUBLISH_OUTCOME}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Published payload: branch-root \`wrangler.jsonc\` plus \`dist/\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Cloudflare Worker \`pinshuo-rime-themes\` deploys from \`gh-pages\` through Workers Builds" >> "$GITHUB_STEP_SUMMARY"
+          echo "- Post-publication warmup: ${WARMUP_OUTCOME}" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f "$WARMUP_SUMMARY_MARKDOWN" ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            cat "$WARMUP_SUMMARY_MARKDOWN" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if [ "$PUBLISH_OUTCOME" = "success" ] && [ "$WARMUP_OUTCOME" = "failure" ]; then
+            echo "- Publication note: the gh-pages snapshot was already published before warmup verification failed." >> "$GITHUB_STEP_SUMMARY"
+          fi

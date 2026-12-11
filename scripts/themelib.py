@@ -16,6 +16,7 @@ THEMES = ROOT / "themes"
 WEASEL = ROOT / "weasel"
 SQUIRREL = ROOT / "squirrel"
 FCITX5 = ROOT / "fcitx5"
+SITE_DATA = "site/src/data/themes.json"  # 展示站读的主题数据,由 generate.py 生成
 
 HEX = re.compile(r"^#[0-9a-f]{6}$")
 ID = re.compile(r"^[a-z][a-z0-9-]*$")
@@ -247,6 +248,28 @@ def render_fcitx5(t, variant):
     return "\n".join(parts)
 
 
+def render_site_data(themes):
+    """展示站用的主题数据(JSON)。颜色角色取自 derive,所以站上显示的色板和写进产物的颜色同源。"""
+    items = []
+    for t in themes:
+        item = {"id": t["id"], "name": t["name"], "nameEn": t["name_en"], "author": t["author"], "license": t["license"]}
+        for v in VARIANTS:
+            r = derive(t[v])
+            camel = {"hl_text": "hlText", "hl_mute": "hlMute"}
+            roles = {camel.get(k, k): val for k, val in r.items() if k != "dark"}
+            roles["textContrast"] = round(contrast_hex(r["text"], r["surface"]), 1)
+            roles["highlightContrast"] = round(contrast_hex(r["hl_text"], r["hl"]), 1)
+            item[v] = roles
+        item["files"] = {
+            "weasel": f"weasel/{t['id']}.yaml",
+            "squirrel": f"squirrel/{t['id']}.yaml",
+            "fcitx5": {v: f"fcitx5/{fcitx5_dirname(t, v)}" for v in VARIANTS},
+        }
+        items.append(item)
+    doc = {"generatedBy": "scripts/generate.py", "themes": items}
+    return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+
+
 def render_all(themes):
     """返回 {相对路径: 内容}。这就是仓库里生成产物应有的全部内容。"""
     out = {}
@@ -255,6 +278,7 @@ def render_all(themes):
         out[f"squirrel/{t['id']}.yaml"] = render_rime(t, squirrel=True)
         for v in VARIANTS:
             out[f"fcitx5/{fcitx5_dirname(t, v)}/theme.conf"] = render_fcitx5(t, v)
+    out[SITE_DATA] = render_site_data(themes)
     return out
 
 
@@ -266,4 +290,6 @@ def existing_outputs():
             found |= {str(p.relative_to(ROOT)) for p in d.rglob("*") if p.is_file()}
     if FCITX5.is_dir():
         found |= {str(p.relative_to(ROOT)) for p in FCITX5.rglob("*") if p.is_file()}
+    if (ROOT / SITE_DATA).is_file():
+        found.add(SITE_DATA)
     return found

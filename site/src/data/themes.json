@@ -1,0 +1,210 @@
+{
+  "generatedBy": "scripts/generate.py",
+  "themes": [
+    {
+      "id": "amber",
+      "name": "琥珀",
+      "nameEn": "Amber",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#faf3e6",
+        "text": "#3b2c12",
+        "mute": "#746b5b",
+        "accent": "#a35c00",
+        "label": "#a35c00",
+        "hl": "#ebd9bf",
+        "hlText": "#3b2c12",
+        "hlMute": "#6a5b42",
+        "border": "#d8cfc0",
+        "textContrast": 12.2,
+        "highlightContrast": 9.8
+      },
+      "dark": {
+        "surface": "#2a2319",
+        "text": "#f4ead9",
+        "mute": "#999083",
+        "accent": "#eeaa45",
+        "label": "#eeaa45",
+        "hl": "#594324",
+        "hlText": "#f4ead9",
+        "hlMute": "#c6b8a3",
+        "border": "#4e473c",
+        "textContrast": 13.0,
+        "highlightContrast": 7.8
+      },
+      "files": {
+        "weasel": "weasel/amber.yaml",
+        "squirrel": "squirrel/amber.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-amber-light",
+          "dark": "fcitx5/pinshuo-amber-dark"
+        }
+      }
+    },
+    {
+      "id": "dai",
+      "name": "黛青",
+      "nameEn": "Dai",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f6f5",
+        "text": "#1a2b2d",
+        "mute": "#626b6c",
+        "accent": "#0e7d73",
+        "label": "#0d776d",
+        "hl": "#cae1df",
+        "hlText": "#1a2b2d",
+        "hlMute": "#4f6262",
+        "border": "#c9d1d1",
+        "textContrast": 13.5,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#1b2628",
+        "text": "#e4efee",
+        "mute": "#8a9595",
+        "accent": "#43bfb0",
+        "label": "#43bfb0",
+        "hl": "#254b49",
+        "hlText": "#e4efee",
+        "hlMute": "#abbebc",
+        "border": "#3f4a4c",
+        "textContrast": 13.2,
+        "highlightContrast": 8.2
+      },
+      "files": {
+        "weasel": "weasel/dai.yaml",
+        "squirrel": "squirrel/dai.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-dai-light",
+          "dark": "fcitx5/pinshuo-dai-dark"
+        }
+      }
+    },
+    {
+      "id": "indigo",
+      "name": "靛蓝",
+      "nameEn": "Indigo",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f1f2fb",
+        "text": "#1e2243",
+        "mute": "#6a6c7f",
+        "accent": "#4150d6",
+        "label": "#4150d6",
+        "hl": "#d3d6f5",
+        "hlText": "#1e2243",
+        "hlMute": "#545878",
+        "border": "#cbcdda",
+        "textContrast": 13.8,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#202336",
+        "text": "#e7e9f7",
+        "mute": "#8d90a0",
+        "accent": "#8794ff",
+        "label": "#8794ff",
+        "hl": "#393e66",
+        "hlText": "#e7e9f7",
+        "hlMute": "#b3b6cc",
+        "border": "#444759",
+        "textContrast": 12.8,
+        "highlightContrast": 8.5
+      },
+      "files": {
+        "weasel": "weasel/indigo.yaml",
+        "squirrel": "squirrel/indigo.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-indigo-light",
+          "dark": "fcitx5/pinshuo-indigo-dark"
+        }
+      }
+    },
+    {
+      "id": "moss",
+      "name": "苔绿",
+      "nameEn": "Moss",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f2f6ea",
+        "text": "#232d1c",
+        "mute": "#676c61",
+        "accent": "#4b7a1c",
+        "label": "#4b7a1c",
+        "hl": "#d6e1c7",
+        "hlText": "#232d1c",
+        "hlMute": "#59634f",
+        "border": "#cdd2c5",
+        "textContrast": 13.1,
+        "highlightContrast": 10.6
+      },
+      "dark": {
+        "surface": "#212819",
+        "text": "#e9f1e2",
+        "mute": "#8f9788",
+        "accent": "#98d36e",
+        "label": "#98d36e",
+        "hl": "#3e512d",
+        "hlText": "#e9f1e2",
+        "hlMute": "#b6c1ac",
+        "border": "#454c3d",
+        "textContrast": 13.1,
+        "highlightContrast": 7.5
+      },
+      "files": {
+        "weasel": "weasel/moss.yaml",
+        "squirrel": "squirrel/moss.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-moss-light",
+          "dark": "fcitx5/pinshuo-moss-dark"
+        }
+      }
+    },
+    {
+      "id": "rouge",
+      "name": "胭脂",
+      "nameEn": "Rouge",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#fbeff2",
+        "text": "#3d1c27",
+        "mute": "#756268",
+        "accent": "#c22d5a",
+        "label": "#c22d5a",
+        "hl": "#f1ced8",
+        "hlText": "#3d1c27",
+        "hlMute": "#73515c",
+        "border": "#d9c9cd",
+        "textContrast": 13.4,
+        "highlightContrast": 10.4
+      },
+      "dark": {
+        "surface": "#2c1f25",
+        "text": "#f6e7ec",
+        "mute": "#9b8d92",
+        "accent": "#f27a9a",
+        "label": "#f27a9a",
+        "hl": "#5c3541",
+        "hlText": "#f6e7ec",
+        "hlMute": "#c8b2b9",
+        "border": "#504349",
+        "textContrast": 13.2,
+        "highlightContrast": 8.6
+      },
+      "files": {
+        "weasel": "weasel/rouge.yaml",
+        "squirrel": "squirrel/rouge.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-rouge-light",
+          "dark": "fcitx5/pinshuo-rouge-dark"
+        }
+      }
+    }
+  ]
+}

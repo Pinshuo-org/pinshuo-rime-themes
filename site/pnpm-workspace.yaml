@@ -1,0 +1,10 @@
+# pnpm settings (pnpm 12 reads these here, not from package.json).
+
+# Dependency lifecycle scripts run only for approved packages.
+#   esbuild  - pulled in by Astro and Vite; its install step selects/verifies the platform binary.
+#   sharp    - encodes the preview SVG files to AVIF; ships prebuilt binaries as optional dependencies.
+#   fsevents - macOS-only optional file watcher; ships a prebuilt binary, no script needed.
+allowBuilds:
+  esbuild: true
+  sharp: false
+  fsevents: false

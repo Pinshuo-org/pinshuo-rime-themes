@@ -1,0 +1,66 @@
+name: Site CI
+
+# Checks the themes (Python) and the showcase site in site/ (Astro). Never publishes.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - main
+
+concurrency:
+  group: site-ci-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  NODE_VERSION: "24"
+
+jobs:
+  check:
+    name: Check themes, build and verify the site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check themes and generated files
+        run: |
+          pip install pyyaml
+          python3 scripts/check.py
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: site/package.json
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+          cache-dependency-path: site/pnpm-lock.yaml
+
+      - name: Install dependencies
+        working-directory: site
+        run: pnpm install --frozen-lockfile
+
+      - name: Registry neutrality
+        working-directory: site
+        run: pnpm run check:registry
+
+      - name: Type check and tests
+        working-directory: site
+        run: pnpm run typecheck && pnpm test
+
+      - name: Build and verify site
+        working-directory: site
+        env:
+          # Hagilight prints the branch in the footer; CI checks out a detached HEAD, which would read "unknown".
+          HAGILIGHT_BUILD_BRANCH: ${{ github.head_ref || github.ref_name }}
+        run: pnpm run verify

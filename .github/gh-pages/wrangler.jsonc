@@ -1,0 +1,26 @@
+{
+  "name": "pinshuo-rime-themes",
+  "compatibility_date": "2026-05-04",
+  // The workers.dev address must stay on: the deploy workflow warms it after publication.
+  "workers_dev": true,
+  // Direct wrangler deploy publishes the validated gh-pages dist/ snapshot as static web assets.
+  // The custom domain is attached to the Worker in Cloudflare, not here (see AGENTS.md, deployment status).
+  "assets": {
+    "directory": "./dist"
+  },
+  "observability": {
+    "enabled": false,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  }
+}

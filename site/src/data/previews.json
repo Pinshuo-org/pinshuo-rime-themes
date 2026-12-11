@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "format": "avif",
+  "entries": {
+    "amber/dark": {
+      "key": "previews/amber-dark.a18960aa.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4931
+    },
+    "amber/light": {
+      "key": "previews/amber-light.0ef5d127.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 5010
+    },
+    "dai/dark": {
+      "key": "previews/dai-dark.11190ce3.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4766
+    },
+    "dai/light": {
+      "key": "previews/dai-light.3fbd53b6.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4908
+    },
+    "indigo/dark": {
+      "key": "previews/indigo-dark.48b59bd4.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4859
+    },
+    "indigo/light": {
+      "key": "previews/indigo-light.d624386c.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 5186
+    },
+    "moss/dark": {
+      "key": "previews/moss-dark.34862d54.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4848
+    },
+    "moss/light": {
+      "key": "previews/moss-light.79774440.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4825
+    },
+    "rouge/dark": {
+      "key": "previews/rouge-dark.cfe9bddb.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 4891
+    },
+    "rouge/light": {
+      "key": "previews/rouge-light.bbf002d2.avif",
+      "width": 1280,
+      "height": 384,
+      "bytes": 5140
+    }
+  }
+}
