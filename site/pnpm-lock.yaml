@@ -179,9 +179,6 @@ importers:
       '@astrojs/check':
         specifier: ^0.9.10
         version: 0.9.12(prettier@3.10.2)(typescript@6.0.3)
-      sharp:
-        specifier: ^0.35.6
-        version: 0.35.6(@types/node@26.6.12)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -2125,7 +2122,8 @@ snapshots:
       '@hagicode/hagilight-core': 0.26.0(astro@7.5.0(@types/node@26.6.12)(yaml@2.9.1))
       astro: 7.5.0(@types/node@26.6.12)(yaml@2.9.1)
 
-  '@img/colour@1.1.0': {}
+  '@img/colour@1.1.0':
+    optional: true
 
   '@img/sharp-darwin-arm64@0.35.6':
     optionalDependencies:
@@ -3068,6 +3066,7 @@ snapshots:
       '@img/sharp-win32-ia32': 0.35.6
       '@img/sharp-win32-x64': 0.35.6
       '@types/node': 26.6.12
+    optional: true
 
   shiki@4.6.1:
     dependencies:

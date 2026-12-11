@@ -3,7 +3,7 @@ name: Site Deploy gh-pages
 # Publishes the validated site/dist/ and wrangler.jsonc to the gh-pages branch.
 # The Cloudflare Worker `pinshuo-rime-themes` is connected to this repository with Workers Builds
 # and deploys from gh-pages with `npx wrangler deploy`; this workflow never calls Cloudflare itself.
-# The site is served at https://rime-themes.hagicode.com. Preview pictures are AVIF files in R2, not in this repository.
+# The site is served at https://rime-themes.hagicode.com.
 
 on:
   push:
@@ -71,12 +71,6 @@ jobs:
       - name: Tests
         working-directory: site
         run: pnpm test
-
-      # Every preview listed in src/data/previews.json must already be in R2 as AVIF. A listed picture that is not
-      # there would publish a broken image, so this stops the deploy before gh-pages is touched.
-      - name: Check the previews are reachable in R2
-        working-directory: site
-        run: pnpm run previews:check
 
       - name: Build and verify site
         working-directory: site

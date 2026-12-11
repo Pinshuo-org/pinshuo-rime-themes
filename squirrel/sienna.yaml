@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/sienna/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_sienna_light":
+    name: "拼说赭红浅色 / Pinshuo Sienna Light"
+    author: "Pinshuo-org"
+    text_color: 0x171b2b
+    back_color: 0xf2f3f6
+    border_color: 0xcbccd1
+    hilited_text_color: 0x171b2b
+    hilited_back_color: 0xd2d6e4
+    candidate_text_color: 0x171b2b
+    candidate_back_color: 0xf2f3f6
+    hilited_candidate_text_color: 0x171b2b
+    hilited_candidate_back_color: 0xd2d6e4
+    comment_text_color: 0x676a72
+    hilited_comment_text_color: 0x4f5362
+    label_color: 0x38488a
+    hilited_candidate_label_color: 0x171b2b
+  "preset_color_schemes/pinshuo_sienna_dark":
+    name: "拼说赭红深色 / Pinshuo Sienna Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5e7f0
+    back_color: 0x22232b
+    border_color: 0x45464e
+    hilited_text_color: 0xe5e7f0
+    hilited_back_color: 0x353a52
+    candidate_text_color: 0xe5e7f0
+    candidate_back_color: 0x22232b
+    hilited_candidate_text_color: 0xe5e7f0
+    hilited_candidate_back_color: 0x353a52
+    comment_text_color: 0x8d8f97
+    hilited_comment_text_color: 0xb0b3c0
+    label_color: 0x7183cc
+    hilited_candidate_label_color: 0xe5e7f0
+  style/color_scheme: pinshuo_sienna_light
+  style/color_scheme_dark: pinshuo_sienna_dark

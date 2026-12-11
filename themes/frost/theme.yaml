@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: frost
+name: 霜
+name_en: Frost
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#233131"
+  text: "#e4f1f1"
+  accent: "#8cbaba"
+light:
+  surface: "#f5f9f9"
+  text: "#152d2d"
+  accent: "#436565"

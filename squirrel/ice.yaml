@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/ice/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_ice_light":
+    name: "拼说冰浅色 / Pinshuo Ice Light"
+    author: "Pinshuo-org"
+    text_color: 0x2d2715
+    back_color: 0xf9f8f5
+    border_color: 0xd4d2cd
+    hilited_text_color: 0x2d2715
+    hilited_back_color: 0xe9e3d4
+    candidate_text_color: 0x2d2715
+    candidate_back_color: 0xf9f8f5
+    hilited_candidate_text_color: 0x2d2715
+    hilited_candidate_back_color: 0xe9e3d4
+    comment_text_color: 0x747168
+    hilited_comment_text_color: 0x655f4e
+    label_color: 0x917830
+    hilited_candidate_label_color: 0x2d2715
+  "preset_color_schemes/pinshuo_ice_dark":
+    name: "拼说冰深色 / Pinshuo Ice Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf1eee4
+    back_color: 0x312d23
+    border_color: 0x545046
+    hilited_text_color: 0xf1eee4
+    hilited_back_color: 0x594f36
+    candidate_text_color: 0xf1eee4
+    candidate_back_color: 0x312d23
+    hilited_candidate_text_color: 0xf1eee4
+    hilited_candidate_back_color: 0x594f36
+    comment_text_color: 0x9b978d
+    hilited_comment_text_color: 0xc6c2b4
+    label_color: 0xd6bb71
+    hilited_candidate_label_color: 0xf1eee4
+  style/color_scheme: pinshuo_ice_light
+  style/color_scheme_dark: pinshuo_ice_dark

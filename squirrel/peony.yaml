@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/peony/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_peony_light":
+    name: "拼说牡丹浅色 / Pinshuo Peony Light"
+    author: "Pinshuo-org"
+    text_color: 0x261230
+    back_color: 0xf2eaf6
+    border_color: 0xcdc3d2
+    hilited_text_color: 0x261230
+    hilited_back_color: 0xdbc9e5
+    candidate_text_color: 0x261230
+    candidate_back_color: 0xf2eaf6
+    hilited_candidate_text_color: 0x261230
+    hilited_candidate_back_color: 0xdbc9e5
+    comment_text_color: 0x6e6275
+    hilited_comment_text_color: 0x5c4966
+    label_color: 0x6c2593
+    hilited_candidate_label_color: 0x261230
+  "preset_color_schemes/pinshuo_peony_dark":
+    name: "拼说牡丹深色 / Pinshuo Peony Dark"
+    author: "Pinshuo-org"
+    text_color: 0xede2f3
+    back_color: 0x201526
+    border_color: 0x453a4b
+    hilited_text_color: 0xede2f3
+    hilited_back_color: 0x422551
+    candidate_text_color: 0xede2f3
+    candidate_back_color: 0x201526
+    hilited_candidate_text_color: 0xede2f3
+    hilited_candidate_back_color: 0x422551
+    comment_text_color: 0x918697
+    hilited_comment_text_color: 0xbaa9c3
+    label_color: 0xad57db
+    hilited_candidate_label_color: 0xede2f3
+  style/color_scheme: pinshuo_peony_light
+  style/color_scheme_dark: pinshuo_peony_dark

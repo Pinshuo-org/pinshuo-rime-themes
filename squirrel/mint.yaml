@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/mint/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_mint_light":
+    name: "拼说薄荷浅色 / Pinshuo Mint Light"
+    author: "Pinshuo-org"
+    text_color: 0x242d15
+    back_color: 0xf7f9f5
+    border_color: 0xd1d4cd
+    hilited_text_color: 0x242d15
+    hilited_back_color: 0xdde6d1
+    candidate_text_color: 0x242d15
+    candidate_back_color: 0xf7f9f5
+    hilited_candidate_text_color: 0x242d15
+    hilited_candidate_back_color: 0xdde6d1
+    comment_text_color: 0x696d61
+    hilited_comment_text_color: 0x5b644d
+    label_color: 0x557a1f
+    hilited_candidate_label_color: 0x242d15
+  "preset_color_schemes/pinshuo_mint_dark":
+    name: "拼说薄荷深色 / Pinshuo Mint Dark"
+    author: "Pinshuo-org"
+    text_color: 0xecf1e4
+    back_color: 0x2b3123
+    border_color: 0x4e5446
+    hilited_text_color: 0xf6f8f2
+    hilited_back_color: 0x4b5b34
+    candidate_text_color: 0xecf1e4
+    candidate_back_color: 0x2b3123
+    hilited_candidate_text_color: 0xf6f8f2
+    hilited_candidate_back_color: 0x4b5b34
+    comment_text_color: 0x959b8d
+    hilited_comment_text_color: 0xc8cec0
+    label_color: 0xafdf68
+    hilited_candidate_label_color: 0xf6f8f2
+  style/color_scheme: pinshuo_mint_light
+  style/color_scheme_dark: pinshuo_mint_dark

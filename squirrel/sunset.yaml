@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/sunset/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_sunset_light":
+    name: "拼说晚霞浅色 / Pinshuo Sunset Light"
+    author: "Pinshuo-org"
+    text_color: 0x122330
+    back_color: 0xeaf1f6
+    border_color: 0xc3ccd2
+    hilited_text_color: 0x122330
+    hilited_back_color: 0xc4daea
+    candidate_text_color: 0x122330
+    candidate_back_color: 0xeaf1f6
+    hilited_candidate_text_color: 0x122330
+    hilited_candidate_back_color: 0xc4daea
+    comment_text_color: 0x5c666e
+    hilited_comment_text_color: 0x475a68
+    label_color: 0x085d9d
+    hilited_candidate_label_color: 0x122330
+  "preset_color_schemes/pinshuo_sunset_dark":
+    name: "拼说晚霞深色 / Pinshuo Sunset Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe2ecf3
+    back_color: 0x151e26
+    border_color: 0x3a434b
+    hilited_text_color: 0xe2ecf3
+    hilited_back_color: 0x1d3f59
+    candidate_text_color: 0xe2ecf3
+    candidate_back_color: 0x151e26
+    hilited_candidate_text_color: 0xe2ecf3
+    hilited_candidate_back_color: 0x1d3f59
+    comment_text_color: 0x868f97
+    hilited_comment_text_color: 0xa7b8c5
+    label_color: 0x38a6fa
+    hilited_candidate_label_color: 0xe2ecf3
+  style/color_scheme: pinshuo_sunset_light
+  style/color_scheme_dark: pinshuo_sunset_dark

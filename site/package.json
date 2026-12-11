@@ -11,9 +11,6 @@
     "astro": "astro",
     "typecheck": "astro check",
     "verify": "pnpm run build && node scripts/verify-site.mjs",
-    "previews": "python3 ../scripts/previews.py && node scripts/encode-previews.mjs",
-    "previews:upload": "node scripts/upload-previews.mjs",
-    "previews:check": "node scripts/check-previews-remote.mjs",
     "deploy:payload": "node scripts/assemble-gh-pages-payload.mjs",
     "deploy:warmup": "node scripts/warm-deployment-domains.mjs",
     "test": "node --test \"scripts/__tests__/*.test.mjs\"",
@@ -26,7 +23,6 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "sharp": "^0.35.6",
     "typescript": "^6.0.3"
   },
   "packageManager": "pnpm@12.16.1"

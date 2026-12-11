@@ -6,18 +6,16 @@
 3. 对比度:从产物里读出实际写进去的颜色再量,不是量推导前的数。
    文字对底色至少 7,次要文字和标签对底色至少 4.5,高亮文字对高亮底至少 7,高亮注释对高亮底至少 4.5。
 4. 产物自身的格式:Rime 的 yaml 能解析、颜色是 0xBBGGRR、选择项指向存在的配色;fcitx5 的 theme.conf 有必需的分组。
-5. 预览图:每个主题浅、深各画出一张合法的 SVG(scripts/previews.py);展示站的数据 site/src/data/themes.json 与源一致(属于第 2 项)。
+5. 展示站的数据 site/src/data/themes.json 与源一致(属于第 2 项);主题数量和 id 唯一性在第 1 项检查。
 
 用法:python3 scripts/check.py
 """
 
 import configparser
 import sys
-import xml.etree.ElementTree as ET
 
 import yaml
 
-import previews as P
 import themelib as L
 
 TEXT = 7.0
@@ -136,15 +134,6 @@ def main():
             check_rime(problems, rel, actual, by_id, squirrel=True)
         elif rel.startswith("fcitx5/"):
             check_fcitx5(problems, rel, actual)
-
-    for name, svg in sorted(P.render_all_previews(themes).items()):
-        try:
-            ET.fromstring(svg)
-        except ET.ParseError as e:
-            problems.append(f"预览图 {name}: 不是合法的 SVG: {e}")
-    expected_previews = {f"{t['id']}-{v}.svg" for t in themes for v in L.VARIANTS}
-    if set(P.render_all_previews(themes)) != expected_previews:
-        problems.append("预览图的文件名与主题不对应")
 
     if problems:
         for p in problems:

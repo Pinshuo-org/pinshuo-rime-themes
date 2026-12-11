@@ -45,6 +45,823 @@
       }
     },
     {
+      "id": "amethyst",
+      "name": "紫晶",
+      "nameEn": "Amethyst",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f3eaf6",
+        "text": "#281230",
+        "mute": "#706275",
+        "accent": "#7a1c9c",
+        "label": "#7a1c9c",
+        "hl": "#dec7e7",
+        "hlText": "#281230",
+        "hlMute": "#5f4867",
+        "border": "#cec3d2",
+        "textContrast": 14.7,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#211526",
+        "text": "#eee2f3",
+        "mute": "#928697",
+        "accent": "#bd4ce6",
+        "label": "#c055e7",
+        "hl": "#462254",
+        "hlText": "#eee2f3",
+        "hlMute": "#bca8c3",
+        "border": "#463a4b",
+        "textContrast": 14.0,
+        "highlightContrast": 10.4
+      },
+      "hue": "purple",
+      "hueDeg": 284,
+      "files": {
+        "weasel": "weasel/amethyst.yaml",
+        "squirrel": "squirrel/amethyst.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-amethyst-light",
+          "dark": "fcitx5/pinshuo-amethyst-dark"
+        }
+      }
+    },
+    {
+      "id": "apricot",
+      "name": "杏",
+      "nameEn": "Apricot",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f7f5",
+        "text": "#2d2415",
+        "mute": "#746f68",
+        "accent": "#af751d",
+        "label": "#956319",
+        "hl": "#ece1d0",
+        "hlText": "#2d2415",
+        "hlMute": "#665d4d",
+        "border": "#d4d1cd",
+        "textContrast": 14.3,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#312b23",
+        "text": "#f1ece4",
+        "mute": "#9b958d",
+        "accent": "#eab15d",
+        "label": "#eab15d",
+        "hl": "#5d4b31",
+        "hlText": "#f2ede5",
+        "hlMute": "#c8c0b3",
+        "border": "#544e46",
+        "textContrast": 11.9,
+        "highlightContrast": 7.2
+      },
+      "hue": "orange",
+      "hueDeg": 36,
+      "files": {
+        "weasel": "weasel/apricot.yaml",
+        "squirrel": "squirrel/apricot.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-apricot-light",
+          "dark": "fcitx5/pinshuo-apricot-dark"
+        }
+      }
+    },
+    {
+      "id": "ash",
+      "name": "灰",
+      "nameEn": "Ash",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f6f4",
+        "text": "#21281b",
+        "mute": "#676a64",
+        "accent": "#4c5346",
+        "label": "#4c5346",
+        "hl": "#d8dad6",
+        "hlText": "#21281b",
+        "hlMute": "#585d53",
+        "border": "#cfd1cd",
+        "textContrast": 14.0,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#242621",
+        "text": "#ebefe6",
+        "mute": "#91958d",
+        "accent": "#94a286",
+        "label": "#94a286",
+        "hl": "#3f4439",
+        "hlText": "#ebefe6",
+        "hlMute": "#b7bcb2",
+        "border": "#484a44",
+        "textContrast": 13.1,
+        "highlightContrast": 8.6
+      },
+      "hue": "neutral",
+      "hueDeg": 92,
+      "files": {
+        "weasel": "weasel/ash.yaml",
+        "squirrel": "squirrel/ash.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ash-light",
+          "dark": "fcitx5/pinshuo-ash-dark"
+        }
+      }
+    },
+    {
+      "id": "aubergine",
+      "name": "茄",
+      "nameEn": "Aubergine",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaf5",
+        "text": "#30122f",
+        "mute": "#756274",
+        "accent": "#863283",
+        "label": "#863283",
+        "hl": "#e3cbe2",
+        "hlText": "#30122f",
+        "hlMute": "#664965",
+        "border": "#d2c3d1",
+        "textContrast": 14.4,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261526",
+        "text": "#f3e2f2",
+        "mute": "#978696",
+        "accent": "#cd65ca",
+        "label": "#cd65ca",
+        "hl": "#4e284d",
+        "hlText": "#f3e2f2",
+        "hlMute": "#c2aac1",
+        "border": "#4b3a4b",
+        "textContrast": 13.9,
+        "highlightContrast": 9.8
+      },
+      "hue": "purple",
+      "hueDeg": 302,
+      "files": {
+        "weasel": "weasel/aubergine.yaml",
+        "squirrel": "squirrel/aubergine.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-aubergine-light",
+          "dark": "fcitx5/pinshuo-aubergine-dark"
+        }
+      }
+    },
+    {
+      "id": "azure",
+      "name": "天青",
+      "nameEn": "Azure",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f4f7",
+        "text": "#132430",
+        "mute": "#656e75",
+        "accent": "#256b9d",
+        "label": "#256b9d",
+        "hl": "#cddde8",
+        "hlText": "#132430",
+        "hlMute": "#4b5b67",
+        "border": "#c8cfd3",
+        "textContrast": 14.4,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#1d262d",
+        "text": "#e3ecf2",
+        "mute": "#8a9399",
+        "accent": "#5da9df",
+        "label": "#5da9df",
+        "hl": "#2c4558",
+        "hlText": "#e3ecf2",
+        "hlMute": "#acbac4",
+        "border": "#414a50",
+        "textContrast": 12.8,
+        "highlightContrast": 8.4
+      },
+      "hue": "blue",
+      "hueDeg": 205,
+      "files": {
+        "weasel": "weasel/azure.yaml",
+        "squirrel": "squirrel/azure.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-azure-light",
+          "dark": "fcitx5/pinshuo-azure-dark"
+        }
+      }
+    },
+    {
+      "id": "bamboo",
+      "name": "竹",
+      "nameEn": "Bamboo",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f1f7f0",
+        "text": "#163013",
+        "mute": "#606e5f",
+        "accent": "#34732b",
+        "label": "#34732b",
+        "hl": "#d1e1cf",
+        "hlText": "#163013",
+        "hlMute": "#4e654b",
+        "border": "#cad3c8",
+        "textContrast": 13.2,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#1f2d1d",
+        "text": "#e5f2e3",
+        "mute": "#8c998a",
+        "accent": "#7ad06d",
+        "label": "#7ad06d",
+        "hl": "#355430",
+        "hlText": "#e5f2e3",
+        "hlMute": "#b4c6b1",
+        "border": "#435041",
+        "textContrast": 12.5,
+        "highlightContrast": 7.4
+      },
+      "hue": "green",
+      "hueDeg": 112,
+      "files": {
+        "weasel": "weasel/bamboo.yaml",
+        "squirrel": "squirrel/bamboo.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-bamboo-light",
+          "dark": "fcitx5/pinshuo-bamboo-dark"
+        }
+      }
+    },
+    {
+      "id": "bellflower",
+      "name": "桔梗",
+      "nameEn": "Bellflower",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f2f0f7",
+        "text": "#1b1330",
+        "mute": "#696575",
+        "accent": "#4a279b",
+        "label": "#4a279b",
+        "hl": "#d5cee7",
+        "hlText": "#1b1330",
+        "hlMute": "#534b67",
+        "border": "#cbc8d3",
+        "textContrast": 15.7,
+        "highlightContrast": 11.7
+      },
+      "dark": {
+        "surface": "#221d2d",
+        "text": "#e8e3f2",
+        "mute": "#8f8a99",
+        "accent": "#855fdd",
+        "label": "#9777e2",
+        "hl": "#3a2d57",
+        "hlText": "#e8e3f2",
+        "hlMute": "#b4acc4",
+        "border": "#464150",
+        "textContrast": 13.0,
+        "highlightContrast": 9.9
+      },
+      "hue": "purple",
+      "hueDeg": 258,
+      "files": {
+        "weasel": "weasel/bellflower.yaml",
+        "squirrel": "squirrel/bellflower.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-bellflower-light",
+          "dark": "fcitx5/pinshuo-bellflower-dark"
+        }
+      }
+    },
+    {
+      "id": "camel",
+      "name": "驼",
+      "nameEn": "Camel",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f7f5",
+        "text": "#2d2415",
+        "mute": "#746f68",
+        "accent": "#8b7041",
+        "label": "#846a3e",
+        "hl": "#e6e0d6",
+        "hlText": "#2d2415",
+        "hlMute": "#655c4f",
+        "border": "#d4d1cd",
+        "textContrast": 14.3,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#312c23",
+        "text": "#f1ece4",
+        "mute": "#9b968d",
+        "accent": "#c9ad7e",
+        "label": "#c9ad7e",
+        "hl": "#554b39",
+        "hlText": "#f1ece4",
+        "hlMute": "#c5bfb5",
+        "border": "#544f46",
+        "textContrast": 11.8,
+        "highlightContrast": 7.3
+      },
+      "hue": "orange",
+      "hueDeg": 38,
+      "files": {
+        "weasel": "weasel/camel.yaml",
+        "squirrel": "squirrel/camel.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-camel-light",
+          "dark": "fcitx5/pinshuo-camel-dark"
+        }
+      }
+    },
+    {
+      "id": "cang",
+      "name": "苍",
+      "nameEn": "Cang",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f2f6f2",
+        "text": "#172b18",
+        "mute": "#616b62",
+        "accent": "#376739",
+        "label": "#376739",
+        "hl": "#d2ded3",
+        "hlText": "#172b18",
+        "hlMute": "#4f6150",
+        "border": "#cbd1cb",
+        "textContrast": 13.8,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#222b22",
+        "text": "#e5f0e5",
+        "mute": "#8d978d",
+        "accent": "#7cc07e",
+        "label": "#7cc07e",
+        "hl": "#384f38",
+        "hlText": "#e5f0e5",
+        "hlMute": "#b1c0b1",
+        "border": "#454e45",
+        "textContrast": 12.5,
+        "highlightContrast": 7.6
+      },
+      "hue": "green",
+      "hueDeg": 122,
+      "files": {
+        "weasel": "weasel/cang.yaml",
+        "squirrel": "squirrel/cang.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-cang-light",
+          "dark": "fcitx5/pinshuo-cang-dark"
+        }
+      }
+    },
+    {
+      "id": "celadon",
+      "name": "青瓷",
+      "nameEn": "Celadon",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f9f8",
+        "text": "#152d28",
+        "mute": "#616d6b",
+        "accent": "#327666",
+        "label": "#327666",
+        "hl": "#d4e3df",
+        "hlText": "#152d28",
+        "hlMute": "#4e645f",
+        "border": "#cdd4d3",
+        "textContrast": 13.8,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#23312e",
+        "text": "#e4f1ee",
+        "mute": "#8d9b98",
+        "accent": "#7acdb9",
+        "label": "#7acdb9",
+        "hl": "#38564f",
+        "hlText": "#e9f4f1",
+        "hlMute": "#bccac7",
+        "border": "#465451",
+        "textContrast": 11.7,
+        "highlightContrast": 7.1
+      },
+      "hue": "teal",
+      "hueDeg": 166,
+      "files": {
+        "weasel": "weasel/celadon.yaml",
+        "squirrel": "squirrel/celadon.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-celadon-light",
+          "dark": "fcitx5/pinshuo-celadon-dark"
+        }
+      }
+    },
+    {
+      "id": "charcoal",
+      "name": "炭",
+      "nameEn": "Charcoal",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f4f4",
+        "text": "#281b1b",
+        "mute": "#716a6a",
+        "accent": "#655d5d",
+        "label": "#655d5d",
+        "hl": "#dddada",
+        "hlText": "#281b1b",
+        "hlMute": "#5e5454",
+        "border": "#d1cdcd",
+        "textContrast": 15.2,
+        "highlightContrast": 12.0
+      },
+      "dark": {
+        "surface": "#262121",
+        "text": "#efe6e6",
+        "mute": "#958d8d",
+        "accent": "#a79595",
+        "label": "#a79595",
+        "hl": "#453d3d",
+        "hlText": "#efe6e6",
+        "hlMute": "#bcb3b3",
+        "border": "#4a4444",
+        "textContrast": 13.0,
+        "highlightContrast": 8.6
+      },
+      "hue": "neutral",
+      "hueDeg": 0,
+      "files": {
+        "weasel": "weasel/charcoal.yaml",
+        "squirrel": "squirrel/charcoal.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-charcoal-light",
+          "dark": "fcitx5/pinshuo-charcoal-dark"
+        }
+      }
+    },
+    {
+      "id": "chestnut",
+      "name": "栗",
+      "nameEn": "Chestnut",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f4f2",
+        "text": "#2b1e17",
+        "mute": "#726b67",
+        "accent": "#8d5534",
+        "label": "#8d5534",
+        "hl": "#e4d9d2",
+        "hlText": "#2b1e17",
+        "hlMute": "#63564f",
+        "border": "#d1cdcb",
+        "textContrast": 14.7,
+        "highlightContrast": 11.7
+      },
+      "dark": {
+        "surface": "#2b2522",
+        "text": "#f0e9e5",
+        "mute": "#97918d",
+        "accent": "#d0916d",
+        "label": "#d0916d",
+        "hl": "#533f34",
+        "hlText": "#f0e9e5",
+        "hlMute": "#c1b6b0",
+        "border": "#4e4845",
+        "textContrast": 12.6,
+        "highlightContrast": 8.2
+      },
+      "hue": "orange",
+      "hueDeg": 22,
+      "files": {
+        "weasel": "weasel/chestnut.yaml",
+        "squirrel": "squirrel/chestnut.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-chestnut-light",
+          "dark": "fcitx5/pinshuo-chestnut-dark"
+        }
+      }
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "菊黄",
+      "nameEn": "Chrysanthemum",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f8f5",
+        "text": "#2d2a15",
+        "mute": "#6d6c61",
+        "accent": "#837421",
+        "label": "#7c6e1f",
+        "hl": "#e5e2d1",
+        "hlText": "#2d2a15",
+        "hlMute": "#64614d",
+        "border": "#d4d3cd",
+        "textContrast": 13.6,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#312f23",
+        "text": "#f1efe4",
+        "mute": "#9b998d",
+        "accent": "#dbc757",
+        "label": "#dbc757",
+        "hl": "#5a532f",
+        "hlText": "#f7f6f0",
+        "hlMute": "#cecbbe",
+        "border": "#545246",
+        "textContrast": 11.7,
+        "highlightContrast": 7.1
+      },
+      "hue": "yellow",
+      "hueDeg": 51,
+      "files": {
+        "weasel": "weasel/chrysanthemum.yaml",
+        "squirrel": "squirrel/chrysanthemum.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-chrysanthemum-light",
+          "dark": "fcitx5/pinshuo-chrysanthemum-dark"
+        }
+      }
+    },
+    {
+      "id": "cinnabar",
+      "name": "朱砂",
+      "nameEn": "Cinnabar",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f0f0",
+        "text": "#301513",
+        "mute": "#756665",
+        "accent": "#a7241b",
+        "label": "#a7241b",
+        "hl": "#e9cdcc",
+        "hlText": "#301513",
+        "hlMute": "#684c4a",
+        "border": "#d3c9c8",
+        "textContrast": 15.0,
+        "highlightContrast": 11.3
+      },
+      "dark": {
+        "surface": "#2d1e1d",
+        "text": "#f2e4e3",
+        "mute": "#998b8a",
+        "accent": "#e95d53",
+        "label": "#e95d53",
+        "hl": "#5a2d2a",
+        "hlText": "#f2e4e3",
+        "hlMute": "#c4adab",
+        "border": "#504241",
+        "textContrast": 12.9,
+        "highlightContrast": 9.2
+      },
+      "hue": "red",
+      "hueDeg": 4,
+      "files": {
+        "weasel": "weasel/cinnabar.yaml",
+        "squirrel": "squirrel/cinnabar.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-cinnabar-light",
+          "dark": "fcitx5/pinshuo-cinnabar-dark"
+        }
+      }
+    },
+    {
+      "id": "cobalt",
+      "name": "湛蓝",
+      "nameEn": "Cobalt",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f3f7",
+        "text": "#131e30",
+        "mute": "#656b75",
+        "accent": "#1552ac",
+        "label": "#1552ac",
+        "hl": "#cbd8ea",
+        "hlText": "#131e30",
+        "hlMute": "#4a5668",
+        "border": "#c8cdd3",
+        "textContrast": 15.0,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#1d232d",
+        "text": "#e3e9f2",
+        "mute": "#8a9099",
+        "accent": "#4e8eef",
+        "label": "#4e8eef",
+        "hl": "#293d5c",
+        "hlText": "#e3e9f2",
+        "hlMute": "#abb5c5",
+        "border": "#414750",
+        "textContrast": 12.9,
+        "highlightContrast": 9.0
+      },
+      "hue": "blue",
+      "hueDeg": 216,
+      "files": {
+        "weasel": "weasel/cobalt.yaml",
+        "squirrel": "squirrel/cobalt.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-cobalt-light",
+          "dark": "fcitx5/pinshuo-cobalt-dark"
+        }
+      }
+    },
+    {
+      "id": "copper",
+      "name": "铜",
+      "nameEn": "Copper",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eeea",
+        "text": "#301e12",
+        "mute": "#756962",
+        "accent": "#915127",
+        "label": "#915127",
+        "hl": "#e5d3c9",
+        "hlText": "#301e12",
+        "hlMute": "#665449",
+        "border": "#d2c9c3",
+        "textContrast": 13.9,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#261c15",
+        "text": "#f3e9e2",
+        "mute": "#978d86",
+        "accent": "#d98c59",
+        "label": "#d98c59",
+        "hl": "#513725",
+        "hlText": "#f3e9e2",
+        "hlMute": "#c2b4a9",
+        "border": "#4b413a",
+        "textContrast": 13.9,
+        "highlightContrast": 9.1
+      },
+      "hue": "orange",
+      "hueDeg": 24,
+      "files": {
+        "weasel": "weasel/copper.yaml",
+        "squirrel": "squirrel/copper.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-copper-light",
+          "dark": "fcitx5/pinshuo-copper-dark"
+        }
+      }
+    },
+    {
+      "id": "coral",
+      "name": "珊瑚",
+      "nameEn": "Coral",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f5f5",
+        "text": "#2d1915",
+        "mute": "#746968",
+        "accent": "#ab3521",
+        "label": "#ab3521",
+        "hl": "#ecd4d1",
+        "hlText": "#2d1915",
+        "hlMute": "#66514d",
+        "border": "#d4cdcd",
+        "textContrast": 15.4,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#312523",
+        "text": "#f1e6e4",
+        "mute": "#9b8f8d",
+        "accent": "#e67460",
+        "label": "#e67460",
+        "hl": "#5c3832",
+        "hlText": "#f1e6e4",
+        "hlMute": "#c4b2ae",
+        "border": "#544846",
+        "textContrast": 12.1,
+        "highlightContrast": 8.3
+      },
+      "hue": "red",
+      "hueDeg": 9,
+      "files": {
+        "weasel": "weasel/coral.yaml",
+        "squirrel": "squirrel/coral.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-coral-light",
+          "dark": "fcitx5/pinshuo-coral-dark"
+        }
+      }
+    },
+    {
+      "id": "crabapple",
+      "name": "海棠",
+      "nameEn": "Crabapple",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f0f3",
+        "text": "#30131e",
+        "mute": "#75656b",
+        "accent": "#9f2354",
+        "label": "#9f2354",
+        "hl": "#e8cdd8",
+        "hlText": "#30131e",
+        "hlMute": "#674b56",
+        "border": "#d3c8cd",
+        "textContrast": 15.1,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#2d1d23",
+        "text": "#f2e3e9",
+        "mute": "#998a90",
+        "accent": "#e15b91",
+        "label": "#e15b91",
+        "hl": "#582c3d",
+        "hlText": "#f2e3e9",
+        "hlMute": "#c4acb6",
+        "border": "#504147",
+        "textContrast": 12.9,
+        "highlightContrast": 9.2
+      },
+      "hue": "pink",
+      "hueDeg": 336,
+      "files": {
+        "weasel": "weasel/crabapple.yaml",
+        "squirrel": "squirrel/crabapple.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-crabapple-light",
+          "dark": "fcitx5/pinshuo-crabapple-dark"
+        }
+      }
+    },
+    {
+      "id": "dahlia",
+      "name": "大丽",
+      "nameEn": "Dahlia",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaef",
+        "text": "#301221",
+        "mute": "#75626b",
+        "accent": "#9e1a5a",
+        "label": "#9e1a5a",
+        "hl": "#e7c7d6",
+        "hlText": "#301221",
+        "hlMute": "#674857",
+        "border": "#d2c3ca",
+        "textContrast": 14.5,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#26151d",
+        "text": "#f3e2ea",
+        "mute": "#97868e",
+        "accent": "#e84a96",
+        "label": "#e84a96",
+        "hl": "#55223a",
+        "hlText": "#f3e2ea",
+        "hlMute": "#c3a8b5",
+        "border": "#4b3a42",
+        "textContrast": 14.0,
+        "highlightContrast": 10.1
+      },
+      "hue": "pink",
+      "hueDeg": 331,
+      "files": {
+        "weasel": "weasel/dahlia.yaml",
+        "squirrel": "squirrel/dahlia.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-dahlia-light",
+          "dark": "fcitx5/pinshuo-dahlia-dark"
+        }
+      }
+    },
+    {
       "id": "dai",
       "name": "黛青",
       "nameEn": "Dai",
@@ -84,6 +901,651 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-dai-light",
           "dark": "fcitx5/pinshuo-dai-dark"
+        }
+      }
+    },
+    {
+      "id": "dusk",
+      "name": "暮",
+      "nameEn": "Dusk",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f1f0f7",
+        "text": "#171330",
+        "mute": "#6d6b7c",
+        "accent": "#413091",
+        "label": "#413091",
+        "hl": "#d3cfe6",
+        "hlText": "#171330",
+        "hlMute": "#4f4c66",
+        "border": "#cac8d3",
+        "textContrast": 15.8,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#201d2d",
+        "text": "#e6e3f2",
+        "mute": "#8d8a99",
+        "accent": "#7b69d3",
+        "label": "#8f80da",
+        "hl": "#362f55",
+        "hlText": "#e6e3f2",
+        "hlMute": "#b1adc3",
+        "border": "#444150",
+        "textContrast": 13.0,
+        "highlightContrast": 9.8
+      },
+      "hue": "blue",
+      "hueDeg": 251,
+      "files": {
+        "weasel": "weasel/dusk.yaml",
+        "squirrel": "squirrel/dusk.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-dusk-light",
+          "dark": "fcitx5/pinshuo-dusk-dark"
+        }
+      }
+    },
+    {
+      "id": "emerald",
+      "name": "翡翠",
+      "nameEn": "Emerald",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f7f4",
+        "text": "#133021",
+        "mute": "#5f6e66",
+        "accent": "#16884f",
+        "label": "#147a47",
+        "hl": "#cbe4d8",
+        "hlText": "#133021",
+        "hlMute": "#4a6658",
+        "border": "#c8d3ce",
+        "textContrast": 13.1,
+        "highlightContrast": 10.6
+      },
+      "dark": {
+        "surface": "#1d2d25",
+        "text": "#e3f2eb",
+        "mute": "#8a9992",
+        "accent": "#53e99e",
+        "label": "#53e99e",
+        "hl": "#2a5a42",
+        "hlText": "#eaf5f0",
+        "hlMute": "#b8ccc3",
+        "border": "#415049",
+        "textContrast": 12.5,
+        "highlightContrast": 7.1
+      },
+      "hue": "green",
+      "hueDeg": 150,
+      "files": {
+        "weasel": "weasel/emerald.yaml",
+        "squirrel": "squirrel/emerald.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-emerald-light",
+          "dark": "fcitx5/pinshuo-emerald-dark"
+        }
+      }
+    },
+    {
+      "id": "fern",
+      "name": "蕨",
+      "nameEn": "Fern",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f7f0",
+        "text": "#153013",
+        "mute": "#606e5f",
+        "accent": "#297b23",
+        "label": "#297b23",
+        "hl": "#cee2cd",
+        "hlText": "#153013",
+        "hlMute": "#4d654b",
+        "border": "#c9d3c8",
+        "textContrast": 13.2,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#1e2d1d",
+        "text": "#e4f2e3",
+        "mute": "#8b998a",
+        "accent": "#6bd963",
+        "label": "#6bd963",
+        "hl": "#30562e",
+        "hlText": "#e4f2e3",
+        "hlMute": "#b2c6b1",
+        "border": "#425041",
+        "textContrast": 12.5,
+        "highlightContrast": 7.3
+      },
+      "hue": "green",
+      "hueDeg": 116,
+      "files": {
+        "weasel": "weasel/fern.yaml",
+        "squirrel": "squirrel/fern.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-fern-light",
+          "dark": "fcitx5/pinshuo-fern-dark"
+        }
+      }
+    },
+    {
+      "id": "forest",
+      "name": "森",
+      "nameEn": "Forest",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaf6ed",
+        "text": "#12301b",
+        "mute": "#5c6e61",
+        "accent": "#256f3b",
+        "label": "#256f3b",
+        "hl": "#c9dfcf",
+        "hlText": "#12301b",
+        "hlMute": "#496551",
+        "border": "#c3d2c7",
+        "textContrast": 12.9,
+        "highlightContrast": 10.2
+      },
+      "dark": {
+        "surface": "#15261a",
+        "text": "#e2f3e7",
+        "mute": "#86978b",
+        "accent": "#61d183",
+        "label": "#61d183",
+        "hl": "#274f33",
+        "hlText": "#e2f3e7",
+        "hlMute": "#aac2b1",
+        "border": "#3a4b3f",
+        "textContrast": 13.8,
+        "highlightContrast": 8.1
+      },
+      "hue": "green",
+      "hueDeg": 138,
+      "files": {
+        "weasel": "weasel/forest.yaml",
+        "squirrel": "squirrel/forest.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-forest-light",
+          "dark": "fcitx5/pinshuo-forest-dark"
+        }
+      }
+    },
+    {
+      "id": "frost",
+      "name": "霜",
+      "nameEn": "Frost",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f9f9",
+        "text": "#152d2d",
+        "mute": "#616d6d",
+        "accent": "#436565",
+        "label": "#436565",
+        "hl": "#d7e0e0",
+        "hlText": "#152d2d",
+        "hlMute": "#4f6363",
+        "border": "#cdd4d4",
+        "textContrast": 13.7,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#233131",
+        "text": "#e4f1f1",
+        "mute": "#8d9b9b",
+        "accent": "#8cbaba",
+        "label": "#8cbaba",
+        "hl": "#3c5252",
+        "hlText": "#e4f1f1",
+        "hlMute": "#b6c4c4",
+        "border": "#465454",
+        "textContrast": 11.7,
+        "highlightContrast": 7.2
+      },
+      "hue": "teal",
+      "hueDeg": 180,
+      "files": {
+        "weasel": "weasel/frost.yaml",
+        "squirrel": "squirrel/frost.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-frost-light",
+          "dark": "fcitx5/pinshuo-frost-dark"
+        }
+      }
+    },
+    {
+      "id": "gamboge",
+      "name": "藤黄",
+      "nameEn": "Gamboge",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f3ea",
+        "text": "#302912",
+        "mute": "#6e6a5c",
+        "accent": "#886a07",
+        "label": "#886a07",
+        "hl": "#e3dcc3",
+        "hlText": "#302912",
+        "hlMute": "#665f47",
+        "border": "#d2cfc3",
+        "textContrast": 13.0,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#262215",
+        "text": "#f3efe2",
+        "mute": "#979386",
+        "accent": "#f9c824",
+        "label": "#f9c824",
+        "hl": "#594a19",
+        "hlText": "#f3efe2",
+        "hlMute": "#c5bda6",
+        "border": "#4b473a",
+        "textContrast": 13.8,
+        "highlightContrast": 7.5
+      },
+      "hue": "yellow",
+      "hueDeg": 46,
+      "files": {
+        "weasel": "weasel/gamboge.yaml",
+        "squirrel": "squirrel/gamboge.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-gamboge-light",
+          "dark": "fcitx5/pinshuo-gamboge-dark"
+        }
+      }
+    },
+    {
+      "id": "gardenia",
+      "name": "栀子",
+      "nameEn": "Gardenia",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f9f5",
+        "text": "#2c2d15",
+        "mute": "#6d6d61",
+        "accent": "#707231",
+        "label": "#707231",
+        "hl": "#e2e2d4",
+        "hlText": "#2c2d15",
+        "hlMute": "#63634e",
+        "border": "#d4d4cd",
+        "textContrast": 13.3,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#303123",
+        "text": "#f1f1e4",
+        "mute": "#9a9b8d",
+        "accent": "#c4c76b",
+        "label": "#c4c76b",
+        "hl": "#545534",
+        "hlText": "#f7f7ef",
+        "hlMute": "#c9c9ba",
+        "border": "#535446",
+        "textContrast": 11.6,
+        "highlightContrast": 7.2
+      },
+      "hue": "yellow",
+      "hueDeg": 62,
+      "files": {
+        "weasel": "weasel/gardenia.yaml",
+        "squirrel": "squirrel/gardenia.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-gardenia-light",
+          "dark": "fcitx5/pinshuo-gardenia-dark"
+        }
+      }
+    },
+    {
+      "id": "garnet",
+      "name": "绛",
+      "nameEn": "Garnet",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaeb",
+        "text": "#301215",
+        "mute": "#756264",
+        "accent": "#93252e",
+        "label": "#93252e",
+        "hl": "#e5c9cb",
+        "hlText": "#301215",
+        "hlMute": "#66494c",
+        "border": "#d2c3c4",
+        "textContrast": 14.6,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261516",
+        "text": "#f3e2e4",
+        "mute": "#978687",
+        "accent": "#db5762",
+        "label": "#db5762",
+        "hl": "#512528",
+        "hlText": "#f3e2e4",
+        "hlMute": "#c3a9ac",
+        "border": "#4b3a3b",
+        "textContrast": 14.0,
+        "highlightContrast": 10.2
+      },
+      "hue": "red",
+      "hueDeg": 355,
+      "files": {
+        "weasel": "weasel/garnet.yaml",
+        "squirrel": "squirrel/garnet.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-garnet-light",
+          "dark": "fcitx5/pinshuo-garnet-dark"
+        }
+      }
+    },
+    {
+      "id": "ginger",
+      "name": "姜",
+      "nameEn": "Ginger",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f5f2",
+        "text": "#2b2517",
+        "mute": "#6b6861",
+        "accent": "#7c611d",
+        "label": "#7c611d",
+        "hl": "#e1dcce",
+        "hlText": "#2b2517",
+        "hlMute": "#625c4e",
+        "border": "#d1d0cb",
+        "textContrast": 14.0,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#2b2822",
+        "text": "#f0ede5",
+        "mute": "#97948d",
+        "accent": "#dcb34c",
+        "label": "#dcb34c",
+        "hl": "#55492c",
+        "hlText": "#f0ede5",
+        "hlMute": "#c2bcae",
+        "border": "#4e4b45",
+        "textContrast": 12.6,
+        "highlightContrast": 7.6
+      },
+      "hue": "orange",
+      "hueDeg": 43,
+      "files": {
+        "weasel": "weasel/ginger.yaml",
+        "squirrel": "squirrel/ginger.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ginger-light",
+          "dark": "fcitx5/pinshuo-ginger-dark"
+        }
+      }
+    },
+    {
+      "id": "gold",
+      "name": "金",
+      "nameEn": "Gold",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f3ea",
+        "text": "#302912",
+        "mute": "#6e6a5c",
+        "accent": "#7f6310",
+        "label": "#7f6310",
+        "hl": "#e2dbc5",
+        "hlText": "#302912",
+        "hlMute": "#655e48",
+        "border": "#d2cfc3",
+        "textContrast": 13.0,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#262215",
+        "text": "#f3efe2",
+        "mute": "#979386",
+        "accent": "#ecbd32",
+        "label": "#ecbd32",
+        "hl": "#56471c",
+        "hlText": "#f3efe2",
+        "hlMute": "#c4bda7",
+        "border": "#4b473a",
+        "textContrast": 13.8,
+        "highlightContrast": 7.9
+      },
+      "hue": "yellow",
+      "hueDeg": 45,
+      "files": {
+        "weasel": "weasel/gold.yaml",
+        "squirrel": "squirrel/gold.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-gold-light",
+          "dark": "fcitx5/pinshuo-gold-dark"
+        }
+      }
+    },
+    {
+      "id": "gosling",
+      "name": "鹅黄",
+      "nameEn": "Gosling",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f8f5",
+        "text": "#2d2a15",
+        "mute": "#6d6c61",
+        "accent": "#938110",
+        "label": "#7d6e0e",
+        "hl": "#e8e4ce",
+        "hlText": "#2d2a15",
+        "hlMute": "#65624d",
+        "border": "#d4d3cd",
+        "textContrast": 13.6,
+        "highlightContrast": 11.3
+      },
+      "dark": {
+        "surface": "#312f23",
+        "text": "#f1efe4",
+        "mute": "#9b998d",
+        "accent": "#f0d942",
+        "label": "#f0d942",
+        "hl": "#5f582a",
+        "hlText": "#fefdfc",
+        "hlMute": "#d3d1c4",
+        "border": "#545246",
+        "textContrast": 11.7,
+        "highlightContrast": 7.1
+      },
+      "hue": "yellow",
+      "hueDeg": 52,
+      "files": {
+        "weasel": "weasel/gosling.yaml",
+        "squirrel": "squirrel/gosling.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-gosling-light",
+          "dark": "fcitx5/pinshuo-gosling-dark"
+        }
+      }
+    },
+    {
+      "id": "grape",
+      "name": "葡萄",
+      "nameEn": "Grape",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4eaf6",
+        "text": "#2c1230",
+        "mute": "#726275",
+        "accent": "#7d2e8a",
+        "label": "#7d2e8a",
+        "hl": "#e0cae4",
+        "hlText": "#2c1230",
+        "hlMute": "#624966",
+        "border": "#d0c3d2",
+        "textContrast": 14.5,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#241526",
+        "text": "#f1e2f3",
+        "mute": "#958697",
+        "accent": "#c261d1",
+        "label": "#c261d1",
+        "hl": "#4a274f",
+        "hlText": "#f1e2f3",
+        "hlMute": "#bfaac2",
+        "border": "#493a4b",
+        "textContrast": 14.0,
+        "highlightContrast": 10.0
+      },
+      "hue": "purple",
+      "hueDeg": 292,
+      "files": {
+        "weasel": "weasel/grape.yaml",
+        "squirrel": "squirrel/grape.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-grape-light",
+          "dark": "fcitx5/pinshuo-grape-dark"
+        }
+      }
+    },
+    {
+      "id": "greengage",
+      "name": "青梅",
+      "nameEn": "Greengage",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4f7f0",
+        "text": "#213013",
+        "mute": "#666e5f",
+        "accent": "#4d7d1c",
+        "label": "#49771b",
+        "hl": "#d8e2cc",
+        "hlText": "#213013",
+        "hlMute": "#58654a",
+        "border": "#ced3c8",
+        "textContrast": 13.0,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#252d1d",
+        "text": "#ebf2e3",
+        "mute": "#92998a",
+        "accent": "#94de4a",
+        "label": "#94de4a",
+        "hl": "#405728",
+        "hlText": "#eef4e7",
+        "hlMute": "#c1cbb6",
+        "border": "#495041",
+        "textContrast": 12.5,
+        "highlightContrast": 7.2
+      },
+      "hue": "green",
+      "hueDeg": 90,
+      "files": {
+        "weasel": "weasel/greengage.yaml",
+        "squirrel": "squirrel/greengage.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-greengage-light",
+          "dark": "fcitx5/pinshuo-greengage-dark"
+        }
+      }
+    },
+    {
+      "id": "honey",
+      "name": "蜜",
+      "nameEn": "Honey",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f8f5",
+        "text": "#2d2515",
+        "mute": "#747068",
+        "accent": "#936710",
+        "label": "#936710",
+        "hl": "#e8dfce",
+        "hlText": "#2d2515",
+        "hlMute": "#655d4d",
+        "border": "#d4d2cd",
+        "textContrast": 14.3,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#312c23",
+        "text": "#f1ede4",
+        "mute": "#9b968d",
+        "accent": "#f0b642",
+        "label": "#f0b642",
+        "hl": "#5f4d2a",
+        "hlText": "#f3f0e8",
+        "hlMute": "#ccc5b7",
+        "border": "#544f46",
+        "textContrast": 11.9,
+        "highlightContrast": 7.1
+      },
+      "hue": "orange",
+      "hueDeg": 40,
+      "files": {
+        "weasel": "weasel/honey.yaml",
+        "squirrel": "squirrel/honey.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-honey-light",
+          "dark": "fcitx5/pinshuo-honey-dark"
+        }
+      }
+    },
+    {
+      "id": "ice",
+      "name": "冰",
+      "nameEn": "Ice",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f8f9",
+        "text": "#15272d",
+        "mute": "#687174",
+        "accent": "#337e99",
+        "label": "#307891",
+        "hl": "#d4e3e9",
+        "hlText": "#15272d",
+        "hlMute": "#4e5f65",
+        "border": "#cdd2d4",
+        "textContrast": 14.5,
+        "highlightContrast": 11.7
+      },
+      "dark": {
+        "surface": "#232d31",
+        "text": "#e4eef1",
+        "mute": "#8d979b",
+        "accent": "#71bbd6",
+        "label": "#71bbd6",
+        "hl": "#364f59",
+        "hlText": "#e4eef1",
+        "hlMute": "#b4c2c6",
+        "border": "#465054",
+        "textContrast": 11.9,
+        "highlightContrast": 7.4
+      },
+      "hue": "teal",
+      "hueDeg": 196,
+      "files": {
+        "weasel": "weasel/ice.yaml",
+        "squirrel": "squirrel/ice.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ice-light",
+          "dark": "fcitx5/pinshuo-ice-dark"
         }
       }
     },
@@ -131,6 +1593,651 @@
       }
     },
     {
+      "id": "ink",
+      "name": "墨",
+      "nameEn": "Ink",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#ebedf0",
+        "text": "#192029",
+        "mute": "#666a6f",
+        "accent": "#535f6e",
+        "label": "#535f6e",
+        "hl": "#d1d5da",
+        "hlText": "#192029",
+        "hlMute": "#50565e",
+        "border": "#c5c8cc",
+        "textContrast": 14.0,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#15181c",
+        "text": "#e5eaf1",
+        "mute": "#878c91",
+        "accent": "#8c9bb1",
+        "label": "#8c9bb1",
+        "hl": "#323740",
+        "hlText": "#e5eaf1",
+        "hlMute": "#afb4bc",
+        "border": "#3a3e42",
+        "textContrast": 14.7,
+        "highlightContrast": 9.9
+      },
+      "hue": "neutral",
+      "hueDeg": 213,
+      "files": {
+        "weasel": "weasel/ink.yaml",
+        "squirrel": "squirrel/ink.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ink-light",
+          "dark": "fcitx5/pinshuo-ink-dark"
+        }
+      }
+    },
+    {
+      "id": "jade",
+      "name": "翠",
+      "nameEn": "Jade",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f7f2",
+        "text": "#13301d",
+        "mute": "#5f6e64",
+        "accent": "#1b8341",
+        "label": "#1a7c3e",
+        "hl": "#cce3d4",
+        "hlText": "#13301d",
+        "hlMute": "#4a6654",
+        "border": "#c8d3cc",
+        "textContrast": 13.1,
+        "highlightContrast": 10.6
+      },
+      "dark": {
+        "surface": "#1d2d23",
+        "text": "#e3f2e9",
+        "mute": "#8a9990",
+        "accent": "#59e38c",
+        "label": "#59e38c",
+        "hl": "#2b593c",
+        "hlText": "#e6f3eb",
+        "hlMute": "#b6cbbe",
+        "border": "#415047",
+        "textContrast": 12.5,
+        "highlightContrast": 7.1
+      },
+      "hue": "green",
+      "hueDeg": 142,
+      "files": {
+        "weasel": "weasel/jade.yaml",
+        "squirrel": "squirrel/jade.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-jade-light",
+          "dark": "fcitx5/pinshuo-jade-dark"
+        }
+      }
+    },
+    {
+      "id": "jujube",
+      "name": "枣红",
+      "nameEn": "Jujube",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaec",
+        "text": "#301217",
+        "mute": "#756265",
+        "accent": "#8c2c3c",
+        "label": "#8c2c3c",
+        "hl": "#e4cace",
+        "hlText": "#301217",
+        "hlMute": "#66494e",
+        "border": "#d2c3c6",
+        "textContrast": 14.6,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261517",
+        "text": "#f3e2e5",
+        "mute": "#978688",
+        "accent": "#d35f72",
+        "label": "#d35f72",
+        "hl": "#50272d",
+        "hlText": "#f3e2e5",
+        "hlMute": "#c2aaae",
+        "border": "#4b3a3c",
+        "textContrast": 14.0,
+        "highlightContrast": 10.1
+      },
+      "hue": "red",
+      "hueDeg": 350,
+      "files": {
+        "weasel": "weasel/jujube.yaml",
+        "squirrel": "squirrel/jujube.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-jujube-light",
+          "dark": "fcitx5/pinshuo-jujube-dark"
+        }
+      }
+    },
+    {
+      "id": "lake",
+      "name": "湖",
+      "nameEn": "Lake",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f7f7",
+        "text": "#132e30",
+        "mute": "#5f6d6e",
+        "accent": "#23777b",
+        "label": "#23777b",
+        "hl": "#cde1e2",
+        "hlText": "#132e30",
+        "hlMute": "#4b6465",
+        "border": "#c8d3d3",
+        "textContrast": 13.2,
+        "highlightContrast": 10.6
+      },
+      "dark": {
+        "surface": "#1d2c2d",
+        "text": "#e3f1f2",
+        "mute": "#8a9899",
+        "accent": "#63d3d9",
+        "label": "#63d3d9",
+        "hl": "#2e5456",
+        "hlText": "#e3f1f2",
+        "hlMute": "#b1c5c6",
+        "border": "#414f50",
+        "textContrast": 12.5,
+        "highlightContrast": 7.2
+      },
+      "hue": "teal",
+      "hueDeg": 183,
+      "files": {
+        "weasel": "weasel/lake.yaml",
+        "squirrel": "squirrel/lake.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lake-light",
+          "dark": "fcitx5/pinshuo-lake-dark"
+        }
+      }
+    },
+    {
+      "id": "lavender",
+      "name": "薰衣草",
+      "nameEn": "Lavender",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f5f9",
+        "text": "#1e152d",
+        "mute": "#6c6874",
+        "accent": "#5c3f8d",
+        "label": "#5c3f8d",
+        "hl": "#dcd6e7",
+        "hlText": "#1e152d",
+        "hlMute": "#574f65",
+        "border": "#cfcdd4",
+        "textContrast": 16.1,
+        "highlightContrast": 12.3
+      },
+      "dark": {
+        "surface": "#282331",
+        "text": "#e9e4f1",
+        "mute": "#928d9b",
+        "accent": "#997ccb",
+        "label": "#9e83ce",
+        "hl": "#433856",
+        "hlText": "#e9e4f1",
+        "hlMute": "#b7b1c2",
+        "border": "#4b4654",
+        "textContrast": 12.2,
+        "highlightContrast": 8.7
+      },
+      "hue": "purple",
+      "hueDeg": 262,
+      "files": {
+        "weasel": "weasel/lavender.yaml",
+        "squirrel": "squirrel/lavender.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lavender-light",
+          "dark": "fcitx5/pinshuo-lavender-dark"
+        }
+      }
+    },
+    {
+      "id": "lemon",
+      "name": "柠檬",
+      "nameEn": "Lemon",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f9f5",
+        "text": "#2d2d15",
+        "mute": "#6d6d61",
+        "accent": "#96960d",
+        "label": "#71710a",
+        "hl": "#e8e8ce",
+        "hlText": "#2d2d15",
+        "hlMute": "#65654c",
+        "border": "#d4d4cd",
+        "textContrast": 13.3,
+        "highlightContrast": 11.3
+      },
+      "dark": {
+        "surface": "#313123",
+        "text": "#f1f1e4",
+        "mute": "#9b9b8d",
+        "accent": "#dbd524",
+        "label": "#dbd524",
+        "hl": "#5a5823",
+        "hlText": "#fcfcfa",
+        "hlMute": "#d1d0c0",
+        "border": "#545446",
+        "textContrast": 11.6,
+        "highlightContrast": 7.2
+      },
+      "hue": "yellow",
+      "hueDeg": 60,
+      "files": {
+        "weasel": "weasel/lemon.yaml",
+        "squirrel": "squirrel/lemon.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lemon-light",
+          "dark": "fcitx5/pinshuo-lemon-dark"
+        }
+      }
+    },
+    {
+      "id": "lilac",
+      "name": "丁香",
+      "nameEn": "Lilac",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f8f5f9",
+        "text": "#25152d",
+        "mute": "#706874",
+        "accent": "#743b91",
+        "label": "#743b91",
+        "hl": "#e2d5e7",
+        "hlText": "#25152d",
+        "hlMute": "#5e4f65",
+        "border": "#d2cdd4",
+        "textContrast": 15.9,
+        "highlightContrast": 12.2
+      },
+      "dark": {
+        "surface": "#2c2331",
+        "text": "#ede4f1",
+        "mute": "#968d9b",
+        "accent": "#b278ce",
+        "label": "#b278ce",
+        "hl": "#4c3757",
+        "hlText": "#ede4f1",
+        "hlMute": "#bdb0c3",
+        "border": "#4f4654",
+        "textContrast": 12.2,
+        "highlightContrast": 8.5
+      },
+      "hue": "purple",
+      "hueDeg": 280,
+      "files": {
+        "weasel": "weasel/lilac.yaml",
+        "squirrel": "squirrel/lilac.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lilac-light",
+          "dark": "fcitx5/pinshuo-lilac-dark"
+        }
+      }
+    },
+    {
+      "id": "lotus-leaf",
+      "name": "荷",
+      "nameEn": "Lotus Leaf",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f9f5",
+        "text": "#152d18",
+        "mute": "#616d63",
+        "accent": "#38713d",
+        "label": "#38713d",
+        "hl": "#d5e2d6",
+        "hlText": "#152d18",
+        "hlMute": "#4f6351",
+        "border": "#cdd4cd",
+        "textContrast": 13.9,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#233125",
+        "text": "#e4f1e6",
+        "mute": "#8d9b8f",
+        "accent": "#7fc787",
+        "label": "#7fc787",
+        "hl": "#39553d",
+        "hlText": "#e5f2e7",
+        "hlMute": "#b6c6b8",
+        "border": "#465448",
+        "textContrast": 11.7,
+        "highlightContrast": 7.2
+      },
+      "hue": "green",
+      "hueDeg": 125,
+      "files": {
+        "weasel": "weasel/lotus-leaf.yaml",
+        "squirrel": "squirrel/lotus-leaf.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lotus-leaf-light",
+          "dark": "fcitx5/pinshuo-lotus-leaf-dark"
+        }
+      }
+    },
+    {
+      "id": "lotus-pink",
+      "name": "藕荷",
+      "nameEn": "Lotus Pink",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f5f7",
+        "text": "#2d1524",
+        "mute": "#74686f",
+        "accent": "#8b4170",
+        "label": "#8b4170",
+        "hl": "#e6d6e0",
+        "hlText": "#2d1524",
+        "hlMute": "#654f5c",
+        "border": "#d4cdd1",
+        "textContrast": 15.6,
+        "highlightContrast": 12.1
+      },
+      "dark": {
+        "surface": "#31232c",
+        "text": "#f1e4ec",
+        "mute": "#9b8d96",
+        "accent": "#c97ead",
+        "label": "#c97ead",
+        "hl": "#55394b",
+        "hlText": "#f1e4ec",
+        "hlMute": "#c2b1bc",
+        "border": "#54464f",
+        "textContrast": 12.1,
+        "highlightContrast": 8.2
+      },
+      "hue": "pink",
+      "hueDeg": 322,
+      "files": {
+        "weasel": "weasel/lotus-pink.yaml",
+        "squirrel": "squirrel/lotus-pink.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-lotus-pink-light",
+          "dark": "fcitx5/pinshuo-lotus-pink-dark"
+        }
+      }
+    },
+    {
+      "id": "madder",
+      "name": "茜红",
+      "nameEn": "Madder",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f5f6",
+        "text": "#2d151b",
+        "mute": "#74686b",
+        "accent": "#a52744",
+        "label": "#a52744",
+        "hl": "#ebd2d8",
+        "hlText": "#2d151b",
+        "hlMute": "#664e54",
+        "border": "#d4cdcf",
+        "textContrast": 15.7,
+        "highlightContrast": 11.9
+      },
+      "dark": {
+        "surface": "#312326",
+        "text": "#f1e4e7",
+        "mute": "#9b8d90",
+        "accent": "#e16682",
+        "label": "#e36e88",
+        "hl": "#5b333c",
+        "hlText": "#f1e4e7",
+        "hlMute": "#c4afb4",
+        "border": "#544649",
+        "textContrast": 12.1,
+        "highlightContrast": 8.6
+      },
+      "hue": "red",
+      "hueDeg": 346,
+      "files": {
+        "weasel": "weasel/madder.yaml",
+        "squirrel": "squirrel/madder.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-madder-light",
+          "dark": "fcitx5/pinshuo-madder-dark"
+        }
+      }
+    },
+    {
+      "id": "magenta",
+      "name": "玫紫",
+      "nameEn": "Magenta",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f0f6",
+        "text": "#30132a",
+        "mute": "#756572",
+        "accent": "#992983",
+        "label": "#992983",
+        "hl": "#e7cee2",
+        "hlText": "#30132a",
+        "hlMute": "#674b61",
+        "border": "#d3c8d1",
+        "textContrast": 15.0,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#2d1d2a",
+        "text": "#f2e3ef",
+        "mute": "#998a96",
+        "accent": "#db61c3",
+        "label": "#db61c3",
+        "hl": "#572d4f",
+        "hlText": "#f2e3ef",
+        "hlMute": "#c3acbf",
+        "border": "#50414d",
+        "textContrast": 12.9,
+        "highlightContrast": 9.0
+      },
+      "hue": "purple",
+      "hueDeg": 312,
+      "files": {
+        "weasel": "weasel/magenta.yaml",
+        "squirrel": "squirrel/magenta.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-magenta-light",
+          "dark": "fcitx5/pinshuo-magenta-dark"
+        }
+      }
+    },
+    {
+      "id": "matcha",
+      "name": "抹茶",
+      "nameEn": "Matcha",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f8f9f5",
+        "text": "#262d15",
+        "mute": "#6a6d61",
+        "accent": "#627a29",
+        "label": "#5d7427",
+        "hl": "#dfe3d2",
+        "hlText": "#262d15",
+        "hlMute": "#5d644e",
+        "border": "#d2d4cd",
+        "textContrast": 13.5,
+        "highlightContrast": 10.9
+      },
+      "dark": {
+        "surface": "#2d3123",
+        "text": "#edf1e4",
+        "mute": "#979b8d",
+        "accent": "#afd161",
+        "label": "#afd161",
+        "hl": "#4c5732",
+        "hlText": "#f5f7f0",
+        "hlMute": "#c8cdbe",
+        "border": "#505446",
+        "textContrast": 11.6,
+        "highlightContrast": 7.2
+      },
+      "hue": "green",
+      "hueDeg": 78,
+      "files": {
+        "weasel": "weasel/matcha.yaml",
+        "squirrel": "squirrel/matcha.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-matcha-light",
+          "dark": "fcitx5/pinshuo-matcha-dark"
+        }
+      }
+    },
+    {
+      "id": "mint",
+      "name": "薄荷",
+      "nameEn": "Mint",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f9f7",
+        "text": "#152d24",
+        "mute": "#616d69",
+        "accent": "#22875e",
+        "label": "#1f7a55",
+        "hl": "#d1e6dd",
+        "hlText": "#152d24",
+        "hlMute": "#4d645b",
+        "border": "#cdd4d1",
+        "textContrast": 13.8,
+        "highlightContrast": 11.2
+      },
+      "dark": {
+        "surface": "#23312b",
+        "text": "#e4f1ec",
+        "mute": "#8d9b95",
+        "accent": "#68dfaf",
+        "label": "#68dfaf",
+        "hl": "#345b4b",
+        "hlText": "#f2f8f6",
+        "hlMute": "#c0cec8",
+        "border": "#46544e",
+        "textContrast": 11.7,
+        "highlightContrast": 7.1
+      },
+      "hue": "green",
+      "hueDeg": 156,
+      "files": {
+        "weasel": "weasel/mint.yaml",
+        "squirrel": "squirrel/mint.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-mint-light",
+          "dark": "fcitx5/pinshuo-mint-dark"
+        }
+      }
+    },
+    {
+      "id": "mist-blue",
+      "name": "烟蓝",
+      "nameEn": "Mist Blue",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaeef6",
+        "text": "#121d30",
+        "mute": "#626975",
+        "accent": "#405477",
+        "label": "#405477",
+        "hl": "#cdd4e0",
+        "hlText": "#121d30",
+        "hlMute": "#4a5465",
+        "border": "#c3c8d2",
+        "textContrast": 14.5,
+        "highlightContrast": 11.3
+      },
+      "dark": {
+        "surface": "#151b26",
+        "text": "#e2e8f3",
+        "mute": "#868c97",
+        "accent": "#758fbd",
+        "label": "#758fbd",
+        "hl": "#2c374a",
+        "hlText": "#e2e8f3",
+        "hlMute": "#abb3c0",
+        "border": "#3a404b",
+        "textContrast": 14.0,
+        "highlightContrast": 9.7
+      },
+      "hue": "blue",
+      "hueDeg": 218,
+      "files": {
+        "weasel": "weasel/mist-blue.yaml",
+        "squirrel": "squirrel/mist-blue.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-mist-blue-light",
+          "dark": "fcitx5/pinshuo-mist-blue-dark"
+        }
+      }
+    },
+    {
+      "id": "moonlight",
+      "name": "月白",
+      "nameEn": "Moonlight",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f8f9",
+        "text": "#15252d",
+        "mute": "#687074",
+        "accent": "#506d7c",
+        "label": "#506d7c",
+        "hl": "#d9e0e4",
+        "hlText": "#15252d",
+        "hlMute": "#505d64",
+        "border": "#cdd2d4",
+        "textContrast": 14.7,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#232c31",
+        "text": "#e4edf1",
+        "mute": "#8d969b",
+        "accent": "#8aabbc",
+        "label": "#8aabbc",
+        "hl": "#3c4a52",
+        "hlText": "#e4edf1",
+        "hlMute": "#b2bcc1",
+        "border": "#464f54",
+        "textContrast": 12.0,
+        "highlightContrast": 7.7
+      },
+      "hue": "blue",
+      "hueDeg": 200,
+      "files": {
+        "weasel": "weasel/moonlight.yaml",
+        "squirrel": "squirrel/moonlight.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-moonlight-light",
+          "dark": "fcitx5/pinshuo-moonlight-dark"
+        }
+      }
+    },
+    {
       "id": "moss",
       "name": "苔绿",
       "nameEn": "Moss",
@@ -174,6 +2281,823 @@
       }
     },
     {
+      "id": "mugwort",
+      "name": "艾",
+      "nameEn": "Mugwort",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4f6f2",
+        "text": "#1f2b17",
+        "mute": "#656b61",
+        "accent": "#476732",
+        "label": "#476732",
+        "hl": "#d7ded1",
+        "hlText": "#1f2b17",
+        "hlMute": "#56614f",
+        "border": "#ced1cb",
+        "textContrast": 13.6,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#252b22",
+        "text": "#e9f0e5",
+        "mute": "#91978d",
+        "accent": "#8cbe6a",
+        "label": "#8cbe6a",
+        "hl": "#3e4e33",
+        "hlText": "#e9f0e5",
+        "hlMute": "#b6bfb0",
+        "border": "#484e45",
+        "textContrast": 12.5,
+        "highlightContrast": 7.7
+      },
+      "hue": "green",
+      "hueDeg": 96,
+      "files": {
+        "weasel": "weasel/mugwort.yaml",
+        "squirrel": "squirrel/mugwort.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-mugwort-light",
+          "dark": "fcitx5/pinshuo-mugwort-dark"
+        }
+      }
+    },
+    {
+      "id": "mulberry",
+      "name": "桑椹",
+      "nameEn": "Mulberry",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaf2",
+        "text": "#301227",
+        "mute": "#75626f",
+        "accent": "#86326d",
+        "label": "#86326d",
+        "hl": "#e3cbdb",
+        "hlText": "#301227",
+        "hlMute": "#66495d",
+        "border": "#d2c3cd",
+        "textContrast": 14.5,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261521",
+        "text": "#f3e2ee",
+        "mute": "#978692",
+        "accent": "#cd65ae",
+        "label": "#cd65ae",
+        "hl": "#4e2843",
+        "hlText": "#f3e2ee",
+        "hlMute": "#c2aabb",
+        "border": "#4b3a46",
+        "textContrast": 14.0,
+        "highlightContrast": 9.9
+      },
+      "hue": "pink",
+      "hueDeg": 318,
+      "files": {
+        "weasel": "weasel/mulberry.yaml",
+        "squirrel": "squirrel/mulberry.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-mulberry-light",
+          "dark": "fcitx5/pinshuo-mulberry-dark"
+        }
+      }
+    },
+    {
+      "id": "mustard",
+      "name": "芥",
+      "nameEn": "Mustard",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f7f0",
+        "text": "#302e13",
+        "mute": "#6e6d5f",
+        "accent": "#7f7a1a",
+        "label": "#726e17",
+        "hl": "#e3e2cc",
+        "hlText": "#302e13",
+        "hlMute": "#615f47",
+        "border": "#d3d3c8",
+        "textContrast": 12.8,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#2d2c1d",
+        "text": "#f2f1e3",
+        "mute": "#99988a",
+        "accent": "#e0d848",
+        "label": "#e0d848",
+        "hl": "#585527",
+        "hlText": "#f8f7f0",
+        "hlMute": "#cdccbb",
+        "border": "#504f41",
+        "textContrast": 12.4,
+        "highlightContrast": 7.1
+      },
+      "hue": "yellow",
+      "hueDeg": 57,
+      "files": {
+        "weasel": "weasel/mustard.yaml",
+        "squirrel": "squirrel/mustard.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-mustard-light",
+          "dark": "fcitx5/pinshuo-mustard-dark"
+        }
+      }
+    },
+    {
+      "id": "navy",
+      "name": "黛蓝",
+      "nameEn": "Navy",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaecf6",
+        "text": "#121930",
+        "mute": "#626675",
+        "accent": "#28408f",
+        "label": "#28408f",
+        "hl": "#c9cfe4",
+        "hlText": "#121930",
+        "hlMute": "#495066",
+        "border": "#c3c6d2",
+        "textContrast": 14.8,
+        "highlightContrast": 11.2
+      },
+      "dark": {
+        "surface": "#151926",
+        "text": "#e2e6f3",
+        "mute": "#868a97",
+        "accent": "#5b78d7",
+        "label": "#637fd9",
+        "hl": "#263050",
+        "hlText": "#e2e6f3",
+        "hlMute": "#aaafc2",
+        "border": "#3a3e4b",
+        "textContrast": 14.1,
+        "highlightContrast": 10.4
+      },
+      "hue": "blue",
+      "hueDeg": 226,
+      "files": {
+        "weasel": "weasel/navy.yaml",
+        "squirrel": "squirrel/navy.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-navy-light",
+          "dark": "fcitx5/pinshuo-navy-dark"
+        }
+      }
+    },
+    {
+      "id": "night",
+      "name": "夜",
+      "nameEn": "Night",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#ebebf0",
+        "text": "#191a29",
+        "mute": "#66666f",
+        "accent": "#383e8a",
+        "label": "#383e8a",
+        "hl": "#cdcedf",
+        "hlText": "#191a29",
+        "hlMute": "#4f505f",
+        "border": "#c5c5cc",
+        "textContrast": 14.5,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#15151c",
+        "text": "#e5e5f1",
+        "mute": "#878791",
+        "accent": "#7177cc",
+        "label": "#787ecf",
+        "hl": "#2b2d46",
+        "hlText": "#e5e5f1",
+        "hlMute": "#adaebe",
+        "border": "#3a3a42",
+        "textContrast": 14.5,
+        "highlightContrast": 10.7
+      },
+      "hue": "blue",
+      "hueDeg": 236,
+      "files": {
+        "weasel": "weasel/night.yaml",
+        "squirrel": "squirrel/night.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-night-light",
+          "dark": "fcitx5/pinshuo-night-dark"
+        }
+      }
+    },
+    {
+      "id": "ochre",
+      "name": "赭石",
+      "nameEn": "Ochre",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f4f2",
+        "text": "#2b2117",
+        "mute": "#726d67",
+        "accent": "#8f6232",
+        "label": "#8f6232",
+        "hl": "#e4dbd1",
+        "hlText": "#2b2117",
+        "hlMute": "#63594f",
+        "border": "#d1cecb",
+        "textContrast": 14.4,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#2b2622",
+        "text": "#f0ebe5",
+        "mute": "#97928d",
+        "accent": "#d1a06b",
+        "label": "#d1a06b",
+        "hl": "#534334",
+        "hlText": "#f0ebe5",
+        "hlMute": "#c1b9b0",
+        "border": "#4e4945",
+        "textContrast": 12.6,
+        "highlightContrast": 8.0
+      },
+      "hue": "orange",
+      "hueDeg": 31,
+      "files": {
+        "weasel": "weasel/ochre.yaml",
+        "squirrel": "squirrel/ochre.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ochre-light",
+          "dark": "fcitx5/pinshuo-ochre-dark"
+        }
+      }
+    },
+    {
+      "id": "olive",
+      "name": "橄榄",
+      "nameEn": "Olive",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f6f2",
+        "text": "#292b17",
+        "mute": "#6b6b61",
+        "accent": "#6c7425",
+        "label": "#6c7425",
+        "hl": "#dfe0cf",
+        "hlText": "#292b17",
+        "hlMute": "#5f614e",
+        "border": "#d1d1cb",
+        "textContrast": 13.3,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#2a2b22",
+        "text": "#eff0e5",
+        "mute": "#96978d",
+        "accent": "#c5d157",
+        "label": "#c5d157",
+        "hl": "#4f532f",
+        "hlText": "#f1f2e8",
+        "hlMute": "#c6c8b8",
+        "border": "#4d4e45",
+        "textContrast": 12.5,
+        "highlightContrast": 7.1
+      },
+      "hue": "yellow",
+      "hueDeg": 66,
+      "files": {
+        "weasel": "weasel/olive.yaml",
+        "squirrel": "squirrel/olive.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-olive-light",
+          "dark": "fcitx5/pinshuo-olive-dark"
+        }
+      }
+    },
+    {
+      "id": "peach-blossom",
+      "name": "桃红",
+      "nameEn": "Peach Blossom",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f5f7",
+        "text": "#2d1520",
+        "mute": "#74686d",
+        "accent": "#a12b62",
+        "label": "#a12b62",
+        "hl": "#ead3de",
+        "hlText": "#2d1520",
+        "hlMute": "#664e59",
+        "border": "#d4cdd0",
+        "textContrast": 15.7,
+        "highlightContrast": 12.0
+      },
+      "dark": {
+        "surface": "#31232a",
+        "text": "#f1e4ea",
+        "mute": "#9b8d94",
+        "accent": "#dd699f",
+        "label": "#dd699f",
+        "hl": "#5a3446",
+        "hlText": "#f1e4ea",
+        "hlMute": "#c4afb9",
+        "border": "#54464d",
+        "textContrast": 12.1,
+        "highlightContrast": 8.5
+      },
+      "hue": "pink",
+      "hueDeg": 332,
+      "files": {
+        "weasel": "weasel/peach-blossom.yaml",
+        "squirrel": "squirrel/peach-blossom.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-peach-blossom-light",
+          "dark": "fcitx5/pinshuo-peach-blossom-dark"
+        }
+      }
+    },
+    {
+      "id": "peacock",
+      "name": "孔雀",
+      "nameEn": "Peacock",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaf6f5",
+        "text": "#12302f",
+        "mute": "#5c6e6d",
+        "accent": "#157f7a",
+        "label": "#147974",
+        "hl": "#c6e2e0",
+        "hlText": "#12302f",
+        "hlMute": "#44605f",
+        "border": "#c3d2d1",
+        "textContrast": 12.8,
+        "highlightContrast": 10.3
+      },
+      "dark": {
+        "surface": "#152625",
+        "text": "#e2f3f2",
+        "mute": "#869796",
+        "accent": "#4ae8e0",
+        "label": "#4ae8e0",
+        "hl": "#225552",
+        "hlText": "#e2f3f2",
+        "hlMute": "#adc6c5",
+        "border": "#3a4b4a",
+        "textContrast": 13.7,
+        "highlightContrast": 7.4
+      },
+      "hue": "teal",
+      "hueDeg": 177,
+      "files": {
+        "weasel": "weasel/peacock.yaml",
+        "squirrel": "squirrel/peacock.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-peacock-light",
+          "dark": "fcitx5/pinshuo-peacock-dark"
+        }
+      }
+    },
+    {
+      "id": "peony",
+      "name": "牡丹",
+      "nameEn": "Peony",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaf2",
+        "text": "#301226",
+        "mute": "#75626e",
+        "accent": "#93256c",
+        "label": "#93256c",
+        "hl": "#e5c9db",
+        "hlText": "#301226",
+        "hlMute": "#66495c",
+        "border": "#d2c3cd",
+        "textContrast": 14.5,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261520",
+        "text": "#f3e2ed",
+        "mute": "#978691",
+        "accent": "#db57ad",
+        "label": "#db57ad",
+        "hl": "#512542",
+        "hlText": "#f3e2ed",
+        "hlMute": "#c3a9ba",
+        "border": "#4b3a45",
+        "textContrast": 14.0,
+        "highlightContrast": 10.0
+      },
+      "hue": "pink",
+      "hueDeg": 321,
+      "files": {
+        "weasel": "weasel/peony.yaml",
+        "squirrel": "squirrel/peony.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-peony-light",
+          "dark": "fcitx5/pinshuo-peony-dark"
+        }
+      }
+    },
+    {
+      "id": "persimmon",
+      "name": "柿",
+      "nameEn": "Persimmon",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f2f0",
+        "text": "#301c13",
+        "mute": "#756a65",
+        "accent": "#ac4815",
+        "label": "#ac4815",
+        "hl": "#ead5cb",
+        "hlText": "#301c13",
+        "hlMute": "#68544a",
+        "border": "#d3cbc8",
+        "textContrast": 14.5,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#2d221d",
+        "text": "#f2e8e3",
+        "mute": "#998f8a",
+        "accent": "#ef834e",
+        "label": "#ef834e",
+        "hl": "#5c3929",
+        "hlText": "#f2e8e3",
+        "hlMute": "#c5b4ab",
+        "border": "#504641",
+        "textContrast": 12.8,
+        "highlightContrast": 8.4
+      },
+      "hue": "orange",
+      "hueDeg": 20,
+      "files": {
+        "weasel": "weasel/persimmon.yaml",
+        "squirrel": "squirrel/persimmon.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-persimmon-light",
+          "dark": "fcitx5/pinshuo-persimmon-dark"
+        }
+      }
+    },
+    {
+      "id": "pewter",
+      "name": "锡",
+      "nameEn": "Pewter",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4f4f6",
+        "text": "#1f1b28",
+        "mute": "#6c6a71",
+        "accent": "#5d556d",
+        "label": "#5d556d",
+        "hl": "#dad9df",
+        "hlText": "#1f1b28",
+        "hlMute": "#57545f",
+        "border": "#cecdd1",
+        "textContrast": 15.3,
+        "highlightContrast": 12.0
+      },
+      "dark": {
+        "surface": "#232126",
+        "text": "#e9e6ef",
+        "mute": "#908d95",
+        "accent": "#998eaf",
+        "label": "#998eaf",
+        "hl": "#3f3b47",
+        "hlText": "#e9e6ef",
+        "hlMute": "#b6b3bd",
+        "border": "#47444a",
+        "textContrast": 12.9,
+        "highlightContrast": 8.8
+      },
+      "hue": "neutral",
+      "hueDeg": 260,
+      "files": {
+        "weasel": "weasel/pewter.yaml",
+        "squirrel": "squirrel/pewter.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-pewter-light",
+          "dark": "fcitx5/pinshuo-pewter-dark"
+        }
+      }
+    },
+    {
+      "id": "pine",
+      "name": "松",
+      "nameEn": "Pine",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaf6f0",
+        "text": "#123022",
+        "mute": "#5c6e65",
+        "accent": "#23704d",
+        "label": "#23704d",
+        "hl": "#c8dfd4",
+        "hlText": "#123022",
+        "hlMute": "#456053",
+        "border": "#c3d2cb",
+        "textContrast": 12.9,
+        "highlightContrast": 10.2
+      },
+      "dark": {
+        "surface": "#15261e",
+        "text": "#e2f3eb",
+        "mute": "#86978f",
+        "accent": "#5fd39d",
+        "label": "#5fd39d",
+        "hl": "#27503c",
+        "hlText": "#e2f3eb",
+        "hlMute": "#aac2b7",
+        "border": "#3a4b43",
+        "textContrast": 13.7,
+        "highlightContrast": 7.9
+      },
+      "hue": "green",
+      "hueDeg": 153,
+      "files": {
+        "weasel": "weasel/pine.yaml",
+        "squirrel": "squirrel/pine.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-pine-light",
+          "dark": "fcitx5/pinshuo-pine-dark"
+        }
+      }
+    },
+    {
+      "id": "pomegranate",
+      "name": "石榴",
+      "nameEn": "Pomegranate",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaea",
+        "text": "#301213",
+        "mute": "#756262",
+        "accent": "#981f23",
+        "label": "#981f23",
+        "hl": "#e6c7c8",
+        "hlText": "#301213",
+        "hlMute": "#674849",
+        "border": "#d2c3c3",
+        "textContrast": 14.6,
+        "highlightContrast": 10.9
+      },
+      "dark": {
+        "surface": "#261515",
+        "text": "#f3e2e3",
+        "mute": "#978686",
+        "accent": "#e15155",
+        "label": "#e35a5e",
+        "hl": "#532324",
+        "hlText": "#f3e2e3",
+        "hlMute": "#c3a9aa",
+        "border": "#4b3a3a",
+        "textContrast": 14.0,
+        "highlightContrast": 10.3
+      },
+      "hue": "red",
+      "hueDeg": 358,
+      "files": {
+        "weasel": "weasel/pomegranate.yaml",
+        "squirrel": "squirrel/pomegranate.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-pomegranate-light",
+          "dark": "fcitx5/pinshuo-pomegranate-dark"
+        }
+      }
+    },
+    {
+      "id": "pool",
+      "name": "潭",
+      "nameEn": "Pool",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaf5f6",
+        "text": "#122f30",
+        "mute": "#5c6d6e",
+        "accent": "#316163",
+        "label": "#316163",
+        "hl": "#cbdcdd",
+        "hlText": "#122f30",
+        "hlMute": "#465e5f",
+        "border": "#c3d1d2",
+        "textContrast": 12.8,
+        "highlightContrast": 10.0
+      },
+      "dark": {
+        "surface": "#152526",
+        "text": "#e2f2f3",
+        "mute": "#869697",
+        "accent": "#71bdc1",
+        "label": "#71bdc1",
+        "hl": "#2b494b",
+        "hlText": "#e2f2f3",
+        "hlMute": "#abbfc1",
+        "border": "#3a4a4b",
+        "textContrast": 13.8,
+        "highlightContrast": 8.4
+      },
+      "hue": "teal",
+      "hueDeg": 182,
+      "files": {
+        "weasel": "weasel/pool.yaml",
+        "squirrel": "squirrel/pool.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-pool-light",
+          "dark": "fcitx5/pinshuo-pool-dark"
+        }
+      }
+    },
+    {
+      "id": "porcelain",
+      "name": "瓷蓝",
+      "nameEn": "Porcelain",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f6f9",
+        "text": "#151d2d",
+        "mute": "#686c74",
+        "accent": "#31549b",
+        "label": "#31549b",
+        "hl": "#d4dae9",
+        "hlText": "#151d2d",
+        "hlMute": "#4e5665",
+        "border": "#cdcfd4",
+        "textContrast": 15.6,
+        "highlightContrast": 12.0
+      },
+      "dark": {
+        "surface": "#232831",
+        "text": "#e4e8f1",
+        "mute": "#8d929b",
+        "accent": "#6f92d8",
+        "label": "#6f92d8",
+        "hl": "#354159",
+        "hlText": "#e4e8f1",
+        "hlMute": "#b0b6c3",
+        "border": "#464b54",
+        "textContrast": 12.1,
+        "highlightContrast": 8.3
+      },
+      "hue": "blue",
+      "hueDeg": 220,
+      "files": {
+        "weasel": "weasel/porcelain.yaml",
+        "squirrel": "squirrel/porcelain.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-porcelain-light",
+          "dark": "fcitx5/pinshuo-porcelain-dark"
+        }
+      }
+    },
+    {
+      "id": "powder",
+      "name": "粉黛",
+      "nameEn": "Powder",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f2f4",
+        "text": "#2b1721",
+        "mute": "#72676d",
+        "accent": "#7e4462",
+        "label": "#7e4462",
+        "hl": "#e2d4db",
+        "hlText": "#2b1721",
+        "hlMute": "#625059",
+        "border": "#d1cbce",
+        "textContrast": 15.2,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#2b2226",
+        "text": "#f0e5eb",
+        "mute": "#978d92",
+        "accent": "#c07c9f",
+        "label": "#c07c9f",
+        "hl": "#4f3843",
+        "hlText": "#f0e5eb",
+        "hlMute": "#c0b1b9",
+        "border": "#4e4549",
+        "textContrast": 12.6,
+        "highlightContrast": 8.6
+      },
+      "hue": "pink",
+      "hueDeg": 329,
+      "files": {
+        "weasel": "weasel/powder.yaml",
+        "squirrel": "squirrel/powder.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-powder-light",
+          "dark": "fcitx5/pinshuo-powder-dark"
+        }
+      }
+    },
+    {
+      "id": "ripple",
+      "name": "碧波",
+      "nameEn": "Ripple",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f8f9",
+        "text": "#15272d",
+        "mute": "#687174",
+        "accent": "#168eb6",
+        "label": "#13799b",
+        "hl": "#cfe6ee",
+        "hlText": "#15272d",
+        "hlMute": "#4d6067",
+        "border": "#cdd2d4",
+        "textContrast": 14.5,
+        "highlightContrast": 11.9
+      },
+      "dark": {
+        "surface": "#232d31",
+        "text": "#e4eef1",
+        "mute": "#8d979b",
+        "accent": "#57c9ef",
+        "label": "#57c9ef",
+        "hl": "#2f525f",
+        "hlText": "#e5eff2",
+        "hlMute": "#b3c3c8",
+        "border": "#465054",
+        "textContrast": 11.9,
+        "highlightContrast": 7.2
+      },
+      "hue": "teal",
+      "hueDeg": 195,
+      "files": {
+        "weasel": "weasel/ripple.yaml",
+        "squirrel": "squirrel/ripple.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ripple-light",
+          "dark": "fcitx5/pinshuo-ripple-dark"
+        }
+      }
+    },
+    {
+      "id": "rose",
+      "name": "玫瑰",
+      "nameEn": "Rose",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6eaed",
+        "text": "#30121b",
+        "mute": "#756267",
+        "accent": "#9e1a3f",
+        "label": "#9e1a3f",
+        "hl": "#e7c7cf",
+        "hlText": "#30121b",
+        "hlMute": "#674851",
+        "border": "#d2c3c7",
+        "textContrast": 14.6,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#26151a",
+        "text": "#f3e2e7",
+        "mute": "#97868b",
+        "accent": "#e84a77",
+        "label": "#e84a77",
+        "hl": "#552230",
+        "hlText": "#f3e2e7",
+        "hlMute": "#c3a8b0",
+        "border": "#4b3a3f",
+        "textContrast": 14.0,
+        "highlightContrast": 10.2
+      },
+      "hue": "red",
+      "hueDeg": 343,
+      "files": {
+        "weasel": "weasel/rose.yaml",
+        "squirrel": "squirrel/rose.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-rose-light",
+          "dark": "fcitx5/pinshuo-rose-dark"
+        }
+      }
+    },
+    {
       "id": "rouge",
       "name": "胭脂",
       "nameEn": "Rouge",
@@ -213,6 +3137,1167 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-rouge-light",
           "dark": "fcitx5/pinshuo-rouge-dark"
+        }
+      }
+    },
+    {
+      "id": "sakura",
+      "name": "樱",
+      "nameEn": "Sakura",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9f5f6",
+        "text": "#2d151b",
+        "mute": "#74686b",
+        "accent": "#99334b",
+        "label": "#99334b",
+        "hl": "#e9d4d9",
+        "hlText": "#2d151b",
+        "hlMute": "#654e54",
+        "border": "#d4cdcf",
+        "textContrast": 15.7,
+        "highlightContrast": 12.1
+      },
+      "dark": {
+        "surface": "#312326",
+        "text": "#f1e4e7",
+        "mute": "#9b8d90",
+        "accent": "#d67188",
+        "label": "#d67188",
+        "hl": "#59363e",
+        "hlText": "#f1e4e7",
+        "hlMute": "#c3b0b4",
+        "border": "#544649",
+        "textContrast": 12.1,
+        "highlightContrast": 8.4
+      },
+      "hue": "red",
+      "hueDeg": 346,
+      "files": {
+        "weasel": "weasel/sakura.yaml",
+        "squirrel": "squirrel/sakura.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sakura-light",
+          "dark": "fcitx5/pinshuo-sakura-dark"
+        }
+      }
+    },
+    {
+      "id": "sandalwood",
+      "name": "檀",
+      "nameEn": "Sandalwood",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f3f2",
+        "text": "#2b1d17",
+        "mute": "#726b67",
+        "accent": "#805442",
+        "label": "#805442",
+        "hl": "#e2d8d4",
+        "hlText": "#2b1d17",
+        "hlMute": "#625550",
+        "border": "#d1cccb",
+        "textContrast": 14.7,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#2b2422",
+        "text": "#f0e8e5",
+        "mute": "#97908d",
+        "accent": "#c2907a",
+        "label": "#c2907a",
+        "hl": "#4f3e37",
+        "hlText": "#f0e8e5",
+        "hlMute": "#c0b5b1",
+        "border": "#4e4745",
+        "textContrast": 12.6,
+        "highlightContrast": 8.4
+      },
+      "hue": "orange",
+      "hueDeg": 17,
+      "files": {
+        "weasel": "weasel/sandalwood.yaml",
+        "squirrel": "squirrel/sandalwood.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sandalwood-light",
+          "dark": "fcitx5/pinshuo-sandalwood-dark"
+        }
+      }
+    },
+    {
+      "id": "scallion",
+      "name": "葱",
+      "nameEn": "Scallion",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f2f7f0",
+        "text": "#1c3013",
+        "mute": "#636e5f",
+        "accent": "#3f801e",
+        "label": "#3c7a1d",
+        "hl": "#d4e3cc",
+        "hlText": "#1c3013",
+        "hlMute": "#53664b",
+        "border": "#cbd3c8",
+        "textContrast": 13.1,
+        "highlightContrast": 10.6
+      },
+      "dark": {
+        "surface": "#222d1d",
+        "text": "#e8f2e3",
+        "mute": "#8f998a",
+        "accent": "#88df5d",
+        "label": "#88df5d",
+        "hl": "#3a582c",
+        "hlText": "#ebf4e7",
+        "hlMute": "#bac8b3",
+        "border": "#465041",
+        "textContrast": 12.5,
+        "highlightContrast": 7.1
+      },
+      "hue": "green",
+      "hueDeg": 100,
+      "files": {
+        "weasel": "weasel/scallion.yaml",
+        "squirrel": "squirrel/scallion.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-scallion-light",
+          "dark": "fcitx5/pinshuo-scallion-dark"
+        }
+      }
+    },
+    {
+      "id": "scarlet",
+      "name": "绯红",
+      "nameEn": "Scarlet",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f0f1",
+        "text": "#301316",
+        "mute": "#756566",
+        "accent": "#a51d2f",
+        "label": "#a51d2f",
+        "hl": "#e9ccd0",
+        "hlText": "#301316",
+        "hlMute": "#684b4e",
+        "border": "#d3c8ca",
+        "textContrast": 15.2,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#2d1d1f",
+        "text": "#f2e3e5",
+        "mute": "#998a8c",
+        "accent": "#e75569",
+        "label": "#e85e71",
+        "hl": "#5a2a31",
+        "hlText": "#f2e3e5",
+        "hlMute": "#c4acaf",
+        "border": "#504143",
+        "textContrast": 12.9,
+        "highlightContrast": 9.3
+      },
+      "hue": "red",
+      "hueDeg": 352,
+      "files": {
+        "weasel": "weasel/scarlet.yaml",
+        "squirrel": "squirrel/scarlet.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-scarlet-light",
+          "dark": "fcitx5/pinshuo-scarlet-dark"
+        }
+      }
+    },
+    {
+      "id": "sea",
+      "name": "海",
+      "nameEn": "Sea",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#eaf3f6",
+        "text": "#122a30",
+        "mute": "#5c6a6e",
+        "accent": "#2e778a",
+        "label": "#2c7183",
+        "hl": "#cadee4",
+        "hlText": "#122a30",
+        "hlMute": "#496066",
+        "border": "#c3cfd2",
+        "textContrast": 13.3,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#152326",
+        "text": "#e2eff3",
+        "mute": "#869397",
+        "accent": "#61bbd1",
+        "label": "#61bbd1",
+        "hl": "#27474f",
+        "hlText": "#e2eff3",
+        "hlMute": "#aabdc2",
+        "border": "#3a484b",
+        "textContrast": 13.7,
+        "highlightContrast": 8.5
+      },
+      "hue": "teal",
+      "hueDeg": 192,
+      "files": {
+        "weasel": "weasel/sea.yaml",
+        "squirrel": "squirrel/sea.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sea-light",
+          "dark": "fcitx5/pinshuo-sea-dark"
+        }
+      }
+    },
+    {
+      "id": "shaoyao",
+      "name": "芍药",
+      "nameEn": "Shaoyao",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f0f4",
+        "text": "#301323",
+        "mute": "#75656e",
+        "accent": "#952d66",
+        "label": "#952d66",
+        "hl": "#e6cfdc",
+        "hlText": "#301323",
+        "hlMute": "#674b5a",
+        "border": "#d3c8ce",
+        "textContrast": 15.1,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#2d1d26",
+        "text": "#f2e3eb",
+        "mute": "#998a92",
+        "accent": "#d765a4",
+        "label": "#d765a4",
+        "hl": "#562e44",
+        "hlText": "#f2e3eb",
+        "hlMute": "#c3adb9",
+        "border": "#504149",
+        "textContrast": 12.9,
+        "highlightContrast": 9.1
+      },
+      "hue": "pink",
+      "hueDeg": 327,
+      "files": {
+        "weasel": "weasel/shaoyao.yaml",
+        "squirrel": "squirrel/shaoyao.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-shaoyao-light",
+          "dark": "fcitx5/pinshuo-shaoyao-dark"
+        }
+      }
+    },
+    {
+      "id": "sienna",
+      "name": "赭红",
+      "nameEn": "Sienna",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f3f2",
+        "text": "#2b1b17",
+        "mute": "#726a67",
+        "accent": "#8a4838",
+        "label": "#8a4838",
+        "hl": "#e4d6d2",
+        "hlText": "#2b1b17",
+        "hlMute": "#62534f",
+        "border": "#d1cccb",
+        "textContrast": 15.0,
+        "highlightContrast": 11.7
+      },
+      "dark": {
+        "surface": "#2b2322",
+        "text": "#f0e7e5",
+        "mute": "#978f8d",
+        "accent": "#cc8371",
+        "label": "#cc8371",
+        "hl": "#523a35",
+        "hlText": "#f0e7e5",
+        "hlMute": "#c0b3b0",
+        "border": "#4e4645",
+        "textContrast": 12.6,
+        "highlightContrast": 8.6
+      },
+      "hue": "red",
+      "hueDeg": 12,
+      "files": {
+        "weasel": "weasel/sienna.yaml",
+        "squirrel": "squirrel/sienna.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sienna-light",
+          "dark": "fcitx5/pinshuo-sienna-dark"
+        }
+      }
+    },
+    {
+      "id": "silver",
+      "name": "银",
+      "nameEn": "Silver",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4f4f6",
+        "text": "#1b1b28",
+        "mute": "#6a6a71",
+        "accent": "#5c5c66",
+        "label": "#5c5c66",
+        "hl": "#dadade",
+        "hlText": "#1b1b28",
+        "hlMute": "#54545e",
+        "border": "#cdcdd1",
+        "textContrast": 15.5,
+        "highlightContrast": 12.2
+      },
+      "dark": {
+        "surface": "#212126",
+        "text": "#e6e6ef",
+        "mute": "#8d8d95",
+        "accent": "#9494a8",
+        "label": "#9494a8",
+        "hl": "#3d3d45",
+        "hlText": "#e6e6ef",
+        "hlMute": "#b3b3bc",
+        "border": "#44444a",
+        "textContrast": 12.9,
+        "highlightContrast": 8.7
+      },
+      "hue": "neutral",
+      "hueDeg": 240,
+      "files": {
+        "weasel": "weasel/silver.yaml",
+        "squirrel": "squirrel/silver.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-silver-light",
+          "dark": "fcitx5/pinshuo-silver-dark"
+        }
+      }
+    },
+    {
+      "id": "sky",
+      "name": "蔚",
+      "nameEn": "Sky",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f7f9",
+        "text": "#15252d",
+        "mute": "#687074",
+        "accent": "#1b7db1",
+        "label": "#1a77a8",
+        "hl": "#d0e2ed",
+        "hlText": "#15252d",
+        "hlMute": "#4d5e67",
+        "border": "#cdd1d4",
+        "textContrast": 14.7,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#232c31",
+        "text": "#e4ecf1",
+        "mute": "#8d969b",
+        "accent": "#5bb9ec",
+        "label": "#5bb9ec",
+        "hl": "#304e5e",
+        "hlText": "#e4ecf1",
+        "hlMute": "#b2c0c8",
+        "border": "#464f54",
+        "textContrast": 11.9,
+        "highlightContrast": 7.4
+      },
+      "hue": "blue",
+      "hueDeg": 201,
+      "files": {
+        "weasel": "weasel/sky.yaml",
+        "squirrel": "squirrel/sky.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sky-light",
+          "dark": "fcitx5/pinshuo-sky-dark"
+        }
+      }
+    },
+    {
+      "id": "smoke",
+      "name": "烟",
+      "nameEn": "Smoke",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f5f4",
+        "text": "#28211b",
+        "mute": "#716d6a",
+        "accent": "#6b6157",
+        "label": "#6b6157",
+        "hl": "#dedcd9",
+        "hlText": "#28211b",
+        "hlMute": "#5f5954",
+        "border": "#d1cfcd",
+        "textContrast": 14.6,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#262421",
+        "text": "#efebe6",
+        "mute": "#95918d",
+        "accent": "#ad9e90",
+        "label": "#ad9e90",
+        "hl": "#46413c",
+        "hlText": "#efebe6",
+        "hlMute": "#bcb8b3",
+        "border": "#4a4844",
+        "textContrast": 13.0,
+        "highlightContrast": 8.5
+      },
+      "hue": "neutral",
+      "hueDeg": 30,
+      "files": {
+        "weasel": "weasel/smoke.yaml",
+        "squirrel": "squirrel/smoke.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-smoke-light",
+          "dark": "fcitx5/pinshuo-smoke-dark"
+        }
+      }
+    },
+    {
+      "id": "smoke-violet",
+      "name": "烟紫",
+      "nameEn": "Smoke Violet",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f2f6",
+        "text": "#26172b",
+        "mute": "#6f6772",
+        "accent": "#6f467c",
+        "label": "#6f467c",
+        "hl": "#ded5e1",
+        "hlText": "#26172b",
+        "hlMute": "#5d5062",
+        "border": "#d0cbd1",
+        "textContrast": 15.3,
+        "highlightContrast": 11.9
+      },
+      "dark": {
+        "surface": "#29222b",
+        "text": "#eee5f0",
+        "mute": "#958d97",
+        "accent": "#af7ebe",
+        "label": "#af7ebe",
+        "hl": "#49384e",
+        "hlText": "#eee5f0",
+        "hlMute": "#bdb1bf",
+        "border": "#4c454e",
+        "textContrast": 12.6,
+        "highlightContrast": 8.7
+      },
+      "hue": "purple",
+      "hueDeg": 286,
+      "files": {
+        "weasel": "weasel/smoke-violet.yaml",
+        "squirrel": "squirrel/smoke-violet.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-smoke-violet-light",
+          "dark": "fcitx5/pinshuo-smoke-violet-dark"
+        }
+      }
+    },
+    {
+      "id": "snow",
+      "name": "雪",
+      "nameEn": "Snow",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f9fafa",
+        "text": "#192629",
+        "mute": "#6b7173",
+        "accent": "#5b6567",
+        "label": "#5b6567",
+        "hl": "#dee1e1",
+        "hlText": "#192629",
+        "hlMute": "#545e60",
+        "border": "#d1d4d4",
+        "textContrast": 14.9,
+        "highlightContrast": 11.8
+      },
+      "dark": {
+        "surface": "#283031",
+        "text": "#e6eef0",
+        "mute": "#91999a",
+        "accent": "#93a5a9",
+        "label": "#93a5a9",
+        "hl": "#424c4e",
+        "hlText": "#e6eef0",
+        "hlMute": "#b5bdbf",
+        "border": "#4a5253",
+        "textContrast": 11.5,
+        "highlightContrast": 7.5
+      },
+      "hue": "neutral",
+      "hueDeg": 190,
+      "files": {
+        "weasel": "weasel/snow.yaml",
+        "squirrel": "squirrel/snow.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-snow-light",
+          "dark": "fcitx5/pinshuo-snow-dark"
+        }
+      }
+    },
+    {
+      "id": "star",
+      "name": "星",
+      "nameEn": "Star",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f0f7",
+        "text": "#151330",
+        "mute": "#6c6b7c",
+        "accent": "#291ba7",
+        "label": "#291ba7",
+        "hl": "#cecce9",
+        "hlText": "#151330",
+        "hlMute": "#4d4a68",
+        "border": "#c9c8d3",
+        "textContrast": 15.9,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#1e1d2d",
+        "text": "#e5e3f2",
+        "mute": "#8b8a99",
+        "accent": "#6253e9",
+        "label": "#897eef",
+        "hl": "#2e2a5a",
+        "hlText": "#e5e3f2",
+        "hlMute": "#aeabc4",
+        "border": "#424150",
+        "textContrast": 13.1,
+        "highlightContrast": 10.4
+      },
+      "hue": "blue",
+      "hueDeg": 246,
+      "files": {
+        "weasel": "weasel/star.yaml",
+        "squirrel": "squirrel/star.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-star-light",
+          "dark": "fcitx5/pinshuo-star-dark"
+        }
+      }
+    },
+    {
+      "id": "steel",
+      "name": "苍蓝",
+      "nameEn": "Steel",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f2f4f6",
+        "text": "#17222b",
+        "mute": "#676d72",
+        "accent": "#3e6384",
+        "label": "#3e6384",
+        "hl": "#d3dbe3",
+        "hlText": "#17222b",
+        "hlMute": "#505a62",
+        "border": "#cbced1",
+        "textContrast": 14.6,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#22272b",
+        "text": "#e5ebf0",
+        "mute": "#8d9397",
+        "accent": "#76a1c6",
+        "label": "#76a1c6",
+        "hl": "#364450",
+        "hlText": "#e5ebf0",
+        "hlMute": "#b1b9c0",
+        "border": "#454a4e",
+        "textContrast": 12.5,
+        "highlightContrast": 8.3
+      },
+      "hue": "blue",
+      "hueDeg": 208,
+      "files": {
+        "weasel": "weasel/steel.yaml",
+        "squirrel": "squirrel/steel.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-steel-light",
+          "dark": "fcitx5/pinshuo-steel-dark"
+        }
+      }
+    },
+    {
+      "id": "stone",
+      "name": "石",
+      "nameEn": "Stone",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f5f2",
+        "text": "#2b2617",
+        "mute": "#6b6961",
+        "accent": "#5d553c",
+        "label": "#5d553c",
+        "hl": "#dcdad3",
+        "hlText": "#2b2617",
+        "hlMute": "#605c4f",
+        "border": "#d1d0cb",
+        "textContrast": 13.8,
+        "highlightContrast": 10.8
+      },
+      "dark": {
+        "surface": "#2b2922",
+        "text": "#f0eee5",
+        "mute": "#97958d",
+        "accent": "#b1a377",
+        "label": "#b1a377",
+        "hl": "#4b4636",
+        "hlText": "#f0eee5",
+        "hlMute": "#bfbcb1",
+        "border": "#4e4c45",
+        "textContrast": 12.5,
+        "highlightContrast": 8.1
+      },
+      "hue": "yellow",
+      "hueDeg": 45,
+      "files": {
+        "weasel": "weasel/stone.yaml",
+        "squirrel": "squirrel/stone.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-stone-light",
+          "dark": "fcitx5/pinshuo-stone-dark"
+        }
+      }
+    },
+    {
+      "id": "sunset",
+      "name": "晚霞",
+      "nameEn": "Sunset",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f1ea",
+        "text": "#302312",
+        "mute": "#6e665c",
+        "accent": "#ae6709",
+        "label": "#9d5d08",
+        "hl": "#eadac4",
+        "hlText": "#302312",
+        "hlMute": "#685a47",
+        "border": "#d2ccc3",
+        "textContrast": 13.6,
+        "highlightContrast": 11.1
+      },
+      "dark": {
+        "surface": "#261e15",
+        "text": "#f3ece2",
+        "mute": "#978f86",
+        "accent": "#faa638",
+        "label": "#faa638",
+        "hl": "#593f1d",
+        "hlText": "#f3ece2",
+        "hlMute": "#c5b8a7",
+        "border": "#4b433a",
+        "textContrast": 14.0,
+        "highlightContrast": 8.3
+      },
+      "hue": "orange",
+      "hueDeg": 34,
+      "files": {
+        "weasel": "weasel/sunset.yaml",
+        "squirrel": "squirrel/sunset.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-sunset-light",
+          "dark": "fcitx5/pinshuo-sunset-dark"
+        }
+      }
+    },
+    {
+      "id": "tangerine",
+      "name": "橘",
+      "nameEn": "Tangerine",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f3f0",
+        "text": "#302013",
+        "mute": "#756c65",
+        "accent": "#b35b0f",
+        "label": "#aa560e",
+        "hl": "#ebd9ca",
+        "hlText": "#302013",
+        "hlMute": "#68584a",
+        "border": "#d3cdc8",
+        "textContrast": 14.2,
+        "highlightContrast": 11.4
+      },
+      "dark": {
+        "surface": "#2d241d",
+        "text": "#f2eae3",
+        "mute": "#99918a",
+        "accent": "#f59847",
+        "label": "#f59847",
+        "hl": "#5d4027",
+        "hlText": "#f2eae3",
+        "hlMute": "#c5b7ab",
+        "border": "#504841",
+        "textContrast": 12.8,
+        "highlightContrast": 7.9
+      },
+      "hue": "orange",
+      "hueDeg": 28,
+      "files": {
+        "weasel": "weasel/tangerine.yaml",
+        "squirrel": "squirrel/tangerine.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-tangerine-light",
+          "dark": "fcitx5/pinshuo-tangerine-dark"
+        }
+      }
+    },
+    {
+      "id": "tea",
+      "name": "茶",
+      "nameEn": "Tea",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f5f6f2",
+        "text": "#262b17",
+        "mute": "#696b61",
+        "accent": "#5e6e2b",
+        "label": "#5e6e2b",
+        "hl": "#dbdfd0",
+        "hlText": "#262b17",
+        "hlMute": "#5c614f",
+        "border": "#d0d1cb",
+        "textContrast": 13.4,
+        "highlightContrast": 10.7
+      },
+      "dark": {
+        "surface": "#292b22",
+        "text": "#eef0e5",
+        "mute": "#95978d",
+        "accent": "#b0c85f",
+        "label": "#b0c85f",
+        "hl": "#495131",
+        "hlText": "#eef0e5",
+        "hlMute": "#c0c3b3",
+        "border": "#4c4e45",
+        "textContrast": 12.5,
+        "highlightContrast": 7.3
+      },
+      "hue": "green",
+      "hueDeg": 74,
+      "files": {
+        "weasel": "weasel/tea.yaml",
+        "squirrel": "squirrel/tea.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-tea-light",
+          "dark": "fcitx5/pinshuo-tea-dark"
+        }
+      }
+    },
+    {
+      "id": "terracotta",
+      "name": "陶",
+      "nameEn": "Terracotta",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f3f2",
+        "text": "#2b1d17",
+        "mute": "#726b67",
+        "accent": "#93492f",
+        "label": "#93492f",
+        "hl": "#e5d6d1",
+        "hlText": "#2b1d17",
+        "hlMute": "#63554f",
+        "border": "#d1cccb",
+        "textContrast": 14.7,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#2b2422",
+        "text": "#f0e8e5",
+        "mute": "#97908d",
+        "accent": "#d58467",
+        "label": "#d58467",
+        "hl": "#543b33",
+        "hlText": "#f0e8e5",
+        "hlMute": "#c1b4af",
+        "border": "#4e4745",
+        "textContrast": 12.6,
+        "highlightContrast": 8.5
+      },
+      "hue": "orange",
+      "hueDeg": 16,
+      "files": {
+        "weasel": "weasel/terracotta.yaml",
+        "squirrel": "squirrel/terracotta.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-terracotta-light",
+          "dark": "fcitx5/pinshuo-terracotta-dark"
+        }
+      }
+    },
+    {
+      "id": "tide",
+      "name": "潮",
+      "nameEn": "Tide",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f3f7",
+        "text": "#132030",
+        "mute": "#656c75",
+        "accent": "#215da1",
+        "label": "#215da1",
+        "hl": "#cddae8",
+        "hlText": "#132030",
+        "hlMute": "#4b5867",
+        "border": "#c8cdd3",
+        "textContrast": 14.8,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#1d242d",
+        "text": "#e3eaf2",
+        "mute": "#8a9199",
+        "accent": "#599ae3",
+        "label": "#599ae3",
+        "hl": "#2b4059",
+        "hlText": "#e3eaf2",
+        "hlMute": "#acb7c4",
+        "border": "#414850",
+        "textContrast": 12.9,
+        "highlightContrast": 8.7
+      },
+      "hue": "blue",
+      "hueDeg": 212,
+      "files": {
+        "weasel": "weasel/tide.yaml",
+        "squirrel": "squirrel/tide.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-tide-light",
+          "dark": "fcitx5/pinshuo-tide-dark"
+        }
+      }
+    },
+    {
+      "id": "turquoise",
+      "name": "松石",
+      "nameEn": "Turquoise",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f7f6",
+        "text": "#13302c",
+        "mute": "#5f6e6c",
+        "accent": "#1b8375",
+        "label": "#1a7c6f",
+        "hl": "#cce3e0",
+        "hlText": "#13302c",
+        "hlMute": "#4a6662",
+        "border": "#c8d3d2",
+        "textContrast": 13.0,
+        "highlightContrast": 10.5
+      },
+      "dark": {
+        "surface": "#1d2d2b",
+        "text": "#e3f2f0",
+        "mute": "#8a9997",
+        "accent": "#59e3d1",
+        "label": "#59e3d1",
+        "hl": "#2b5953",
+        "hlText": "#eaf5f4",
+        "hlMute": "#b9ccc9",
+        "border": "#41504e",
+        "textContrast": 12.5,
+        "highlightContrast": 7.1
+      },
+      "hue": "teal",
+      "hueDeg": 172,
+      "files": {
+        "weasel": "weasel/turquoise.yaml",
+        "squirrel": "squirrel/turquoise.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-turquoise-light",
+          "dark": "fcitx5/pinshuo-turquoise-dark"
+        }
+      }
+    },
+    {
+      "id": "ultramarine",
+      "name": "群青",
+      "nameEn": "Ultramarine",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f0f1f7",
+        "text": "#131630",
+        "mute": "#656675",
+        "accent": "#1d2da5",
+        "label": "#1d2da5",
+        "hl": "#ccd0e9",
+        "hlText": "#131630",
+        "hlMute": "#4b4e68",
+        "border": "#c8cad3",
+        "textContrast": 15.7,
+        "highlightContrast": 11.6
+      },
+      "dark": {
+        "surface": "#1d1f2d",
+        "text": "#e3e5f2",
+        "mute": "#8a8c99",
+        "accent": "#5566e7",
+        "label": "#7785ec",
+        "hl": "#2a305a",
+        "hlText": "#e3e5f2",
+        "hlMute": "#acafc4",
+        "border": "#414350",
+        "textContrast": 13.0,
+        "highlightContrast": 10.0
+      },
+      "hue": "blue",
+      "hueDeg": 233,
+      "files": {
+        "weasel": "weasel/ultramarine.yaml",
+        "squirrel": "squirrel/ultramarine.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-ultramarine-light",
+          "dark": "fcitx5/pinshuo-ultramarine-dark"
+        }
+      }
+    },
+    {
+      "id": "vermilion",
+      "name": "丹",
+      "nameEn": "Vermilion",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6ecea",
+        "text": "#301712",
+        "mute": "#756562",
+        "accent": "#a32c14",
+        "label": "#a32c14",
+        "hl": "#e8cbc6",
+        "hlText": "#301712",
+        "hlMute": "#674d48",
+        "border": "#d2c6c3",
+        "textContrast": 14.4,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#261715",
+        "text": "#f3e5e2",
+        "mute": "#978886",
+        "accent": "#ee6144",
+        "label": "#ee6144",
+        "hl": "#562920",
+        "hlText": "#f3e5e2",
+        "hlMute": "#c4ada8",
+        "border": "#4b3c3a",
+        "textContrast": 14.1,
+        "highlightContrast": 9.9
+      },
+      "hue": "red",
+      "hueDeg": 10,
+      "files": {
+        "weasel": "weasel/vermilion.yaml",
+        "squirrel": "squirrel/vermilion.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-vermilion-light",
+          "dark": "fcitx5/pinshuo-vermilion-dark"
+        }
+      }
+    },
+    {
+      "id": "violet",
+      "name": "黛紫",
+      "nameEn": "Violet",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f4f0f7",
+        "text": "#241330",
+        "mute": "#6e6575",
+        "accent": "#6b259d",
+        "label": "#6b259d",
+        "hl": "#ddcde8",
+        "hlText": "#241330",
+        "hlMute": "#5b4b67",
+        "border": "#cfc8d3",
+        "textContrast": 15.4,
+        "highlightContrast": 11.5
+      },
+      "dark": {
+        "surface": "#261d2d",
+        "text": "#ece3f2",
+        "mute": "#938a99",
+        "accent": "#a95ddf",
+        "label": "#b26de2",
+        "hl": "#452c58",
+        "hlText": "#ece3f2",
+        "hlMute": "#baacc4",
+        "border": "#4a4150",
+        "textContrast": 13.0,
+        "highlightContrast": 9.6
+      },
+      "hue": "purple",
+      "hueDeg": 275,
+      "files": {
+        "weasel": "weasel/violet.yaml",
+        "squirrel": "squirrel/violet.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-violet-light",
+          "dark": "fcitx5/pinshuo-violet-dark"
+        }
+      }
+    },
+    {
+      "id": "wheat",
+      "name": "麦",
+      "nameEn": "Wheat",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f6f6f2",
+        "text": "#2b2717",
+        "mute": "#6b6a61",
+        "accent": "#706229",
+        "label": "#706229",
+        "hl": "#dfddd0",
+        "hlText": "#2b2717",
+        "hlMute": "#615e4e",
+        "border": "#d1d1cb",
+        "textContrast": 13.8,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#2b2922",
+        "text": "#f0eee5",
+        "mute": "#97958d",
+        "accent": "#cbb55d",
+        "label": "#cbb55d",
+        "hl": "#514b30",
+        "hlText": "#f0eee5",
+        "hlMute": "#c0bdaf",
+        "border": "#4e4c45",
+        "textContrast": 12.5,
+        "highlightContrast": 7.5
+      },
+      "hue": "yellow",
+      "hueDeg": 48,
+      "files": {
+        "weasel": "weasel/wheat.yaml",
+        "squirrel": "squirrel/wheat.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-wheat-light",
+          "dark": "fcitx5/pinshuo-wheat-dark"
+        }
+      }
+    },
+    {
+      "id": "willow",
+      "name": "柳绿",
+      "nameEn": "Willow",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f9f5",
+        "text": "#232d15",
+        "mute": "#686d61",
+        "accent": "#587e25",
+        "label": "#547823",
+        "hl": "#dce4d2",
+        "hlText": "#232d15",
+        "hlMute": "#5a644e",
+        "border": "#d1d4cd",
+        "textContrast": 13.6,
+        "highlightContrast": 11.0
+      },
+      "dark": {
+        "surface": "#2b3123",
+        "text": "#ebf1e4",
+        "mute": "#959b8d",
+        "accent": "#a1d65c",
+        "label": "#a1d65c",
+        "hl": "#475931",
+        "hlText": "#f4f7f0",
+        "hlMute": "#c6cdbe",
+        "border": "#4e5446",
+        "textContrast": 11.6,
+        "highlightContrast": 7.1
+      },
+      "hue": "green",
+      "hueDeg": 86,
+      "files": {
+        "weasel": "weasel/willow.yaml",
+        "squirrel": "squirrel/willow.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-willow-light",
+          "dark": "fcitx5/pinshuo-willow-dark"
+        }
+      }
+    },
+    {
+      "id": "wisteria",
+      "name": "紫藤",
+      "nameEn": "Wisteria",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "light": {
+        "surface": "#f7f5f9",
+        "text": "#20152d",
+        "mute": "#6d6874",
+        "accent": "#603795",
+        "label": "#603795",
+        "hl": "#ddd5e8",
+        "hlText": "#20152d",
+        "hlMute": "#594f65",
+        "border": "#d0cdd4",
+        "textContrast": 16.1,
+        "highlightContrast": 12.2
+      },
+      "dark": {
+        "surface": "#292331",
+        "text": "#eae4f1",
+        "mute": "#938d9b",
+        "accent": "#9d74d2",
+        "label": "#a782d7",
+        "hl": "#453658",
+        "hlText": "#eae4f1",
+        "hlMute": "#b8b0c3",
+        "border": "#4c4654",
+        "textContrast": 12.2,
+        "highlightContrast": 8.8
+      },
+      "hue": "purple",
+      "hueDeg": 266,
+      "files": {
+        "weasel": "weasel/wisteria.yaml",
+        "squirrel": "squirrel/wisteria.yaml",
+        "fcitx5": {
+          "light": "fcitx5/pinshuo-wisteria-light",
+          "dark": "fcitx5/pinshuo-wisteria-dark"
         }
       }
     }

@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/vermilion/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_vermilion_light":
+    name: "拼说丹浅色 / Pinshuo Vermilion Light"
+    author: "Pinshuo-org"
+    text_color: 0x121730
+    back_color: 0xeaecf6
+    border_color: 0xc3c6d2
+    hilited_text_color: 0x121730
+    hilited_back_color: 0xc6cbe8
+    candidate_text_color: 0x121730
+    candidate_back_color: 0xeaecf6
+    hilited_candidate_text_color: 0x121730
+    hilited_candidate_back_color: 0xc6cbe8
+    comment_text_color: 0x626575
+    hilited_comment_text_color: 0x484d67
+    label_color: 0x142ca3
+    hilited_candidate_label_color: 0x121730
+  "preset_color_schemes/pinshuo_vermilion_dark":
+    name: "拼说丹深色 / Pinshuo Vermilion Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe2e5f3
+    back_color: 0x151726
+    border_color: 0x3a3c4b
+    hilited_text_color: 0xe2e5f3
+    hilited_back_color: 0x202956
+    candidate_text_color: 0xe2e5f3
+    candidate_back_color: 0x151726
+    hilited_candidate_text_color: 0xe2e5f3
+    hilited_candidate_back_color: 0x202956
+    comment_text_color: 0x868897
+    hilited_comment_text_color: 0xa8adc4
+    label_color: 0x4461ee
+    hilited_candidate_label_color: 0xe2e5f3
+  style/color_scheme: pinshuo_vermilion_light
+  style/color_scheme_dark: pinshuo_vermilion_dark

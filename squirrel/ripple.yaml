@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/ripple/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_ripple_light":
+    name: "拼说碧波浅色 / Pinshuo Ripple Light"
+    author: "Pinshuo-org"
+    text_color: 0x2d2715
+    back_color: 0xf9f8f5
+    border_color: 0xd4d2cd
+    hilited_text_color: 0x2d2715
+    hilited_back_color: 0xeee6cf
+    candidate_text_color: 0x2d2715
+    candidate_back_color: 0xf9f8f5
+    hilited_candidate_text_color: 0x2d2715
+    hilited_candidate_back_color: 0xeee6cf
+    comment_text_color: 0x747168
+    hilited_comment_text_color: 0x67604d
+    label_color: 0x9b7913
+    hilited_candidate_label_color: 0x2d2715
+  "preset_color_schemes/pinshuo_ripple_dark":
+    name: "拼说碧波深色 / Pinshuo Ripple Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf1eee4
+    back_color: 0x312d23
+    border_color: 0x545046
+    hilited_text_color: 0xf2efe5
+    hilited_back_color: 0x5f522f
+    candidate_text_color: 0xf1eee4
+    candidate_back_color: 0x312d23
+    hilited_candidate_text_color: 0xf2efe5
+    hilited_candidate_back_color: 0x5f522f
+    comment_text_color: 0x9b978d
+    hilited_comment_text_color: 0xc8c3b3
+    label_color: 0xefc957
+    hilited_candidate_label_color: 0xf2efe5
+  style/color_scheme: pinshuo_ripple_light
+  style/color_scheme_dark: pinshuo_ripple_dark

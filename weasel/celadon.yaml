@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/celadon/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_celadon_light":
+    name: "拼说青瓷浅色 / Pinshuo Celadon Light"
+    author: "Pinshuo-org"
+    text_color: 0x282d15
+    back_color: 0xf8f9f5
+    border_color: 0xd3d4cd
+    hilited_text_color: 0x282d15
+    hilited_back_color: 0xdfe3d4
+    candidate_text_color: 0x282d15
+    candidate_back_color: 0xf8f9f5
+    hilited_candidate_text_color: 0x282d15
+    hilited_candidate_back_color: 0xdfe3d4
+    comment_text_color: 0x6b6d61
+    hilited_comment_text_color: 0x5f644e
+    label_color: 0x667632
+  "preset_color_schemes/pinshuo_celadon_dark":
+    name: "拼说青瓷深色 / Pinshuo Celadon Dark"
+    author: "Pinshuo-org"
+    text_color: 0xeef1e4
+    back_color: 0x2e3123
+    border_color: 0x515446
+    hilited_text_color: 0xf1f4e9
+    hilited_back_color: 0x4f5638
+    candidate_text_color: 0xeef1e4
+    candidate_back_color: 0x2e3123
+    hilited_candidate_text_color: 0xf1f4e9
+    hilited_candidate_back_color: 0x4f5638
+    comment_text_color: 0x989b8d
+    hilited_comment_text_color: 0xc7cabc
+    label_color: 0xb9cd7a
+  style/color_scheme: pinshuo_celadon_light  # 想用深色,改成 pinshuo_celadon_dark

@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/lilac/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_lilac_light":
+    name: "拼说丁香浅色 / Pinshuo Lilac Light"
+    author: "Pinshuo-org"
+    text_color: 0x2d1525
+    back_color: 0xf9f5f8
+    border_color: 0xd4cdd2
+    hilited_text_color: 0x2d1525
+    hilited_back_color: 0xe7d5e2
+    candidate_text_color: 0x2d1525
+    candidate_back_color: 0xf9f5f8
+    hilited_candidate_text_color: 0x2d1525
+    hilited_candidate_back_color: 0xe7d5e2
+    comment_text_color: 0x746870
+    hilited_comment_text_color: 0x654f5e
+    label_color: 0x913b74
+    hilited_candidate_label_color: 0x2d1525
+  "preset_color_schemes/pinshuo_lilac_dark":
+    name: "拼说丁香深色 / Pinshuo Lilac Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf1e4ed
+    back_color: 0x31232c
+    border_color: 0x54464f
+    hilited_text_color: 0xf1e4ed
+    hilited_back_color: 0x57374c
+    candidate_text_color: 0xf1e4ed
+    candidate_back_color: 0x31232c
+    hilited_candidate_text_color: 0xf1e4ed
+    hilited_candidate_back_color: 0x57374c
+    comment_text_color: 0x9b8d96
+    hilited_comment_text_color: 0xc3b0bd
+    label_color: 0xce78b2
+    hilited_candidate_label_color: 0xf1e4ed
+  style/color_scheme: pinshuo_lilac_light
+  style/color_scheme_dark: pinshuo_lilac_dark

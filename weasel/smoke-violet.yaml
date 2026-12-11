@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/smoke-violet/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_smoke_violet_light":
+    name: "拼说烟紫浅色 / Pinshuo Smoke Violet Light"
+    author: "Pinshuo-org"
+    text_color: 0x2b1726
+    back_color: 0xf6f2f5
+    border_color: 0xd1cbd0
+    hilited_text_color: 0x2b1726
+    hilited_back_color: 0xe1d5de
+    candidate_text_color: 0x2b1726
+    candidate_back_color: 0xf6f2f5
+    hilited_candidate_text_color: 0x2b1726
+    hilited_candidate_back_color: 0xe1d5de
+    comment_text_color: 0x72676f
+    hilited_comment_text_color: 0x62505d
+    label_color: 0x7c466f
+  "preset_color_schemes/pinshuo_smoke_violet_dark":
+    name: "拼说烟紫深色 / Pinshuo Smoke Violet Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf0e5ee
+    back_color: 0x2b2229
+    border_color: 0x4e454c
+    hilited_text_color: 0xf0e5ee
+    hilited_back_color: 0x4e3849
+    candidate_text_color: 0xf0e5ee
+    candidate_back_color: 0x2b2229
+    hilited_candidate_text_color: 0xf0e5ee
+    hilited_candidate_back_color: 0x4e3849
+    comment_text_color: 0x978d95
+    hilited_comment_text_color: 0xbfb1bd
+    label_color: 0xbe7eaf
+  style/color_scheme: pinshuo_smoke_violet_light  # 想用深色,改成 pinshuo_smoke_violet_dark

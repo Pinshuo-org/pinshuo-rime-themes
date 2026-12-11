@@ -16,7 +16,7 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 
 ## 主题
 
-五套,每套都有浅色和深色:黛青(`dai`)、靛蓝(`indigo`)、琥珀(`amber`)、胭脂(`rouge`)、苔绿(`moss`)。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
+100 套,每套都有浅色和深色,覆盖红、橙、黄、绿、青、蓝、紫、粉八个色系和一组中性色,例如黛青(`dai`)、靛蓝(`indigo`)、琥珀(`amber`)、胭脂(`rouge`)、苔绿(`moss`)、朱砂(`cinnabar`)、青瓷(`celadon`)、紫藤(`wisteria`)、墨(`ink`)。完整列表见展示站或 `themes/` 目录。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
 
 ## 安装
 
@@ -39,7 +39,7 @@ themes/<id>/theme.yaml            源
 weasel/<id>.yaml                  小狼毫补丁(浅、深两个配色)
 squirrel/<id>.yaml                鼠须管补丁(浅、深两个配色)
 fcitx5/pinshuo-<id>-<light|dark>/ fcitx5 主题目录
-scripts/                          generate.py 生成,check.py 检查,previews.py 画预览图
+scripts/                          generate.py 生成,check.py 检查
 site/                             展示站(Astro),site/src/data/themes.json 是生成的数据
 ```
 
@@ -47,7 +47,7 @@ site/                             展示站(Astro),site/src/data/themes.json 是
 
 ## 状态
 
-第一批五套主题已完成。展示站已按 100 套以上重新设计(搜索、色系筛选、按色号找),代码和发布流程已写好,站点上线还在准备中(见 `AGENTS.md` 的"部署状态")。还没有各平台的详细安装文档(`docs/install/`)。
+100 套主题已完成(浅、深各一组,对比度检查通过)。展示站按 100 套以上设计(搜索、色系筛选、按色号找),代码和发布流程已写好,站点上线还在准备中(见 `AGENTS.md` 的"部署状态")。还没有各平台的详细安装文档(`docs/install/`)。
 
 ## 许可证
 

@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/sandalwood/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_sandalwood_light":
+    name: "拼说檀浅色 / Pinshuo Sandalwood Light"
+    author: "Pinshuo-org"
+    text_color: 0x171d2b
+    back_color: 0xf2f3f6
+    border_color: 0xcbccd1
+    hilited_text_color: 0x171d2b
+    hilited_back_color: 0xd4d8e2
+    candidate_text_color: 0x171d2b
+    candidate_back_color: 0xf2f3f6
+    hilited_candidate_text_color: 0x171d2b
+    hilited_candidate_back_color: 0xd4d8e2
+    comment_text_color: 0x676b72
+    hilited_comment_text_color: 0x505562
+    label_color: 0x425480
+    hilited_candidate_label_color: 0x171d2b
+  "preset_color_schemes/pinshuo_sandalwood_dark":
+    name: "拼说檀深色 / Pinshuo Sandalwood Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5e8f0
+    back_color: 0x22242b
+    border_color: 0x45474e
+    hilited_text_color: 0xe5e8f0
+    hilited_back_color: 0x373e4f
+    candidate_text_color: 0xe5e8f0
+    candidate_back_color: 0x22242b
+    hilited_candidate_text_color: 0xe5e8f0
+    hilited_candidate_back_color: 0x373e4f
+    comment_text_color: 0x8d9097
+    hilited_comment_text_color: 0xb1b5c0
+    label_color: 0x7a90c2
+    hilited_candidate_label_color: 0xe5e8f0
+  style/color_scheme: pinshuo_sandalwood_light
+  style/color_scheme_dark: pinshuo_sandalwood_dark

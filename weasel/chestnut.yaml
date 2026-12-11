@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/chestnut/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_chestnut_light":
+    name: "拼说栗浅色 / Pinshuo Chestnut Light"
+    author: "Pinshuo-org"
+    text_color: 0x171e2b
+    back_color: 0xf2f4f6
+    border_color: 0xcbcdd1
+    hilited_text_color: 0x171e2b
+    hilited_back_color: 0xd2d9e4
+    candidate_text_color: 0x171e2b
+    candidate_back_color: 0xf2f4f6
+    hilited_candidate_text_color: 0x171e2b
+    hilited_candidate_back_color: 0xd2d9e4
+    comment_text_color: 0x676b72
+    hilited_comment_text_color: 0x4f5663
+    label_color: 0x34558d
+  "preset_color_schemes/pinshuo_chestnut_dark":
+    name: "拼说栗深色 / Pinshuo Chestnut Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5e9f0
+    back_color: 0x22252b
+    border_color: 0x45484e
+    hilited_text_color: 0xe5e9f0
+    hilited_back_color: 0x343f53
+    candidate_text_color: 0xe5e9f0
+    candidate_back_color: 0x22252b
+    hilited_candidate_text_color: 0xe5e9f0
+    hilited_candidate_back_color: 0x343f53
+    comment_text_color: 0x8d9197
+    hilited_comment_text_color: 0xb0b6c1
+    label_color: 0x6d91d0
+  style/color_scheme: pinshuo_chestnut_light  # 想用深色,改成 pinshuo_chestnut_dark

@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/magenta/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_magenta_light":
+    name: "拼说玫紫浅色 / Pinshuo Magenta Light"
+    author: "Pinshuo-org"
+    text_color: 0x2a1330
+    back_color: 0xf6f0f7
+    border_color: 0xd1c8d3
+    hilited_text_color: 0x2a1330
+    hilited_back_color: 0xe2cee7
+    candidate_text_color: 0x2a1330
+    candidate_back_color: 0xf6f0f7
+    hilited_candidate_text_color: 0x2a1330
+    hilited_candidate_back_color: 0xe2cee7
+    comment_text_color: 0x726575
+    hilited_comment_text_color: 0x614b67
+    label_color: 0x832999
+    hilited_candidate_label_color: 0x2a1330
+  "preset_color_schemes/pinshuo_magenta_dark":
+    name: "拼说玫紫深色 / Pinshuo Magenta Dark"
+    author: "Pinshuo-org"
+    text_color: 0xefe3f2
+    back_color: 0x2a1d2d
+    border_color: 0x4d4150
+    hilited_text_color: 0xefe3f2
+    hilited_back_color: 0x4f2d57
+    candidate_text_color: 0xefe3f2
+    candidate_back_color: 0x2a1d2d
+    hilited_candidate_text_color: 0xefe3f2
+    hilited_candidate_back_color: 0x4f2d57
+    comment_text_color: 0x968a99
+    hilited_comment_text_color: 0xbfacc3
+    label_color: 0xc361db
+    hilited_candidate_label_color: 0xefe3f2
+  style/color_scheme: pinshuo_magenta_light
+  style/color_scheme_dark: pinshuo_magenta_dark

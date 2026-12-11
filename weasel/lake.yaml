@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/lake/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_lake_light":
+    name: "拼说湖浅色 / Pinshuo Lake Light"
+    author: "Pinshuo-org"
+    text_color: 0x302e13
+    back_color: 0xf7f7f0
+    border_color: 0xd3d3c8
+    hilited_text_color: 0x302e13
+    hilited_back_color: 0xe2e1cd
+    candidate_text_color: 0x302e13
+    candidate_back_color: 0xf7f7f0
+    hilited_candidate_text_color: 0x302e13
+    hilited_candidate_back_color: 0xe2e1cd
+    comment_text_color: 0x6e6d5f
+    hilited_comment_text_color: 0x65644b
+    label_color: 0x7b7723
+  "preset_color_schemes/pinshuo_lake_dark":
+    name: "拼说湖深色 / Pinshuo Lake Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf2f1e3
+    back_color: 0x2d2c1d
+    border_color: 0x504f41
+    hilited_text_color: 0xf2f1e3
+    hilited_back_color: 0x56542e
+    candidate_text_color: 0xf2f1e3
+    candidate_back_color: 0x2d2c1d
+    hilited_candidate_text_color: 0xf2f1e3
+    hilited_candidate_back_color: 0x56542e
+    comment_text_color: 0x99988a
+    hilited_comment_text_color: 0xc6c5b1
+    label_color: 0xd9d363
+  style/color_scheme: pinshuo_lake_light  # 想用深色,改成 pinshuo_lake_dark

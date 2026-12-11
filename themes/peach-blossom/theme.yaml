@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: peach-blossom
+name: 桃红
+name_en: Peach Blossom
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#31232a"
+  text: "#f1e4ea"
+  accent: "#dd699f"
+light:
+  surface: "#f9f5f7"
+  text: "#2d1520"
+  accent: "#a12b62"

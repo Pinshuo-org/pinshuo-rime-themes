@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: star
+name: 星
+name_en: Star
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#1e1d2d"
+  text: "#e5e3f2"
+  accent: "#6253e9"
+light:
+  surface: "#f0f0f7"
+  text: "#151330"
+  accent: "#291ba7"

@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/pewter/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_pewter_light":
+    name: "拼说锡浅色 / Pinshuo Pewter Light"
+    author: "Pinshuo-org"
+    text_color: 0x281b1f
+    back_color: 0xf6f4f4
+    border_color: 0xd1cdce
+    hilited_text_color: 0x281b1f
+    hilited_back_color: 0xdfd9da
+    candidate_text_color: 0x281b1f
+    candidate_back_color: 0xf6f4f4
+    hilited_candidate_text_color: 0x281b1f
+    hilited_candidate_back_color: 0xdfd9da
+    comment_text_color: 0x716a6c
+    hilited_comment_text_color: 0x5f5457
+    label_color: 0x6d555d
+    hilited_candidate_label_color: 0x281b1f
+  "preset_color_schemes/pinshuo_pewter_dark":
+    name: "拼说锡深色 / Pinshuo Pewter Dark"
+    author: "Pinshuo-org"
+    text_color: 0xefe6e9
+    back_color: 0x262123
+    border_color: 0x4a4447
+    hilited_text_color: 0xefe6e9
+    hilited_back_color: 0x473b3f
+    candidate_text_color: 0xefe6e9
+    candidate_back_color: 0x262123
+    hilited_candidate_text_color: 0xefe6e9
+    hilited_candidate_back_color: 0x473b3f
+    comment_text_color: 0x958d90
+    hilited_comment_text_color: 0xbdb3b6
+    label_color: 0xaf8e99
+    hilited_candidate_label_color: 0xefe6e9
+  style/color_scheme: pinshuo_pewter_light
+  style/color_scheme_dark: pinshuo_pewter_dark
