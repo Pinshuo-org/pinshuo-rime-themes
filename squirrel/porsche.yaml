@@ -8,31 +8,31 @@ patch:
     text_color: 0x171521
     back_color: 0xf6f5fb
     border_color: 0xcecdd4
-    hilited_text_color: 0x171521
-    hilited_back_color: 0xd1cbf5
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x1800b3
     candidate_text_color: 0x171521
     candidate_back_color: 0xf6f5fb
-    hilited_candidate_text_color: 0x171521
-    hilited_candidate_back_color: 0xd1cbf5
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x1800b3
     comment_text_color: 0x6f6e76
-    hilited_comment_text_color: 0x4f4c60
+    hilited_comment_text_color: 0xcec9ef
     label_color: 0x1c00d5
-    hilited_candidate_label_color: 0x171521
+    hilited_candidate_label_color: 0xffffff
   "preset_color_schemes/pinshuo_porsche_dark":
     name: "拼说保时捷深色 / Pinshuo Porsche Dark"
     author: "Pinshuo-org"
     text_color: 0xeae9f1
     back_color: 0x151419
     border_color: 0x3b3a40
-    hilited_text_color: 0xeae9f1
-    hilited_back_color: 0x241e4d
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x7c6bf4
     candidate_text_color: 0xeae9f1
     candidate_back_color: 0x151419
-    hilited_candidate_text_color: 0xeae9f1
-    hilited_candidate_back_color: 0x241e4d
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x7c6bf4
     comment_text_color: 0x8a8990
-    hilited_comment_text_color: 0xaeacc0
+    hilited_comment_text_color: 0x231e44
     label_color: 0x523cf0
-    hilited_candidate_label_color: 0xeae9f1
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_porsche_light
   style/color_scheme_dark: pinshuo_porsche_dark

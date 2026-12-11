@@ -8,31 +8,31 @@ patch:
     text_color: 0x261424
     back_color: 0xfaf5f9
     border_color: 0xd4cdd3
-    hilited_text_color: 0x261424
-    hilited_back_color: 0xe1d1df
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x691f61
     candidate_text_color: 0x261424
     candidate_back_color: 0xfaf5f9
-    hilited_candidate_text_color: 0x261424
-    hilited_candidate_back_color: 0xe1d1df
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x691f61
     comment_text_color: 0x716770
-    hilited_comment_text_color: 0x5e4d5c
+    hilited_comment_text_color: 0xd5c0d3
     label_color: 0x691f61
-    hilited_candidate_label_color: 0x261424
+    hilited_candidate_label_color: 0xffffff
   "preset_color_schemes/pinshuo_slack_dark":
     name: "拼说Slack深色 / Pinshuo Slack Dark"
     author: "Pinshuo-org"
     text_color: 0xf2e8f0
     back_color: 0x1c141a
     border_color: 0x433a41
-    hilited_text_color: 0xf2e8f0
-    hilited_back_color: 0x44273f
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xcc7fc2
     candidate_text_color: 0xf2e8f0
     candidate_back_color: 0x1c141a
-    hilited_candidate_text_color: 0xf2e8f0
-    hilited_candidate_back_color: 0x44273f
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xcc7fc2
     comment_text_color: 0x928990
-    hilited_comment_text_color: 0xbeaebb
+    hilited_comment_text_color: 0x392436
     label_color: 0xc265b5
-    hilited_candidate_label_color: 0xf2e8f0
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_slack_light
   style/color_scheme_dark: pinshuo_slack_dark

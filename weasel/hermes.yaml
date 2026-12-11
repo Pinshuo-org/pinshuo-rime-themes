@@ -8,14 +8,14 @@ patch:
     text_color: 0x121926
     back_color: 0xf2f6fc
     border_color: 0xcaced5
-    hilited_text_color: 0x121926
-    hilited_back_color: 0xcedffa
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x2170f3
     candidate_text_color: 0x121926
     candidate_back_color: 0xf2f6fc
-    hilited_candidate_text_color: 0x121926
-    hilited_candidate_back_color: 0xcedffa
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x2170f3
     comment_text_color: 0x656a72
-    hilited_comment_text_color: 0x4b5466
+    hilited_comment_text_color: 0x091f44
     label_color: 0x174eaa
   "preset_color_schemes/pinshuo_hermes_dark":
     name: "拼说爱马仕深色 / Pinshuo Hermès Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe7ecf3
     back_color: 0x13161c
     border_color: 0x393d43
-    hilited_text_color: 0xe7ecf3
-    hilited_back_color: 0x1f3252
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x478bff
     candidate_text_color: 0xe7ecf3
     candidate_back_color: 0x13161c
-    hilited_candidate_text_color: 0xe7ecf3
-    hilited_candidate_back_color: 0x1f3252
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x478bff
     comment_text_color: 0x888c92
-    hilited_comment_text_color: 0xabb4c3
+    hilited_comment_text_color: 0x142747
     label_color: 0x478bff
   style/color_scheme: pinshuo_hermes_light  # 想用深色,改成 pinshuo_hermes_dark

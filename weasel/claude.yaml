@@ -8,14 +8,14 @@ patch:
     text_color: 0x171c24
     back_color: 0xf4f7fa
     border_color: 0xccd0d3
-    hilited_text_color: 0x171c24
-    hilited_back_color: 0xd9e1f4
+    hilited_text_color: 0x010102
+    hilited_back_color: 0x617fdb
     candidate_text_color: 0x171c24
     candidate_back_color: 0xf4f7fa
-    hilited_candidate_text_color: 0x171c24
-    hilited_candidate_back_color: 0xd9e1f4
+    hilited_candidate_text_color: 0x010102
+    hilited_candidate_back_color: 0x617fdb
     comment_text_color: 0x686c70
-    hilited_comment_text_color: 0x515763
+    hilited_comment_text_color: 0x1c253f
     label_color: 0x4159a3
   "preset_color_schemes/pinshuo_claude_dark":
     name: "拼说Claude深色 / Pinshuo Claude Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe5ebf2
     back_color: 0x15181c
     border_color: 0x3a3e43
-    hilited_text_color: 0xe5ebf2
-    hilited_back_color: 0x2b344c
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x6f8de5
     candidate_text_color: 0xe5ebf2
     candidate_back_color: 0x15181c
-    hilited_candidate_text_color: 0xe5ebf2
-    hilited_candidate_back_color: 0x2b344c
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x6f8de5
     comment_text_color: 0x878c92
-    hilited_comment_text_color: 0xadb4c0
+    hilited_comment_text_color: 0x1f2740
     label_color: 0x6f8de5
   style/color_scheme: pinshuo_claude_light  # 想用深色,改成 pinshuo_claude_dark

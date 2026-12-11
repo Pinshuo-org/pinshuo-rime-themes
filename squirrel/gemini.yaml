@@ -8,31 +8,31 @@ patch:
     text_color: 0x2b1719
     back_color: 0xfcf4f5
     border_color: 0xd6cccd
-    hilited_text_color: 0x2b1719
-    hilited_back_color: 0xf8dade
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xb24752
     candidate_text_color: 0x2b1719
     candidate_back_color: 0xfcf4f5
-    hilited_candidate_text_color: 0x2b1719
-    hilited_candidate_back_color: 0xf8dade
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xb24752
     comment_text_color: 0x746869
-    hilited_comment_text_color: 0x695254
+    hilited_comment_text_color: 0xeaced1
     label_color: 0xdb5766
-    hilited_candidate_label_color: 0x2b1719
+    hilited_candidate_label_color: 0xffffff
   "preset_color_schemes/pinshuo_gemini_dark":
     name: "拼说Gemini深色 / Pinshuo Gemini Dark"
     author: "Pinshuo-org"
     text_color: 0xfaeaec
     back_color: 0x241516
     border_color: 0x4b3b3d
-    hilited_text_color: 0xfaeaec
-    hilited_back_color: 0x592c33
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xff869c
     candidate_text_color: 0xfaeaec
     candidate_back_color: 0x241516
-    hilited_candidate_text_color: 0xfaeaec
-    hilited_candidate_back_color: 0x592c33
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xff869c
     comment_text_color: 0x9a8a8c
-    hilited_comment_text_color: 0xcab1b4
+    hilited_comment_text_color: 0x47252c
     label_color: 0xff758e
-    hilited_candidate_label_color: 0xfaeaec
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_gemini_light
   style/color_scheme_dark: pinshuo_gemini_dark

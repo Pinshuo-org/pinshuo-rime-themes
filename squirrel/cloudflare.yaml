@@ -8,31 +8,31 @@ patch:
     text_color: 0x121b26
     back_color: 0xf3f7fc
     border_color: 0xcbcfd5
-    hilited_text_color: 0x121b26
-    hilited_back_color: 0xcfe3fa
+    hilited_text_color: 0x0a0f15
+    hilited_back_color: 0x2080f3
     candidate_text_color: 0x121b26
     candidate_back_color: 0xf3f7fc
-    hilited_candidate_text_color: 0x121b26
-    hilited_candidate_back_color: 0xcfe3fa
+    hilited_candidate_text_color: 0x0a0f15
+    hilited_candidate_back_color: 0x2080f3
     comment_text_color: 0x656b72
-    hilited_comment_text_color: 0x4b5766
+    hilited_comment_text_color: 0x0f2c4f
     label_color: 0x165aaa
-    hilited_candidate_label_color: 0x121b26
+    hilited_candidate_label_color: 0x0a0f15
   "preset_color_schemes/pinshuo_cloudflare_dark":
     name: "拼说Cloudflare深色 / Pinshuo Cloudflare Dark"
     author: "Pinshuo-org"
     text_color: 0xe5ecf4
     back_color: 0x13171c
     border_color: 0x393d43
-    hilited_text_color: 0xe5ecf4
-    hilited_back_color: 0x203651
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x4a9af7
     candidate_text_color: 0xe5ecf4
     candidate_back_color: 0x13171c
-    hilited_candidate_text_color: 0xe5ecf4
-    hilited_candidate_back_color: 0x203651
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x4a9af7
     comment_text_color: 0x878c93
-    hilited_comment_text_color: 0xaab6c3
+    hilited_comment_text_color: 0x152b45
     label_color: 0x4a9af7
-    hilited_candidate_label_color: 0xe5ecf4
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_cloudflare_light
   style/color_scheme_dark: pinshuo_cloudflare_dark

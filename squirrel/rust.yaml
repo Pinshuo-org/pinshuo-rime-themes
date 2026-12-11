@@ -8,31 +8,31 @@ patch:
     text_color: 0x141a26
     back_color: 0xf4f6fa
     border_color: 0xccced4
-    hilited_text_color: 0x141a26
-    hilited_back_color: 0xcdd7ef
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x0c379a
     candidate_text_color: 0x141a26
     candidate_back_color: 0xf4f6fa
-    hilited_candidate_text_color: 0x141a26
-    hilited_candidate_back_color: 0xcdd7ef
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x0c379a
     comment_text_color: 0x676a71
-    hilited_comment_text_color: 0x4b5362
+    hilited_comment_text_color: 0xc2cce5
     label_color: 0x0e41b7
-    hilited_candidate_label_color: 0x141a26
+    hilited_candidate_label_color: 0xffffff
   "preset_color_schemes/pinshuo_rust_dark":
     name: "拼说Rust深色 / Pinshuo Rust Dark"
     author: "Pinshuo-org"
     text_color: 0xe7ebf2
     back_color: 0x13161c
     border_color: 0x393c43
-    hilited_text_color: 0xe7ebf2
-    hilited_back_color: 0x2e384b
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x84a5de
     candidate_text_color: 0xe7ebf2
     candidate_back_color: 0x13161c
-    hilited_candidate_text_color: 0xe7ebf2
-    hilited_candidate_back_color: 0x2e384b
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x84a5de
     comment_text_color: 0x888b92
-    hilited_comment_text_color: 0xb0b5c0
+    hilited_comment_text_color: 0x252e3e
     label_color: 0x84a5de
-    hilited_candidate_label_color: 0xe7ebf2
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_rust_light
   style/color_scheme_dark: pinshuo_rust_dark

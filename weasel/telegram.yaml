@@ -8,14 +8,14 @@ patch:
     text_color: 0x2b2117
     back_color: 0xfbf8f4
     border_color: 0xd6d1cc
-    hilited_text_color: 0x2b2117
-    hilited_back_color: 0xf9ebd2
+    hilited_text_color: 0x1a140e
+    hilited_back_color: 0xeeab2a
     candidate_text_color: 0x2b2117
     candidate_back_color: 0xfbf8f4
-    hilited_candidate_text_color: 0x2b2117
-    hilited_candidate_back_color: 0xf9ebd2
+    hilited_candidate_text_color: 0x1a140e
+    hilited_candidate_back_color: 0xeeab2a
     comment_text_color: 0x746e68
-    hilited_comment_text_color: 0x695e4f
+    hilited_comment_text_color: 0x4d3814
     label_color: 0x9b6f1b
   "preset_color_schemes/pinshuo_telegram_dark":
     name: "拼说Telegram深色 / Pinshuo Telegram Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf9f7f5
     back_color: 0x2b2117
     border_color: 0x50483f
-    hilited_text_color: 0xf9f7f5
-    hilited_back_color: 0x5b4520
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xf4b53d
     candidate_text_color: 0xf9f7f5
     candidate_back_color: 0x2b2117
-    hilited_candidate_text_color: 0xf9f7f5
-    hilited_candidate_back_color: 0x5b4520
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xf4b53d
     comment_text_color: 0x9c9791
-    hilited_comment_text_color: 0xcac1b5
+    hilited_comment_text_color: 0x443311
     label_color: 0xf4b53d
   style/color_scheme: pinshuo_telegram_light  # 想用深色,改成 pinshuo_telegram_dark

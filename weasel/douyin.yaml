@@ -8,14 +8,14 @@ patch:
     text_color: 0x231816
     back_color: 0xf8f6f8
     border_color: 0xd2cecf
-    hilited_text_color: 0x231816
-    hilited_back_color: 0xdcd4f9
+    hilited_text_color: 0x020101
+    hilited_back_color: 0x8061fe
     candidate_text_color: 0x231816
     candidate_back_color: 0xf8f6f8
-    hilited_candidate_text_color: 0x231816
-    hilited_candidate_back_color: 0xdcd4f9
+    hilited_candidate_text_color: 0x020101
+    hilited_candidate_back_color: 0x8061fe
     comment_text_color: 0x76706f
-    hilited_comment_text_color: 0x5b505a
+    hilited_comment_text_color: 0x251c48
     label_color: 0x4423cb
   "preset_color_schemes/pinshuo_douyin_dark":
     name: "拼说抖音深色 / Pinshuo Douyin Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf5f1f1
     back_color: 0x231816
     border_color: 0x493f3d
-    hilited_text_color: 0xf5f1f1
-    hilited_back_color: 0x32204e
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x7d5eff
     candidate_text_color: 0xf5f1f1
     candidate_back_color: 0x231816
-    hilited_candidate_text_color: 0xf5f1f1
-    hilited_candidate_back_color: 0x32204e
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x7d5eff
     comment_text_color: 0x978f8e
-    hilited_comment_text_color: 0xbab2c0
+    hilited_comment_text_color: 0x231a47
     label_color: 0x603bff
   style/color_scheme: pinshuo_douyin_light  # 想用深色,改成 pinshuo_douyin_dark

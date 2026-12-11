@@ -9,13 +9,13 @@ patch:
     back_color: 0xf6faf3
     border_color: 0xced3cb
     hilited_text_color: 0x1a2214
-    hilited_back_color: 0xe1f0d2
+    hilited_back_color: 0x7cc231
     candidate_text_color: 0x1a2214
     candidate_back_color: 0xf6faf3
     hilited_candidate_text_color: 0x1a2214
-    hilited_candidate_back_color: 0xe1f0d2
+    hilited_candidate_back_color: 0x7cc231
     comment_text_color: 0x6a7066
-    hilited_comment_text_color: 0x56604d
+    hilited_comment_text_color: 0x2d4318
     label_color: 0x517e20
   "preset_color_schemes/pinshuo_qq_music_dark":
     name: "拼说QQ音乐深色 / Pinshuo QQ Music Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xecf3e8
     back_color: 0x181d14
     border_color: 0x3e443a
-    hilited_text_color: 0xecf3e8
-    hilited_back_color: 0x34491e
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x8cd63d
     candidate_text_color: 0xecf3e8
     candidate_back_color: 0x181d14
-    hilited_candidate_text_color: 0xecf3e8
-    hilited_candidate_back_color: 0x34491e
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x8cd63d
     comment_text_color: 0x8d9389
-    hilited_comment_text_color: 0xb5c0ab
+    hilited_comment_text_color: 0x273c11
     label_color: 0x8cd63d
   style/color_scheme: pinshuo_qq_music_light  # 想用深色,改成 pinshuo_qq_music_dark

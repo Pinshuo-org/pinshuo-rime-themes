@@ -8,14 +8,14 @@ patch:
     text_color: 0x291915
     back_color: 0xfbf6f4
     border_color: 0xd5cecc
-    hilited_text_color: 0x291915
-    hilited_back_color: 0xeedad5
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xa5513c
     candidate_text_color: 0x291915
     candidate_back_color: 0xfbf6f4
-    hilited_candidate_text_color: 0x291915
-    hilited_candidate_back_color: 0xeedad5
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xa5513c
     comment_text_color: 0x736a67
-    hilited_comment_text_color: 0x64534f
+    hilited_comment_text_color: 0xe7d1cb
     label_color: 0xac543e
   "preset_color_schemes/pinshuo_midjourney_dark":
     name: "拼说Midjourney深色 / Pinshuo Midjourney Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf6ece9
     back_color: 0x211512
     border_color: 0x473c39
-    hilited_text_color: 0xf6ece9
-    hilited_back_color: 0x4e2f27
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xe09480
     candidate_text_color: 0xf6ece9
     candidate_back_color: 0x211512
-    hilited_candidate_text_color: 0xf6ece9
-    hilited_candidate_back_color: 0x4e2f27
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xe09480
     comment_text_color: 0x968b88
-    hilited_comment_text_color: 0xc3b3af
+    hilited_comment_text_color: 0x3f2924
     label_color: 0xdb826b
   style/color_scheme: pinshuo_midjourney_light  # 想用深色,改成 pinshuo_midjourney_dark

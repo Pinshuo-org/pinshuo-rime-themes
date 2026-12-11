@@ -8,14 +8,14 @@ patch:
     text_color: 0x291d14
     back_color: 0xfbf7f3
     border_color: 0xd5d0cb
-    hilited_text_color: 0x291d14
-    hilited_back_color: 0xf0e0ca
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x975b00
     candidate_text_color: 0x291d14
     candidate_back_color: 0xfbf7f3
-    hilited_candidate_text_color: 0x291d14
-    hilited_candidate_back_color: 0xf0e0ca
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x975b00
     comment_text_color: 0x736c66
-    hilited_comment_text_color: 0x65584b
+    hilited_comment_text_color: 0xe5d6bf
     label_color: 0xba7000
   "preset_color_schemes/pinshuo_paypal_dark":
     name: "拼说PayPal深色 / Pinshuo PayPal Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf6efe8
     back_color: 0x221914
     border_color: 0x48403a
-    hilited_text_color: 0xf6efe8
-    hilited_back_color: 0x4d371d
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xda9f4a
     candidate_text_color: 0xf6efe8
     candidate_back_color: 0x221914
-    hilited_candidate_text_color: 0xf6efe8
-    hilited_candidate_back_color: 0x4d371d
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xda9f4a
     comment_text_color: 0x978f89
-    hilited_comment_text_color: 0xc3b8ab
+    hilited_comment_text_color: 0x3d2c15
     label_color: 0xd69538
   style/color_scheme: pinshuo_paypal_light  # 想用深色,改成 pinshuo_paypal_dark

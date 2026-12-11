@@ -8,14 +8,14 @@ patch:
     text_color: 0x10162c
     back_color: 0xf3f5fa
     border_color: 0xcacdd5
-    hilited_text_color: 0x10162c
-    hilited_back_color: 0xcfdaf7
+    hilited_text_color: 0x010102
+    hilited_back_color: 0x4a74ed
     candidate_text_color: 0x10162c
     candidate_back_color: 0xf3f5fa
-    hilited_candidate_text_color: 0x10162c
-    hilited_candidate_back_color: 0xcfdaf7
+    hilited_candidate_text_color: 0x010102
+    hilited_candidate_back_color: 0x4a74ed
     comment_text_color: 0x646874
-    hilited_comment_text_color: 0x495169
+    hilited_comment_text_color: 0x152144
     label_color: 0x1a43ba
   "preset_color_schemes/pinshuo_ubuntu_dark":
     name: "拼说Ubuntu深色 / Pinshuo Ubuntu Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf1eaf4
     back_color: 0x1e002c
     border_color: 0x442a50
-    hilited_text_color: 0xf1eaf4
-    hilited_back_color: 0x261a5b
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x4672f1
     candidate_text_color: 0xf1eaf4
     candidate_back_color: 0x1e002c
-    hilited_candidate_text_color: 0xf1eaf4
-    hilited_candidate_back_color: 0x261a5b
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x4672f1
     comment_text_color: 0x92819a
-    hilited_comment_text_color: 0xb4acc6
+    hilited_comment_text_color: 0x142043
     label_color: 0x3e6cf0
   style/color_scheme: pinshuo_ubuntu_light  # 想用深色,改成 pinshuo_ubuntu_dark

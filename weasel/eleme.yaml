@@ -8,14 +8,14 @@ patch:
     text_color: 0x291f12
     back_color: 0xfef9f1
     border_color: 0xd8d2c9
-    hilited_text_color: 0x291f12
-    hilited_back_color: 0xfeebc8
+    hilited_text_color: 0x151009
+    hilited_back_color: 0xffa600
     candidate_text_color: 0x291f12
     candidate_back_color: 0xfef9f1
-    hilited_candidate_text_color: 0x291f12
-    hilited_candidate_back_color: 0xfeebc8
+    hilited_candidate_text_color: 0x151009
+    hilited_candidate_back_color: 0xffa600
     comment_text_color: 0x746e65
-    hilited_comment_text_color: 0x695c49
+    hilited_comment_text_color: 0x523706
     label_color: 0xb37400
   "preset_color_schemes/pinshuo_eleme_dark":
     name: "拼说饿了么深色 / Pinshuo Ele.me Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xfaf2e8
     back_color: 0x261c12
     border_color: 0x4c4339
-    hilited_text_color: 0xfaf2e8
-    hilited_back_color: 0x5a411b
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xffb638
     candidate_text_color: 0xfaf2e8
     candidate_back_color: 0x261c12
-    hilited_candidate_text_color: 0xfaf2e8
-    hilited_candidate_back_color: 0x5a411b
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xffb638
     comment_text_color: 0x9b9288
-    hilited_comment_text_color: 0xcabdab
+    hilited_comment_text_color: 0x473310
     label_color: 0xffb638
   style/color_scheme: pinshuo_eleme_light  # 想用深色,改成 pinshuo_eleme_dark

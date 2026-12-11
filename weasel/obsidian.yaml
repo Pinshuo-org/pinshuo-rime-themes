@@ -8,14 +8,14 @@ patch:
     text_color: 0x29171c
     back_color: 0xfcf4f6
     border_color: 0xd6cccf
-    hilited_text_color: 0x29171c
-    hilited_back_color: 0xf9d4e1
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xc93169
     candidate_text_color: 0x29171c
     candidate_back_color: 0xfcf4f6
-    hilited_candidate_text_color: 0x29171c
-    hilited_candidate_back_color: 0xf9d4e1
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xc93169
     comment_text_color: 0x74686b
-    hilited_comment_text_color: 0x685057
+    hilited_comment_text_color: 0xf2cbd9
     label_color: 0xed3a7c
   "preset_color_schemes/pinshuo_obsidian_dark":
     name: "拼说Obsidian深色 / Pinshuo Obsidian Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf6eaed
     back_color: 0x221518
     border_color: 0x483b3e
-    hilited_text_color: 0xf6eaed
-    hilited_back_color: 0x572a38
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xff7fab
     candidate_text_color: 0xf6eaed
     candidate_back_color: 0x221518
-    hilited_candidate_text_color: 0xf6eaed
-    hilited_candidate_back_color: 0x572a38
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xff7fab
     comment_text_color: 0x978a8d
-    hilited_comment_text_color: 0xc6b1b7
+    hilited_comment_text_color: 0x472430
     label_color: 0xff6e9f
   style/color_scheme: pinshuo_obsidian_light  # 想用深色,改成 pinshuo_obsidian_dark

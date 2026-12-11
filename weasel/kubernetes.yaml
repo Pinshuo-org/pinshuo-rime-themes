@@ -8,14 +8,14 @@ patch:
     text_color: 0x2b1d15
     back_color: 0xfcf7f4
     border_color: 0xd6d0cc
-    hilited_text_color: 0x2b1d15
-    hilited_back_color: 0xf8dfd3
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xae5226
     candidate_text_color: 0x2b1d15
     candidate_back_color: 0xfcf7f4
-    hilited_candidate_text_color: 0x2b1d15
-    hilited_candidate_back_color: 0xf8dfd3
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xae5226
     comment_text_color: 0x746c67
-    hilited_comment_text_color: 0x69574e
+    hilited_comment_text_color: 0xe9d1c5
     label_color: 0xda6730
   "preset_color_schemes/pinshuo_kubernetes_dark":
     name: "拼说Kubernetes深色 / Pinshuo Kubernetes Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf8eee9
     back_color: 0x241914
     border_color: 0x4a3f3a
-    hilited_text_color: 0xf8eee9
-    hilited_back_color: 0x553526
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xf19668
     candidate_text_color: 0xf8eee9
     candidate_back_color: 0x241914
-    hilited_candidate_text_color: 0xf8eee9
-    hilited_candidate_back_color: 0x553526
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xf19668
     comment_text_color: 0x998e89
-    hilited_comment_text_color: 0xc7b7ae
+    hilited_comment_text_color: 0x432a1d
     label_color: 0xf08f5e
   style/color_scheme: pinshuo_kubernetes_light  # 想用深色,改成 pinshuo_kubernetes_dark

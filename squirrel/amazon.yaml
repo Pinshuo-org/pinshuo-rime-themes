@@ -8,31 +8,31 @@ patch:
     text_color: 0x2c241d
     back_color: 0xf9f7f6
     border_color: 0xd4d1cf
-    hilited_text_color: 0x2c241d
-    hilited_back_color: 0xd2e2f3
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x167ce5
     candidate_text_color: 0x2c241d
     candidate_back_color: 0xf9f7f6
-    hilited_candidate_text_color: 0x2c241d
-    hilited_candidate_back_color: 0xd2e2f3
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x167ce5
     comment_text_color: 0x746f6c
-    hilited_comment_text_color: 0x5e5d5d
+    hilited_comment_text_color: 0x062340
     label_color: 0x0d5bab
-    hilited_candidate_label_color: 0x2c241d
+    hilited_candidate_label_color: 0x000000
   "preset_color_schemes/pinshuo_amazon_dark":
     name: "拼说亚马逊深色 / Pinshuo Amazon Dark"
     author: "Pinshuo-org"
     text_color: 0xf7f4f2
     back_color: 0x3e2f23
     border_color: 0x5f5248
-    hilited_text_color: 0xf7f4f2
-    hilited_back_color: 0x3a4a58
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x2e9fff
     candidate_text_color: 0xf7f4f2
     candidate_back_color: 0x3e2f23
-    hilited_candidate_text_color: 0xf7f4f2
-    hilited_candidate_back_color: 0x3a4a58
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x2e9fff
     comment_text_color: 0xa49b95
-    hilited_comment_text_color: 0xbec1c4
+    hilited_comment_text_color: 0x0d2d47
     label_color: 0x2e9fff
-    hilited_candidate_label_color: 0xf7f4f2
+    hilited_candidate_label_color: 0x000000
   style/color_scheme: pinshuo_amazon_light
   style/color_scheme_dark: pinshuo_amazon_dark

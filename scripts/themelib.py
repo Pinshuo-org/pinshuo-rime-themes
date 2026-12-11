@@ -74,14 +74,37 @@ def mix(a, b, t):
     return tuple(a[i] * (1 - t) + b[i] * t for i in range(3))
 
 
-def ensure(fg, bg, target):
-    """把 fg 朝远离 bg 的方向推(深底朝白,浅底朝黑),直到对比度达到 target。"""
-    pole = WHITE if lum(bg) < 0.4 else BLACK
+def ensure_pole(fg, bg, target, pole):
+    """把 fg 朝指定极点(WHITE 或 BLACK)推,直到对比度达到 target。"""
     for step in range(21):
         c = mix(fg, pole, step / 20)
         if contrast(c, bg) >= target:
             return c
     return pole
+
+
+def ensure(fg, bg, target):
+    """把 fg 朝远离 bg 的方向推(深底朝白,浅底朝黑),直到对比度达到 target。"""
+    return ensure_pole(fg, bg, target, WHITE if lum(bg) < 0.4 else BLACK)
+
+
+def derive_highlight(fg, accent):
+    """以品牌 accent 为基准推导高亮底与高亮文字:尽量保持品牌原色,仅在无法满足 7.1 对比度时做最小偏移。"""
+    best = None
+    for pole in (WHITE, BLACK):
+        opp = BLACK if pole == WHITE else WHITE
+        for k in range(101):
+            t = k / 100
+            cand = mix(accent, opp, t)
+            if contrast(pole, cand) >= 7.15:
+                same_polarity = (pole == BLACK and lum(fg) < 0.2) or (pole == WHITE and lum(fg) > 0.5)
+                ht = ensure_pole(fg if same_polarity else pole, cand, 7.15, pole)
+                if best is None or t < best[0]:
+                    best = (t, cand, ht, pole)
+                break
+    _, hl, hl_text, hl_pole = best
+    hl_mute = ensure_pole(mix(hl_text, hl, 0.28), hl, 4.65, hl_pole)
+    return hl, hl_text, hl_mute
 
 
 def derive(base):
@@ -92,9 +115,7 @@ def derive(base):
     dark = lum(surface) < 0.4
     text = ensure(fg, surface, 7.1)
     mute = ensure(mix(text, surface, 0.45), surface, 4.6)
-    hl = mix(surface, accent, 0.24 if dark else 0.17)
-    hl_text = ensure(text, hl, 7.1)
-    hl_mute = ensure(mix(hl_text, hl, 0.3), hl, 4.6)
+    hl, hl_text, hl_mute = derive_highlight(fg, accent)
     border = mix(surface, text, 0.18)
     label = ensure(accent, surface, 4.6)
     return {
@@ -250,14 +271,14 @@ def render_fcitx5(t, variant):
 
 # 展示站按"色相家族"筛选主题。家族由浅色强调色的色相(HSL)决定,边界写在这里,站点只读结果。
 HUE_FAMILIES = (
-    ("red", 338, 15),
+    ("red", 345, 15),
     ("orange", 15, 45),
     ("yellow", 45, 70),
     ("green", 70, 165),
-    ("teal", 165, 200),
-    ("blue", 200, 255),
+    ("teal", 165, 195),
+    ("blue", 195, 255),
     ("purple", 255, 315),
-    ("pink", 315, 338),
+    ("pink", 315, 345),
 )
 
 

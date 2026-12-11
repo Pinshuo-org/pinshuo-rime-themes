@@ -8,14 +8,14 @@ patch:
     text_color: 0x1c1821
     back_color: 0xf8f6fd
     border_color: 0xd0ced5
-    hilited_text_color: 0x1c1821
-    hilited_back_color: 0xe8e0fd
+    hilited_text_color: 0x121015
+    hilited_back_color: 0x9972fb
     candidate_text_color: 0x1c1821
     candidate_back_color: 0xf8f6fd
-    hilited_candidate_text_color: 0x1c1821
-    hilited_candidate_back_color: 0xe8e0fd
+    hilited_candidate_text_color: 0x121015
+    hilited_candidate_back_color: 0x9972fb
     comment_text_color: 0x6c6970
-    hilited_comment_text_color: 0x595463
+    hilited_comment_text_color: 0x32274d
     label_color: 0x6b50b0
   "preset_color_schemes/pinshuo_bilibili_dark":
     name: "拼说哔哩哔哩深色 / Pinshuo Bilibili Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xede9f2
     back_color: 0x19171a
     border_color: 0x3f3d41
-    hilited_text_color: 0xede9f2
-    hilited_back_color: 0x3b3151
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xa885ff
     candidate_text_color: 0xede9f2
     candidate_back_color: 0x19171a
-    hilited_candidate_text_color: 0xede9f2
-    hilited_candidate_back_color: 0x3b3151
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xa885ff
     comment_text_color: 0x8e8b91
-    hilited_comment_text_color: 0xb8b2c2
+    hilited_comment_text_color: 0x2f2547
     label_color: 0xa885ff
   style/color_scheme: pinshuo_bilibili_light  # 想用深色,改成 pinshuo_bilibili_dark

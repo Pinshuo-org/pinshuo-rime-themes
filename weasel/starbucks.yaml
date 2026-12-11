@@ -8,14 +8,14 @@ patch:
     text_color: 0x1b2113
     back_color: 0xf6f9f3
     border_color: 0xcfd2cb
-    hilited_text_color: 0x1b2113
-    hilited_back_color: 0xd9e2ca
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x436500
     candidate_text_color: 0x1b2113
     candidate_back_color: 0xf6f9f3
-    hilited_candidate_text_color: 0x1b2113
-    hilited_candidate_back_color: 0xd9e2ca
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x436500
     comment_text_color: 0x6b6f66
-    hilited_comment_text_color: 0x545b4a
+    hilited_comment_text_color: 0xd0d8bf
     label_color: 0x4a7000
   "preset_color_schemes/pinshuo_starbucks_dark":
     name: "拼说星巴克深色 / Pinshuo Starbucks Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xedf1e7
     back_color: 0x181b13
     border_color: 0x3e4239
-    hilited_text_color: 0xedf1e7
-    hilited_back_color: 0x303d18
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x7eab2f
     candidate_text_color: 0xedf1e7
     candidate_back_color: 0x181b13
-    hilited_candidate_text_color: 0xedf1e7
-    hilited_candidate_back_color: 0x303d18
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x7eab2f
     comment_text_color: 0x8d9188
-    hilited_comment_text_color: 0xb4bba9
+    hilited_comment_text_color: 0x23300d
     label_color: 0x7aa829
   style/color_scheme: pinshuo_starbucks_light  # 想用深色,改成 pinshuo_starbucks_dark

@@ -8,14 +8,14 @@ patch:
     text_color: 0x221f1e
     back_color: 0xfaf6f5
     border_color: 0xd3cfce
-    hilited_text_color: 0x221f1e
-    hilited_back_color: 0xf9ddda
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xb64c42
     candidate_text_color: 0x221f1e
     candidate_back_color: 0xfaf6f5
-    hilited_candidate_text_color: 0x221f1e
-    hilited_candidate_back_color: 0xf9ddda
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xb64c42
     comment_text_color: 0x706d6c
-    hilited_comment_text_color: 0x625856
+    hilited_comment_text_color: 0xebcfcd
     label_color: 0xe66054
   "preset_color_schemes/pinshuo_discord_dark":
     name: "拼说Discord深色 / Pinshuo Discord Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe1dedb
     back_color: 0x221f1e
     border_color: 0x444140
-    hilited_text_color: 0xe1dedb
-    hilited_back_color: 0x4e3832
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xdd947f
     candidate_text_color: 0xe1dedb
     candidate_back_color: 0x221f1e
-    hilited_candidate_text_color: 0xe1dedb
-    hilited_candidate_back_color: 0x4e3832
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xdd947f
     comment_text_color: 0x8b8886
-    hilited_comment_text_color: 0xb5aca8
+    hilited_comment_text_color: 0x3e2923
     label_color: 0xda8972
   style/color_scheme: pinshuo_discord_light  # 想用深色,改成 pinshuo_discord_dark

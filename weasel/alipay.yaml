@@ -8,14 +8,14 @@ patch:
     text_color: 0x291c13
     back_color: 0xfcf7f3
     border_color: 0xd6d0cb
-    hilited_text_color: 0x291c13
-    hilited_back_color: 0xfde1cd
+    hilited_text_color: 0x020101
+    hilited_back_color: 0xff984e
     candidate_text_color: 0x291c13
     candidate_back_color: 0xfcf7f3
-    hilited_candidate_text_color: 0x291c13
-    hilited_candidate_back_color: 0xfde1cd
+    hilited_candidate_text_color: 0x020101
+    hilited_candidate_back_color: 0xff984e
     comment_text_color: 0x746c66
-    hilited_comment_text_color: 0x68574b
+    hilited_comment_text_color: 0x492b17
     label_color: 0xd96513
   "preset_color_schemes/pinshuo_alipay_dark":
     name: "拼说支付宝深色 / Pinshuo Alipay Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf8efe8
     back_color: 0x241914
     border_color: 0x4a403a
-    hilited_text_color: 0xf8efe8
-    hilited_back_color: 0x593720
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xff974d
     candidate_text_color: 0xf8efe8
     candidate_back_color: 0x241914
-    hilited_candidate_text_color: 0xf8efe8
-    hilited_candidate_back_color: 0x593720
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xff974d
     comment_text_color: 0x998f89
-    hilited_comment_text_color: 0xc8b8ac
+    hilited_comment_text_color: 0x472a15
     label_color: 0xff9447
   style/color_scheme: pinshuo_alipay_light  # 想用深色,改成 pinshuo_alipay_dark

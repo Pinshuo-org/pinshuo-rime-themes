@@ -8,14 +8,14 @@ patch:
     text_color: 0x1c2012
     back_color: 0xf7f9f3
     border_color: 0xd0d2cb
-    hilited_text_color: 0x1c2012
-    hilited_back_color: 0xe3eacc
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x89aa23
     candidate_text_color: 0x1c2012
     candidate_back_color: 0xf7f9f3
-    hilited_candidate_text_color: 0x1c2012
-    hilited_candidate_back_color: 0xe3eacc
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x89aa23
     comment_text_color: 0x6c6e65
-    hilited_comment_text_color: 0x585d4a
+    hilited_comment_text_color: 0x26300a
     label_color: 0x5f7a0c
   "preset_color_schemes/pinshuo_openai_dark":
     name: "拼说OpenAI深色 / Pinshuo OpenAI Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xeef2e8
     back_color: 0x1a1d14
     border_color: 0x40433a
-    hilited_text_color: 0xeef2e8
-    hilited_back_color: 0x394519
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x9cc42a
     candidate_text_color: 0xeef2e8
     candidate_back_color: 0x1a1d14
-    hilited_candidate_text_color: 0xeef2e8
-    hilited_candidate_back_color: 0x394519
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x9cc42a
     comment_text_color: 0x8f9289
-    hilited_comment_text_color: 0xb8beaa
+    hilited_comment_text_color: 0x2c370c
     label_color: 0x9cc42a
   style/color_scheme: pinshuo_openai_light  # 想用深色,改成 pinshuo_openai_dark

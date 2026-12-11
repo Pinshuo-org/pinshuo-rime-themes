@@ -8,14 +8,14 @@ patch:
     text_color: 0x162114
     back_color: 0xf4faf3
     border_color: 0xccd3cb
-    hilited_text_color: 0x162114
-    hilited_back_color: 0xccf0ca
+    hilited_text_color: 0x11190f
+    hilited_back_color: 0x06be00
     candidate_text_color: 0x162114
     candidate_back_color: 0xf4faf3
-    hilited_candidate_text_color: 0x162114
-    hilited_candidate_back_color: 0xccf0ca
+    hilited_candidate_text_color: 0x11190f
+    hilited_candidate_back_color: 0x06be00
     comment_text_color: 0x686f66
-    hilited_comment_text_color: 0x4c5f4b
+    hilited_comment_text_color: 0x0c400a
     label_color: 0x047c00
   "preset_color_schemes/pinshuo_iqiyi_dark":
     name: "拼说爱奇艺深色 / Pinshuo iQIYI Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe8f2e7
     back_color: 0x161c14
     border_color: 0x3c433a
-    hilited_text_color: 0xe8f2e7
-    hilited_back_color: 0x1c4819
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x31d428
     candidate_text_color: 0xe8f2e7
     candidate_back_color: 0x161c14
-    hilited_candidate_text_color: 0xe8f2e7
-    hilited_candidate_back_color: 0x1c4819
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x31d428
     comment_text_color: 0x8a9288
-    hilited_comment_text_color: 0xabbfa9
+    hilited_comment_text_color: 0x0e3b0b
     label_color: 0x31d428
   style/color_scheme: pinshuo_iqiyi_light  # 想用深色,改成 pinshuo_iqiyi_dark

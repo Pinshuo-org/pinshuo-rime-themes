@@ -9,13 +9,13 @@ patch:
     back_color: 0xf4f7f3
     border_color: 0xcecfca
     hilited_text_color: 0x211b11
-    hilited_back_color: 0xdcf1d0
+    hilited_back_color: 0x66d325
     candidate_text_color: 0x211b11
     candidate_back_color: 0xf4f7f3
     hilited_candidate_text_color: 0x211b11
-    hilited_candidate_back_color: 0xdcf1d0
+    hilited_candidate_back_color: 0x66d325
     comment_text_color: 0x6d6b65
-    hilited_comment_text_color: 0x595b4a
+    hilited_comment_text_color: 0x344f17
     label_color: 0x3d7f16
   "preset_color_schemes/pinshuo_whatsapp_dark":
     name: "拼说WhatsApp深色 / Pinshuo WhatsApp Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xefede9
     back_color: 0x211b11
     border_color: 0x464138
-    hilited_text_color: 0xefede9
-    hilited_back_color: 0x324716
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x66d325
     candidate_text_color: 0xefede9
     candidate_back_color: 0x211b11
-    hilited_candidate_text_color: 0xefede9
-    hilited_candidate_back_color: 0x324716
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x66d325
     comment_text_color: 0x928f88
-    hilited_comment_text_color: 0xb6bbaa
+    hilited_comment_text_color: 0x1d3b0a
     label_color: 0x66d325
   style/color_scheme: pinshuo_whatsapp_light  # 想用深色,改成 pinshuo_whatsapp_dark

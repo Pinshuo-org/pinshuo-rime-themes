@@ -8,14 +8,14 @@ patch:
     text_color: 0x291b14
     back_color: 0xfcf7f4
     border_color: 0xd6cfcc
-    hilited_text_color: 0x291b14
-    hilited_back_color: 0xfbe3d5
+    hilited_text_color: 0x020101
+    hilited_back_color: 0xf8975c
     candidate_text_color: 0x291b14
     candidate_back_color: 0xfcf7f4
-    hilited_candidate_text_color: 0x291b14
-    hilited_candidate_back_color: 0xfbe3d5
+    hilited_candidate_text_color: 0x020101
+    hilited_candidate_back_color: 0xf8975c
     comment_text_color: 0x746b67
-    hilited_comment_text_color: 0x68574e
+    hilited_comment_text_color: 0x472b1b
     label_color: 0xc5682f
   "preset_color_schemes/pinshuo_kimi_dark":
     name: "拼说Kimi深色 / Pinshuo Kimi Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf8eee9
     back_color: 0x221814
     border_color: 0x493f3a
-    hilited_text_color: 0xf8eee9
-    hilited_back_color: 0x563a26
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xfaa560
     candidate_text_color: 0xf8eee9
     candidate_back_color: 0x221814
-    hilited_candidate_text_color: 0xf8eee9
-    hilited_candidate_back_color: 0x563a26
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xfaa560
     comment_text_color: 0x988e89
-    hilited_comment_text_color: 0xc7b8af
+    hilited_comment_text_color: 0x462e1b
     label_color: 0xfaa560
   style/color_scheme: pinshuo_kimi_light  # 想用深色,改成 pinshuo_kimi_dark

@@ -8,14 +8,14 @@ patch:
     text_color: 0x101826
     back_color: 0xeef5fd
     border_color: 0xc6cdd6
-    hilited_text_color: 0x101826
-    hilited_back_color: 0xc6d9fd
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x2167ff
     candidate_text_color: 0x101826
     candidate_back_color: 0xeef5fd
-    hilited_candidate_text_color: 0x101826
-    hilited_candidate_back_color: 0xc6d9fd
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x2167ff
     comment_text_color: 0x636973
-    hilited_comment_text_color: 0x465267
+    hilited_comment_text_color: 0x091d47
     label_color: 0x003cbf
   "preset_color_schemes/pinshuo_taobao_dark":
     name: "拼说淘宝深色 / Pinshuo Taobao Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe7ecf3
     back_color: 0x13161c
     border_color: 0x393d43
-    hilited_text_color: 0xe7ecf3
-    hilited_back_color: 0x1b2c52
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x3372ff
     candidate_text_color: 0xe7ecf3
     candidate_back_color: 0x13161c
-    hilited_candidate_text_color: 0xe7ecf3
-    hilited_candidate_back_color: 0x1b2c52
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x3372ff
     comment_text_color: 0x888c92
-    hilited_comment_text_color: 0xaab2c3
+    hilited_comment_text_color: 0x0e2047
     label_color: 0x3372ff
   style/color_scheme: pinshuo_taobao_light  # 想用深色,改成 pinshuo_taobao_dark

@@ -8,14 +8,14 @@ patch:
     text_color: 0x291b14
     back_color: 0xfcf7f3
     border_color: 0xd6cfcb
-    hilited_text_color: 0x291b14
-    hilited_back_color: 0xf5e0ca
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xa35700
     candidate_text_color: 0x291b14
     candidate_back_color: 0xfcf7f3
-    hilited_candidate_text_color: 0x291b14
-    hilited_candidate_back_color: 0xf5e0ca
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xa35700
     comment_text_color: 0x746b66
-    hilited_comment_text_color: 0x66564b
+    hilited_comment_text_color: 0xe7d2bb
     label_color: 0xd17000
   "preset_color_schemes/pinshuo_playstation_dark":
     name: "拼说PlayStation深色 / Pinshuo PlayStation Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf8eee8
     back_color: 0x241813
     border_color: 0x4a3f39
-    hilited_text_color: 0xf8eee8
-    hilited_back_color: 0x54361d
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xec9b45
     candidate_text_color: 0xf8eee8
     candidate_back_color: 0x241813
-    hilited_candidate_text_color: 0xf8eee8
-    hilited_candidate_back_color: 0x54361d
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xec9b45
     comment_text_color: 0x998e88
-    hilited_comment_text_color: 0xc7b7ab
+    hilited_comment_text_color: 0x422b13
     label_color: 0xeb963b
   style/color_scheme: pinshuo_playstation_light  # 想用深色,改成 pinshuo_playstation_dark

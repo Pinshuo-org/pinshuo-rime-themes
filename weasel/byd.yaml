@@ -8,14 +8,14 @@ patch:
     text_color: 0x151522
     back_color: 0xf5f5fb
     border_color: 0xcdcdd4
-    hilited_text_color: 0x151522
-    hilited_back_color: 0xccd0f5
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x0518ad
     candidate_text_color: 0x151522
     candidate_back_color: 0xf5f5fb
-    hilited_candidate_text_color: 0x151522
-    hilited_candidate_back_color: 0xccd0f5
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x0518ad
     comment_text_color: 0x6e6e76
-    hilited_comment_text_color: 0x4c4d61
+    hilited_comment_text_color: 0xc3c8eb
     label_color: 0x061ed8
   "preset_color_schemes/pinshuo_byd_dark":
     name: "拼说比亚迪深色 / Pinshuo BYD Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe9e9f1
     back_color: 0x14141a
     border_color: 0x3a3a41
-    hilited_text_color: 0xe9e9f1
-    hilited_back_color: 0x1b204d
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x5b6df3
     candidate_text_color: 0xe9e9f1
     candidate_back_color: 0x14141a
-    hilited_candidate_text_color: 0xe9e9f1
-    hilited_candidate_back_color: 0x1b204d
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x5b6df3
     comment_text_color: 0x898990
-    hilited_comment_text_color: 0xabadc0
+    hilited_comment_text_color: 0x1a1e44
     label_color: 0x3046f0
   style/color_scheme: pinshuo_byd_light  # 想用深色,改成 pinshuo_byd_dark

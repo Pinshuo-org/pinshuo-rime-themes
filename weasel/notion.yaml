@@ -8,14 +8,14 @@ patch:
     text_color: 0x2b2e2f
     back_color: 0xf3f6f7
     border_color: 0xcfd2d3
-    hilited_text_color: 0x2b2e2f
-    hilited_back_color: 0xd7dbdc
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x4f575a
     candidate_text_color: 0x2b2e2f
     candidate_back_color: 0xf3f6f7
-    hilited_candidate_text_color: 0x2b2e2f
-    hilited_candidate_back_color: 0xd7dbdc
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x4f575a
     comment_text_color: 0x6a6d6e
-    hilited_comment_text_color: 0x5a5d5e
+    hilited_comment_text_color: 0xced0d1
     label_color: 0x4f575a
   "preset_color_schemes/pinshuo_notion_dark":
     name: "拼说Notion深色 / Pinshuo Notion Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xe4e7e8
     back_color: 0x191919
     border_color: 0x3e3e3e
-    hilited_text_color: 0xe4e7e8
-    hilited_back_color: 0x37393a
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x98a0a3
     candidate_text_color: 0xe4e7e8
     candidate_back_color: 0x191919
-    hilited_candidate_text_color: 0xe4e7e8
-    hilited_candidate_back_color: 0x37393a
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x98a0a3
     comment_text_color: 0x898a8b
-    hilited_comment_text_color: 0xb0b3b4
+    hilited_comment_text_color: 0x2b2d2e
     label_color: 0x98a0a3
   style/color_scheme: pinshuo_notion_light  # 想用深色,改成 pinshuo_notion_dark

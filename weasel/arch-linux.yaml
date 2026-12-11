@@ -8,14 +8,14 @@ patch:
     text_color: 0x261e12
     back_color: 0xfcf8f2
     border_color: 0xd5d1ca
-    hilited_text_color: 0x261e12
-    hilited_back_color: 0xf5e7cd
+    hilited_text_color: 0x020201
+    hilited_back_color: 0xd7a135
     candidate_text_color: 0x261e12
     candidate_back_color: 0xfcf8f2
-    hilited_candidate_text_color: 0x261e12
-    hilited_candidate_back_color: 0xf5e7cd
+    hilited_candidate_text_color: 0x020201
+    hilited_candidate_back_color: 0xd7a135
     comment_text_color: 0x726d65
-    hilited_comment_text_color: 0x645a4a
+    hilited_comment_text_color: 0x3e2e10
     label_color: 0xa77612
   "preset_color_schemes/pinshuo_arch_linux_dark":
     name: "拼说Arch Linux深色 / Pinshuo Arch Linux Dark"
@@ -23,13 +23,13 @@ patch:
     text_color: 0xf7f0e7
     back_color: 0x221b14
     border_color: 0x48413a
-    hilited_text_color: 0xf7f0e7
-    hilited_back_color: 0x503d1d
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xe3a938
     candidate_text_color: 0xf7f0e7
     candidate_back_color: 0x221b14
-    hilited_candidate_text_color: 0xf7f0e7
-    hilited_candidate_back_color: 0x503d1d
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0xe3a938
     comment_text_color: 0x979088
-    hilited_comment_text_color: 0xc5baaa
+    hilited_comment_text_color: 0x402f10
     label_color: 0xe3a938
   style/color_scheme: pinshuo_arch_linux_light  # 想用深色,改成 pinshuo_arch_linux_dark
