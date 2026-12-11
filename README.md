@@ -14,9 +14,23 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 | macOS | 鼠须管(Squirrel) | `squirrel.custom.yaml` 配色段 |
 | Linux | fcitx5-rime | fcitx5 主题(`~/.local/share/fcitx5/themes/`) |
 
+## 目录
+
+一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`,由脚本生成三个平台的产物并提交进仓库,用户直接下载即可:
+
+```text
+themes/<id>/theme.yaml    源:元数据和深浅两套调色板
+weasel/<id>.yaml          小狼毫配色段
+squirrel/<id>.yaml        鼠须管配色段
+fcitx5/<id>/              fcitx5 主题目录
+docs/install/             各平台安装说明
+```
+
+目录按需创建,详细约定见 `AGENTS.md`。
+
 ## 状态
 
-刚起步,还没有主题。目录和安装方式会在第一批主题出来时一起确定。
+刚起步,还没有主题。布局已定,第一批主题出来时再建对应目录。
 
 ## 许可证
 
