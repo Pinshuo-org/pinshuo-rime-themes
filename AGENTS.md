@@ -72,10 +72,10 @@
 - NAS 上本仓库的推送镜像已删除,`sync-main.yml` 已加到 NAS 的 `main` 并成功运行一次。
 - Cloudflare Worker `pinshuo-rime-themes` 已创建(用 `cf deploy` 从 `dist/` 的临时副本部署,配置里 `name` 和 `domains` 已设),自定义域名 `rime-themes.hagicode.com` 已绑定(代理的 `AAAA 100::` 记录由绑定自动创建),`https://rime-themes.hagicode.com/` 和 `/en/` 返回 200,页面里的预览图指向 R2。
 - Workers Builds 已连到本仓库的 `gh-pages` 分支(部署命令 `npx wrangler deploy`,预览已开启,构建令牌与 `pinshuo-docs` 相同;Cloudflare 的 GitHub App 早已装在 `Pinshuo-org`)。
+- 早先放预览图的 R2 桶 `pinshuo-rime-themes` 和自定义域名 `rime-themes-img.hagicode.com` 已在 2026-12-11 删除(站点已不引用,桶里只有十张 AVIF)。
 
 还没做:
 
-- R2 桶 `pinshuo-rime-themes` 和自定义域名 `rime-themes-img.hagicode.com` 是早先放预览图用的,站点已不再引用,也没有任何流程再写入;可在 Cloudflare 里确认没有别的用途后删除(删除是 Cloudflare 一侧的操作,本仓库不做)。
 - 本仓库的改动(展示站、工作流、脚本)还没提交和推送,所以 `gh-pages` 分支还不存在,Workers Builds 还没跑过。当前线上的页面是临时部署的那份 `dist/`;推送 `main` 后由 `site-deploy-gh-pages.yml` 发布 `gh-pages`,再由 Workers Builds 接管。
 - workers.dev 地址 `pinshuo-rime-themes.<account>.workers.dev` 现在返回 404,和 `pinshuo-docs` 当时一样:临时部署没开 `workers.dev`,第一次 Workers Build 部署仓库里的 `wrangler.jsonc`(`workers_dev: true`)后才会开。部署工作流的预热在那之前可能报失败,它不会回滚已发布的 `gh-pages`。
 - GitHub 上创建 environment `site-production`(可选)。
