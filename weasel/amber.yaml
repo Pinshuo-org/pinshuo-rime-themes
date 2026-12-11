@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/amber/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_amber_light":
+    name: "拼说琥珀浅色 / Pinshuo Amber Light"
+    author: "Pinshuo-org"
+    text_color: 0x122c3b
+    back_color: 0xe6f3fa
+    border_color: 0xc0cfd8
+    hilited_text_color: 0x122c3b
+    hilited_back_color: 0xbfd9eb
+    candidate_text_color: 0x122c3b
+    candidate_back_color: 0xe6f3fa
+    hilited_candidate_text_color: 0x122c3b
+    hilited_candidate_back_color: 0xbfd9eb
+    comment_text_color: 0x5b6b74
+    hilited_comment_text_color: 0x425b6a
+    label_color: 0x005ca3
+  "preset_color_schemes/pinshuo_amber_dark":
+    name: "拼说琥珀深色 / Pinshuo Amber Dark"
+    author: "Pinshuo-org"
+    text_color: 0xd9eaf4
+    back_color: 0x19232a
+    border_color: 0x3c474e
+    hilited_text_color: 0xd9eaf4
+    hilited_back_color: 0x244359
+    candidate_text_color: 0xd9eaf4
+    candidate_back_color: 0x19232a
+    hilited_candidate_text_color: 0xd9eaf4
+    hilited_candidate_back_color: 0x244359
+    comment_text_color: 0x839099
+    hilited_comment_text_color: 0xa3b8c6
+    label_color: 0x45aaee
+  style/color_scheme: pinshuo_amber_light  # 想用深色,改成 pinshuo_amber_dark

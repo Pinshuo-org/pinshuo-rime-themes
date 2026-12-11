@@ -16,12 +16,12 @@
 
 目录按需创建:有第一份内容时才建,不放空目录和占位文件。标"计划"的目录还不存在。
 
-- `themes/<id>/theme.yaml`(计划):**唯一的源**。一个主题一个目录,里面是与平台无关的描述:`id`、`name`、`author`、`license`、深色和浅色两套调色板(表面色、文字色、次要文字色、强调色、高亮色等),颜色一律写 RGB 十六进制 `#rrggbb`。
+- `themes/<id>/theme.yaml`:**唯一的源**。一个主题一个目录,里面是与平台无关的描述:`id`(与目录名一致)、`name`、`name_en`、`author`、`license`,深色 `dark` 和浅色 `light` 各三个基色 `surface`、`text`、`accent`,颜色一律写小写 `#rrggbb`。其余角色(次要文字、高亮行、高亮文字、注释、边框)由 `scripts/themelib.py` 按对比度规则推出,规则与拼说候选卡片(`pinshuo` 仓库 `frontends/ui/src/theme.rs`)一致。现有五套:`dai`(黛青)、`indigo`(靛蓝)、`amber`(琥珀)、`rouge`(胭脂)、`moss`(苔绿)。
 - `themes/<id>/preview-light.png`、`preview-dark.png`(计划):预览图。
-- `weasel/<id>.yaml`(计划):由源生成的小狼毫配色段,可直接粘进 `weasel.custom.yaml`。**颜色是 BGR 顺序 `0xBBGGRR`**,和源里的 RGB 相反,只由生成脚本换算,不要手写。
-- `squirrel/<id>.yaml`(计划):同上,鼠须管版本。
-- `fcitx5/<id>/`(计划):由源生成的 fcitx5 主题目录(`theme.conf` 加所需图片),整个目录复制到 `~/.local/share/fcitx5/themes/`。
-- `scripts/`(计划):`generate`(从 `themes/*/theme.yaml` 生成三个平台的产物)、`check`(检查产物与源一致、对比度达标)、各平台的安装脚本。
+- `weasel/<id>.yaml`:由源生成的小狼毫补丁,每个主题含浅、深两个配色 `pinshuo_<id>_light`、`pinshuo_<id>_dark`,并把 `style/color_scheme` 指向浅色。可并进 `weasel.custom.yaml`。**颜色是 BGR 顺序 `0xBBGGRR`**,和源里的 RGB 相反,只由生成脚本换算,不要手写。
+- `squirrel/<id>.yaml`:同上,鼠须管版本,另外设了 `style/color_scheme_dark`,所以明暗跟随系统。
+- `fcitx5/pinshuo-<id>-<light|dark>/theme.conf`:由源生成的 fcitx5 纯色主题(没有图片,所以没有翻页箭头),整个目录复制到 `~/.local/share/fcitx5/themes/`。fcitx5 的主题不分明暗,所以每个主题是两个目录。
+- `scripts/`:`themelib.py`(读源、推导角色、渲染、对比度,共用)、`generate.py`(从源生成三个平台的产物,并删掉源里已不存在的主题的旧产物)、`check.py`(检查)。各平台的安装脚本(计划)。
 - `docs/install/`(计划):每个平台一份安装说明(`windows.md`、`macos.md`、`linux.md`),写清楚改哪个文件、怎么重新部署。
 - `docs/decisions/`(计划):决策记录,一个决定一个文件,文件名 `NNNN-短名.md`。
 
@@ -30,7 +30,7 @@
 ## 约定
 
 - 每个主题成对提供深色和浅色,换明暗不换主题。
-- 对比度:文字对表面至少 7,次要文字和强调色至少 4.5,由 `scripts/check` 逐主题核对。
+- 对比度:文字对表面至少 7,次要文字、标签、注释至少 4.5,高亮文字对高亮底至少 7。`scripts/check.py` 从产物里读出实际写进去的颜色再量,不是量推导前的数。
 - 主题 id 用小写英文和连字符;`name` 可以是中文。
 - 说明文档以中文为主,目录名和标识符用英文。
 - 新增平台前端(例如 ibus-rime、Trime)前,先写决策记录再建目录。
@@ -44,4 +44,12 @@ NAS 到 GitHub 用的是推送镜像(会覆盖 GitHub 上多出的分支和标�
 
 ## 命令
 
-目前没有构建和测试命令。`scripts/` 建好后在这里补上。
+脚本只用 Python 3 标准库加 PyYAML(`pip install pyyaml`)。
+
+- `python3 scripts/generate.py`:改了 `themes/` 之后运行,重新生成三个平台的产物。
+- `python3 scripts/check.py`:检查源的格式;产物与源重新生成的结果逐字一致且没有多余文件;对比度;Rime 补丁能解析、颜色是 6 位 `0xBBGGRR`、选择项指向存在的配色;fcitx5 的 `theme.conf` 有必需的分组。有问题退出码为 1。提交前跑。
+
+## 已验证和没验证的
+
+- 验证过:`scripts/check.py` 在改动产物、改动源、多出文件时会失败。
+- 没验证:产物还没有在真实的小狼毫、鼠须管、fcitx5 里加载过。Rime 的键名和 `0xBBGGRR` 取自 `rime/weasel` 和 `rime/squirrel` 的默认 yaml;fcitx5 的分组和键取自上游默认主题 `src/ui/classic/themes/default/theme.conf.in`。小狼毫的默认 yaml 里没有 `color_scheme_dark`,所以小狼毫补丁不设它。

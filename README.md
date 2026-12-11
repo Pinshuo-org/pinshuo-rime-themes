@@ -14,23 +14,35 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 | macOS | 鼠须管(Squirrel) | `squirrel.custom.yaml` 配色段 |
 | Linux | fcitx5-rime | fcitx5 主题(`~/.local/share/fcitx5/themes/`) |
 
+## 主题
+
+五套,每套都有浅色和深色:黛青(`dai`)、靛蓝(`indigo`)、琥珀(`amber`)、胭脂(`rouge`)、苔绿(`moss`)。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
+
+## 安装
+
+> 产物还没有在真实的前端里加载验证过,装完如果不生效,请开一个 issue。
+
+- **Windows(小狼毫)**:把 `weasel/<id>.yaml` 里 `patch:` 下面的内容并进 `weasel.custom.yaml`,重新部署。默认用浅色;要深色,把 `style/color_scheme` 改成 `pinshuo_<id>_dark`。
+- **macOS(鼠须管)**:把 `squirrel/<id>.yaml` 里 `patch:` 下面的内容并进 `squirrel.custom.yaml`,重新部署。浅色和深色跟随系统。
+- **Linux(fcitx5-rime)**:把 `fcitx5/pinshuo-<id>-light` 或 `-dark` 整个目录复制到 `~/.local/share/fcitx5/themes/`,在 `~/.config/fcitx5/conf/classicui.conf` 里设 `Theme=pinshuo-<id>-light`(或 `-dark`),重启 fcitx5。
+
 ## 目录
 
-一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`,由脚本生成三个平台的产物并提交进仓库,用户直接下载即可:
+一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`(三个基色,深浅各一组),由脚本生成三个平台的产物并提交进仓库,用户直接下载即可:
 
 ```text
-themes/<id>/theme.yaml    源:元数据和深浅两套调色板
-weasel/<id>.yaml          小狼毫配色段
-squirrel/<id>.yaml        鼠须管配色段
-fcitx5/<id>/              fcitx5 主题目录
-docs/install/             各平台安装说明
+themes/<id>/theme.yaml            源
+weasel/<id>.yaml                  小狼毫补丁(浅、深两个配色)
+squirrel/<id>.yaml                鼠须管补丁(浅、深两个配色)
+fcitx5/pinshuo-<id>-<light|dark>/ fcitx5 主题目录
+scripts/                          generate.py 生成,check.py 检查
 ```
 
-目录按需创建,详细约定见 `AGENTS.md`。
+改主题只改源,再运行 `python3 scripts/generate.py`,提交前运行 `python3 scripts/check.py`(需要 PyYAML)。详细约定见 `AGENTS.md`。
 
 ## 状态
 
-刚起步,还没有主题。布局已定,第一批主题出来时再建对应目录。
+第一批五套主题已完成。还没有预览图和各平台的详细安装文档(`docs/install/`)。
 
 ## 许可证
 

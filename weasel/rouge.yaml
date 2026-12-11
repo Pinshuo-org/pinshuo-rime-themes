@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/rouge/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_rouge_light":
+    name: "拼说胭脂浅色 / Pinshuo Rouge Light"
+    author: "Pinshuo-org"
+    text_color: 0x271c3d
+    back_color: 0xf2effb
+    border_color: 0xcdc9d9
+    hilited_text_color: 0x271c3d
+    hilited_back_color: 0xd8cef1
+    candidate_text_color: 0x271c3d
+    candidate_back_color: 0xf2effb
+    hilited_candidate_text_color: 0x271c3d
+    hilited_candidate_back_color: 0xd8cef1
+    comment_text_color: 0x686275
+    hilited_comment_text_color: 0x5c5173
+    label_color: 0x5a2dc2
+  "preset_color_schemes/pinshuo_rouge_dark":
+    name: "拼说胭脂深色 / Pinshuo Rouge Dark"
+    author: "Pinshuo-org"
+    text_color: 0xece7f6
+    back_color: 0x251f2c
+    border_color: 0x494350
+    hilited_text_color: 0xece7f6
+    hilited_back_color: 0x41355c
+    candidate_text_color: 0xece7f6
+    candidate_back_color: 0x251f2c
+    hilited_candidate_text_color: 0xece7f6
+    hilited_candidate_back_color: 0x41355c
+    comment_text_color: 0x928d9b
+    hilited_comment_text_color: 0xb9b2c8
+    label_color: 0x9a7af2
+  style/color_scheme: pinshuo_rouge_light  # 想用深色,改成 pinshuo_rouge_dark

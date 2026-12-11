@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/moss/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_moss_light":
+    name: "拼说苔绿浅色 / Pinshuo Moss Light"
+    author: "Pinshuo-org"
+    text_color: 0x1c2d23
+    back_color: 0xeaf6f2
+    border_color: 0xc5d2cd
+    hilited_text_color: 0x1c2d23
+    hilited_back_color: 0xc7e1d6
+    candidate_text_color: 0x1c2d23
+    candidate_back_color: 0xeaf6f2
+    hilited_candidate_text_color: 0x1c2d23
+    hilited_candidate_back_color: 0xc7e1d6
+    comment_text_color: 0x616c67
+    hilited_comment_text_color: 0x4f6359
+    label_color: 0x1c7a4b
+  "preset_color_schemes/pinshuo_moss_dark":
+    name: "拼说苔绿深色 / Pinshuo Moss Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe2f1e9
+    back_color: 0x192821
+    border_color: 0x3d4c45
+    hilited_text_color: 0xe2f1e9
+    hilited_back_color: 0x2d513e
+    candidate_text_color: 0xe2f1e9
+    candidate_back_color: 0x192821
+    hilited_candidate_text_color: 0xe2f1e9
+    hilited_candidate_back_color: 0x2d513e
+    comment_text_color: 0x88978f
+    hilited_comment_text_color: 0xacc1b6
+    label_color: 0x6ed398
+  style/color_scheme: pinshuo_moss_light  # 想用深色,改成 pinshuo_moss_dark
