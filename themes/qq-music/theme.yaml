@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: qq-music
+name: QQ音乐
+name_en: QQ Music
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#141d18"
+  text: "#e8f3ec"
+  accent: "#3dd68c"
+light:
+  surface: "#f3faf6"
+  text: "#14221a"
+  accent: "#31c27c"

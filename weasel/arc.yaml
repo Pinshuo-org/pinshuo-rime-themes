@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/arc/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_arc_light":
+    name: "拼说Arc浅色 / Pinshuo Arc Light"
+    author: "Pinshuo-org"
+    text_color: 0x1c1524
+    back_color: 0xf7f4fc
+    border_color: 0xd0ccd5
+    hilited_text_color: 0x1c1524
+    hilited_back_color: 0xe4d8fc
+    candidate_text_color: 0x1c1524
+    candidate_back_color: 0xf7f4fc
+    hilited_candidate_text_color: 0x1c1524
+    hilited_candidate_back_color: 0xe4d8fc
+    comment_text_color: 0x6c6771
+    hilited_comment_text_color: 0x585065
+    label_color: 0x643dbd
+  "preset_color_schemes/pinshuo_arc_dark":
+    name: "拼说Arc深色 / Pinshuo Arc Dark"
+    author: "Pinshuo-org"
+    text_color: 0xede9f2
+    back_color: 0x18151a
+    border_color: 0x3e3b41
+    hilited_text_color: 0xede9f2
+    hilited_back_color: 0x382c51
+    candidate_text_color: 0xede9f2
+    candidate_back_color: 0x18151a
+    hilited_candidate_text_color: 0xede9f2
+    hilited_candidate_back_color: 0x382c51
+    comment_text_color: 0x8d8a91
+    hilited_comment_text_color: 0xb7b0c2
+    label_color: 0x9e74ff
+  style/color_scheme: pinshuo_arc_light  # 想用深色,改成 pinshuo_arc_dark

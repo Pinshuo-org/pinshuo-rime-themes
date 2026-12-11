@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/amazon/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_amazon_light":
+    name: "拼说亚马逊浅色 / Pinshuo Amazon Light"
+    author: "Pinshuo-org"
+    text_color: 0x181f23
+    back_color: 0xf2f8fc
+    border_color: 0xcbd1d5
+    hilited_text_color: 0x181f23
+    hilited_back_color: 0xc9e8fd
+    candidate_text_color: 0x181f23
+    candidate_back_color: 0xf2f8fc
+    hilited_candidate_text_color: 0x181f23
+    hilited_candidate_back_color: 0xc9e8fd
+    comment_text_color: 0x686d71
+    hilited_comment_text_color: 0x4d5b64
+    label_color: 0x005c99
+    hilited_candidate_label_color: 0x181f23
+  "preset_color_schemes/pinshuo_amazon_dark":
+    name: "拼说亚马逊深色 / Pinshuo Amazon Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe8eff3
+    back_color: 0x15181a
+    border_color: 0x3b3f41
+    hilited_text_color: 0xe8eff3
+    hilited_back_color: 0x1c3c51
+    candidate_text_color: 0xe8eff3
+    candidate_back_color: 0x15181a
+    hilited_candidate_text_color: 0xe8eff3
+    hilited_candidate_back_color: 0x1c3c51
+    comment_text_color: 0x898e91
+    hilited_comment_text_color: 0xabb9c2
+    label_color: 0x33adff
+    hilited_candidate_label_color: 0xe8eff3
+  style/color_scheme: pinshuo_amazon_light
+  style/color_scheme_dark: pinshuo_amazon_dark

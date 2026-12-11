@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/iqiyi/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_iqiyi_light":
+    name: "拼说爱奇艺浅色 / Pinshuo iQIYI Light"
+    author: "Pinshuo-org"
+    text_color: 0x162114
+    back_color: 0xf4faf3
+    border_color: 0xccd3cb
+    hilited_text_color: 0x162114
+    hilited_back_color: 0xccf0ca
+    candidate_text_color: 0x162114
+    candidate_back_color: 0xf4faf3
+    hilited_candidate_text_color: 0x162114
+    hilited_candidate_back_color: 0xccf0ca
+    comment_text_color: 0x686f66
+    hilited_comment_text_color: 0x4c5f4b
+    label_color: 0x047c00
+    hilited_candidate_label_color: 0x162114
+  "preset_color_schemes/pinshuo_iqiyi_dark":
+    name: "拼说爱奇艺深色 / Pinshuo iQIYI Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe8f2e7
+    back_color: 0x161c14
+    border_color: 0x3c433a
+    hilited_text_color: 0xe8f2e7
+    hilited_back_color: 0x1c4819
+    candidate_text_color: 0xe8f2e7
+    candidate_back_color: 0x161c14
+    hilited_candidate_text_color: 0xe8f2e7
+    hilited_candidate_back_color: 0x1c4819
+    comment_text_color: 0x8a9288
+    hilited_comment_text_color: 0xabbfa9
+    label_color: 0x31d428
+    hilited_candidate_label_color: 0xe8f2e7
+  style/color_scheme: pinshuo_iqiyi_light
+  style/color_scheme_dark: pinshuo_iqiyi_dark

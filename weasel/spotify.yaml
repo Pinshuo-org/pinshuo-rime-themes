@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/spotify/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_spotify_light":
+    name: "拼说Spotify浅色 / Pinshuo Spotify Light"
+    author: "Pinshuo-org"
+    text_color: 0x141812
+    back_color: 0xf5f8f3
+    border_color: 0xcdd0cb
+    hilited_text_color: 0x141812
+    hilited_back_color: 0xdaedcf
+    candidate_text_color: 0x141812
+    candidate_back_color: 0xf5f8f3
+    hilited_candidate_text_color: 0x141812
+    hilited_candidate_back_color: 0xdaedcf
+    comment_text_color: 0x6d706b
+    hilited_comment_text_color: 0x4f584b
+    label_color: 0x377813
+  "preset_color_schemes/pinshuo_spotify_dark":
+    name: "拼说Spotify深色 / Pinshuo Spotify Dark"
+    author: "Pinshuo-org"
+    text_color: 0xeff2ee
+    back_color: 0x121212
+    border_color: 0x3a3a3a
+    hilited_text_color: 0xeff2ee
+    hilited_back_color: 0x254115
+    candidate_text_color: 0xeff2ee
+    candidate_back_color: 0x121212
+    hilited_candidate_text_color: 0xeff2ee
+    hilited_candidate_back_color: 0x254115
+    comment_text_color: 0x8c8d8b
+    hilited_comment_text_color: 0xb2bdad
+    label_color: 0x60d71e
+  style/color_scheme: pinshuo_spotify_light  # 想用深色,改成 pinshuo_spotify_dark

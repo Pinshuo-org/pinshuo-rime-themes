@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/youtube/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_youtube_light":
+    name: "拼说YouTube浅色 / Pinshuo YouTube Light"
+    author: "Pinshuo-org"
+    text_color: 0x0f0f0f
+    back_color: 0xf7f7fa
+    border_color: 0xcdcdd0
+    hilited_text_color: 0x0f0f0f
+    hilited_back_color: 0xcdcdfb
+    candidate_text_color: 0x0f0f0f
+    candidate_back_color: 0xf7f7fa
+    hilited_candidate_text_color: 0x0f0f0f
+    hilited_candidate_back_color: 0xcdcdfb
+    comment_text_color: 0x6b6b6d
+    hilited_comment_text_color: 0x484856
+    label_color: 0x0000d9
+  "preset_color_schemes/pinshuo_youtube_dark":
+    name: "拼说YouTube深色 / Pinshuo YouTube Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf1f1f1
+    back_color: 0x0f0f0f
+    border_color: 0x383838
+    hilited_text_color: 0xf1f1f1
+    hilited_back_color: 0x1a1a49
+    candidate_text_color: 0xf1f1f1
+    candidate_back_color: 0x0f0f0f
+    hilited_candidate_text_color: 0xf1f1f1
+    hilited_candidate_back_color: 0x1a1a49
+    comment_text_color: 0x8b8b8b
+    hilited_comment_text_color: 0xb1b1be
+    label_color: 0x3d3dff
+  style/color_scheme: pinshuo_youtube_light  # 想用深色,改成 pinshuo_youtube_dark

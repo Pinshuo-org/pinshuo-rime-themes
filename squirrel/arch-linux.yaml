@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/arch-linux/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_arch_linux_light":
+    name: "拼说Arch Linux浅色 / Pinshuo Arch Linux Light"
+    author: "Pinshuo-org"
+    text_color: 0x261e12
+    back_color: 0xfcf8f2
+    border_color: 0xd5d1ca
+    hilited_text_color: 0x261e12
+    hilited_back_color: 0xf5e7cd
+    candidate_text_color: 0x261e12
+    candidate_back_color: 0xfcf8f2
+    hilited_candidate_text_color: 0x261e12
+    hilited_candidate_back_color: 0xf5e7cd
+    comment_text_color: 0x726d65
+    hilited_comment_text_color: 0x645a4a
+    label_color: 0xa77612
+    hilited_candidate_label_color: 0x261e12
+  "preset_color_schemes/pinshuo_arch_linux_dark":
+    name: "拼说Arch Linux深色 / Pinshuo Arch Linux Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf7f0e7
+    back_color: 0x221b14
+    border_color: 0x48413a
+    hilited_text_color: 0xf7f0e7
+    hilited_back_color: 0x503d1d
+    candidate_text_color: 0xf7f0e7
+    candidate_back_color: 0x221b14
+    hilited_candidate_text_color: 0xf7f0e7
+    hilited_candidate_back_color: 0x503d1d
+    comment_text_color: 0x979088
+    hilited_comment_text_color: 0xc5baaa
+    label_color: 0xe3a938
+    hilited_candidate_label_color: 0xf7f0e7
+  style/color_scheme: pinshuo_arch_linux_light
+  style/color_scheme_dark: pinshuo_arch_linux_dark

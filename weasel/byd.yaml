@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/byd/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_byd_light":
+    name: "拼说比亚迪浅色 / Pinshuo BYD Light"
+    author: "Pinshuo-org"
+    text_color: 0x151522
+    back_color: 0xf5f5fb
+    border_color: 0xcdcdd4
+    hilited_text_color: 0x151522
+    hilited_back_color: 0xccd0f5
+    candidate_text_color: 0x151522
+    candidate_back_color: 0xf5f5fb
+    hilited_candidate_text_color: 0x151522
+    hilited_candidate_back_color: 0xccd0f5
+    comment_text_color: 0x6e6e76
+    hilited_comment_text_color: 0x4c4d61
+    label_color: 0x061ed8
+  "preset_color_schemes/pinshuo_byd_dark":
+    name: "拼说比亚迪深色 / Pinshuo BYD Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe9e9f1
+    back_color: 0x14141a
+    border_color: 0x3a3a41
+    hilited_text_color: 0xe9e9f1
+    hilited_back_color: 0x1b204d
+    candidate_text_color: 0xe9e9f1
+    candidate_back_color: 0x14141a
+    hilited_candidate_text_color: 0xe9e9f1
+    hilited_candidate_back_color: 0x1b204d
+    comment_text_color: 0x898990
+    hilited_comment_text_color: 0xabadc0
+    label_color: 0x3046f0
+  style/color_scheme: pinshuo_byd_light  # 想用深色,改成 pinshuo_byd_dark

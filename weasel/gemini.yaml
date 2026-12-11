@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/gemini/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_gemini_light":
+    name: "拼说Gemini浅色 / Pinshuo Gemini Light"
+    author: "Pinshuo-org"
+    text_color: 0x2b1c17
+    back_color: 0xfcf6f4
+    border_color: 0xd6cfcc
+    hilited_text_color: 0x2b1c17
+    hilited_back_color: 0xfbe1d8
+    candidate_text_color: 0x2b1c17
+    candidate_back_color: 0xfcf6f4
+    hilited_candidate_text_color: 0x2b1c17
+    hilited_candidate_back_color: 0xfbe1d8
+    comment_text_color: 0x746b68
+    hilited_comment_text_color: 0x695751
+    label_color: 0xd16942
+  "preset_color_schemes/pinshuo_gemini_dark":
+    name: "拼说Gemini深色 / Pinshuo Gemini Dark"
+    author: "Pinshuo-org"
+    text_color: 0xfaeeea
+    back_color: 0x241916
+    border_color: 0x4b3f3c
+    hilited_text_color: 0xfaeeea
+    hilited_back_color: 0x59392e
+    candidate_text_color: 0xfaeeea
+    candidate_back_color: 0x241916
+    hilited_candidate_text_color: 0xfaeeea
+    hilited_candidate_back_color: 0x59392e
+    comment_text_color: 0x9a8e8b
+    hilited_comment_text_color: 0xcab8b1
+    label_color: 0xff9d78
+  style/color_scheme: pinshuo_gemini_light  # 想用深色,改成 pinshuo_gemini_dark

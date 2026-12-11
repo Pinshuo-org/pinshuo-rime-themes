@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/youku/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_youku_light":
+    name: "拼说优酷浅色 / Pinshuo Youku Light"
+    author: "Pinshuo-org"
+    text_color: 0x261d14
+    back_color: 0xfcf8f3
+    border_color: 0xd5d1cb
+    hilited_text_color: 0x261d14
+    hilited_back_color: 0xfde8cc
+    candidate_text_color: 0x261d14
+    candidate_back_color: 0xfcf8f3
+    hilited_candidate_text_color: 0x261d14
+    hilited_candidate_back_color: 0xfde8cc
+    comment_text_color: 0x726c66
+    hilited_comment_text_color: 0x665a4b
+    label_color: 0xb36d09
+  "preset_color_schemes/pinshuo_youku_dark":
+    name: "拼说优酷深色 / Pinshuo Youku Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf7efe8
+    back_color: 0x221a14
+    border_color: 0x48403a
+    hilited_text_color: 0xf7efe8
+    hilited_back_color: 0x573e1d
+    candidate_text_color: 0xf7efe8
+    candidate_back_color: 0x221a14
+    hilited_candidate_text_color: 0xf7efe8
+    hilited_candidate_back_color: 0x573e1d
+    comment_text_color: 0x978f89
+    hilited_comment_text_color: 0xc7baab
+    label_color: 0xffae38
+  style/color_scheme: pinshuo_youku_light  # 想用深色,改成 pinshuo_youku_dark

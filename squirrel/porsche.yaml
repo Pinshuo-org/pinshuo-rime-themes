@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/porsche/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_porsche_light":
+    name: "拼说保时捷浅色 / Pinshuo Porsche Light"
+    author: "Pinshuo-org"
+    text_color: 0x171521
+    back_color: 0xf6f5fb
+    border_color: 0xcecdd4
+    hilited_text_color: 0x171521
+    hilited_back_color: 0xd1cbf5
+    candidate_text_color: 0x171521
+    candidate_back_color: 0xf6f5fb
+    hilited_candidate_text_color: 0x171521
+    hilited_candidate_back_color: 0xd1cbf5
+    comment_text_color: 0x6f6e76
+    hilited_comment_text_color: 0x4f4c60
+    label_color: 0x1c00d5
+    hilited_candidate_label_color: 0x171521
+  "preset_color_schemes/pinshuo_porsche_dark":
+    name: "拼说保时捷深色 / Pinshuo Porsche Dark"
+    author: "Pinshuo-org"
+    text_color: 0xeae9f1
+    back_color: 0x151419
+    border_color: 0x3b3a40
+    hilited_text_color: 0xeae9f1
+    hilited_back_color: 0x241e4d
+    candidate_text_color: 0xeae9f1
+    candidate_back_color: 0x151419
+    hilited_candidate_text_color: 0xeae9f1
+    hilited_candidate_back_color: 0x241e4d
+    comment_text_color: 0x8a8990
+    hilited_comment_text_color: 0xaeacc0
+    label_color: 0x523cf0
+    hilited_candidate_label_color: 0xeae9f1
+  style/color_scheme: pinshuo_porsche_light
+  style/color_scheme_dark: pinshuo_porsche_dark

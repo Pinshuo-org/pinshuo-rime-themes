@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/cursor/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_cursor_light":
+    name: "拼说Cursor浅色 / Pinshuo Cursor Light"
+    author: "Pinshuo-org"
+    text_color: 0x241f13
+    back_color: 0xfbf9f2
+    border_color: 0xd4d2ca
+    hilited_text_color: 0x241f13
+    hilited_back_color: 0xf5edc9
+    candidate_text_color: 0x241f13
+    candidate_back_color: 0xfbf9f2
+    hilited_candidate_text_color: 0x241f13
+    hilited_candidate_back_color: 0xf5edc9
+    comment_text_color: 0x716e65
+    hilited_comment_text_color: 0x635d4a
+    label_color: 0x8c7500
+  "preset_color_schemes/pinshuo_cursor_dark":
+    name: "拼说Cursor深色 / Pinshuo Cursor Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf2efe9
+    back_color: 0x1b1814
+    border_color: 0x423f3a
+    hilited_text_color: 0xf2efe9
+    hilited_back_color: 0x4c431a
+    candidate_text_color: 0xf2efe9
+    candidate_back_color: 0x1b1814
+    hilited_candidate_text_color: 0xf2efe9
+    hilited_candidate_back_color: 0x4c431a
+    comment_text_color: 0x918e89
+    hilited_comment_text_color: 0xc0bbab
+    label_color: 0xe8ca2e
+  style/color_scheme: pinshuo_cursor_light  # 想用深色,改成 pinshuo_cursor_dark

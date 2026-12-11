@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: firefox
+name: Firefox
+name_en: Firefox
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#1c1614"
+  text: "#f3ebe7"
+  accent: "#ff8c5e"
+light:
+  surface: "#fcf6f4"
+  text: "#261914"
+  accent: "#ff7139"

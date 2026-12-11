@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/microsoft/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_microsoft_light":
+    name: "拼说微软浅色 / Pinshuo Microsoft Light"
+    author: "Pinshuo-org"
+    text_color: 0x241f1b
+    back_color: 0xfaf6f3
+    border_color: 0xd3cfcc
+    hilited_text_color: 0x241f1b
+    hilited_back_color: 0xf4e1ca
+    candidate_text_color: 0x241f1b
+    candidate_back_color: 0xfaf6f3
+    hilited_candidate_text_color: 0x241f1b
+    hilited_candidate_back_color: 0xf4e1ca
+    comment_text_color: 0x706d6a
+    hilited_comment_text_color: 0x62594f
+    label_color: 0xbf6c00
+    hilited_candidate_label_color: 0x241f1b
+  "preset_color_schemes/pinshuo_microsoft_dark":
+    name: "拼说微软深色 / Pinshuo Microsoft Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf7f2ee
+    back_color: 0x231e1b
+    border_color: 0x494441
+    hilited_text_color: 0xf7f2ee
+    hilited_back_color: 0x543f27
+    candidate_text_color: 0xf7f2ee
+    candidate_back_color: 0x231e1b
+    hilited_candidate_text_color: 0xf7f2ee
+    hilited_candidate_back_color: 0x543f27
+    comment_text_color: 0x98938f
+    hilited_comment_text_color: 0xc6bcb2
+    label_color: 0xf0a64c
+    hilited_candidate_label_color: 0xf7f2ee
+  style/color_scheme: pinshuo_microsoft_light
+  style/color_scheme_dark: pinshuo_microsoft_dark

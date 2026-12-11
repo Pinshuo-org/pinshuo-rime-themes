@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/sony/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_sony_light":
+    name: "拼说索尼浅色 / Pinshuo Sony Light"
+    author: "Pinshuo-org"
+    text_color: 0x241b15
+    back_color: 0xfbf7f4
+    border_color: 0xd4cfcc
+    hilited_text_color: 0x241b15
+    hilited_back_color: 0xf3e0cb
+    candidate_text_color: 0x241b15
+    candidate_back_color: 0xfbf7f4
+    hilited_candidate_text_color: 0x241b15
+    hilited_candidate_back_color: 0xf3e0cb
+    comment_text_color: 0x716b67
+    hilited_comment_text_color: 0x62564b
+    label_color: 0xcd6f00
+    hilited_candidate_label_color: 0x241b15
+  "preset_color_schemes/pinshuo_sony_dark":
+    name: "拼说索尼深色 / Pinshuo Sony Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf5eee8
+    back_color: 0x1f1814
+    border_color: 0x463f3a
+    hilited_text_color: 0xf5eee8
+    hilited_back_color: 0x4f361d
+    candidate_text_color: 0xf5eee8
+    candidate_back_color: 0x1f1814
+    hilited_candidate_text_color: 0xf5eee8
+    hilited_candidate_back_color: 0x4f361d
+    comment_text_color: 0x958e89
+    hilited_comment_text_color: 0xc3b7ab
+    label_color: 0xe8953b
+    hilited_candidate_label_color: 0xf5eee8
+  style/color_scheme: pinshuo_sony_light
+  style/color_scheme_dark: pinshuo_sony_dark

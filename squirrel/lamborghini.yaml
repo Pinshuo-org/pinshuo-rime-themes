@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/lamborghini/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_lamborghini_light":
+    name: "拼说兰博基尼浅色 / Pinshuo Lamborghini Light"
+    author: "Pinshuo-org"
+    text_color: 0x122024
+    back_color: 0xf2f9fb
+    border_color: 0xcad2d4
+    hilited_text_color: 0x122024
+    hilited_back_color: 0xceedf6
+    candidate_text_color: 0x122024
+    candidate_back_color: 0xf2f9fb
+    hilited_candidate_text_color: 0x122024
+    hilited_candidate_back_color: 0xceedf6
+    comment_text_color: 0x656e71
+    hilited_comment_text_color: 0x4b5e63
+    label_color: 0x146b85
+    hilited_candidate_label_color: 0x122024
+  "preset_color_schemes/pinshuo_lamborghini_dark":
+    name: "拼说兰博基尼深色 / Pinshuo Lamborghini Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5eff2
+    back_color: 0x13181a
+    border_color: 0x393f41
+    hilited_text_color: 0xe5eff2
+    hilited_back_color: 0x1e424c
+    candidate_text_color: 0xe5eff2
+    candidate_back_color: 0x13181a
+    hilited_candidate_text_color: 0xe5eff2
+    hilited_candidate_back_color: 0x1e424c
+    comment_text_color: 0x878e91
+    hilited_comment_text_color: 0xa9bbc0
+    label_color: 0x42c5eb
+    hilited_candidate_label_color: 0xe5eff2
+  style/color_scheme: pinshuo_lamborghini_light
+  style/color_scheme_dark: pinshuo_lamborghini_dark

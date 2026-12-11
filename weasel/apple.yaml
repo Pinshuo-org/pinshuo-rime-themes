@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/apple/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_apple_light":
+    name: "拼说苹果浅色 / Pinshuo Apple Light"
+    author: "Pinshuo-org"
+    text_color: 0x1f1d1d
+    back_color: 0xf7f5f5
+    border_color: 0xd0cece
+    hilited_text_color: 0x1f1d1d
+    hilited_back_color: 0xf8e0cb
+    candidate_text_color: 0x1f1d1d
+    candidate_back_color: 0xf7f5f5
+    hilited_candidate_text_color: 0x1f1d1d
+    hilited_candidate_back_color: 0xf8e0cb
+    comment_text_color: 0x6d6b6b
+    hilited_comment_text_color: 0x605851
+    label_color: 0xd96800
+  "preset_color_schemes/pinshuo_apple_dark":
+    name: "拼说苹果深色 / Pinshuo Apple Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf7f5f5
+    back_color: 0x1e1c1c
+    border_color: 0x454343
+    hilited_text_color: 0xf7f5f5
+    hilited_back_color: 0x543518
+    candidate_text_color: 0xf7f5f5
+    candidate_back_color: 0x1e1c1c
+    hilited_candidate_text_color: 0xf7f5f5
+    hilited_candidate_back_color: 0x543518
+    comment_text_color: 0x959393
+    hilited_comment_text_color: 0xc6bbb3
+    label_color: 0xff840a
+  style/color_scheme: pinshuo_apple_light  # 想用深色,改成 pinshuo_apple_dark

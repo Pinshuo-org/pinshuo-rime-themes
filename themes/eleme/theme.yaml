@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: eleme
+name: 饿了么
+name_en: Ele.me
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#141a24"
+  text: "#e8f0f8"
+  accent: "#3da2ff"
+light:
+  surface: "#f3f8fc"
+  text: "#131d29"
+  accent: "#0085ff"

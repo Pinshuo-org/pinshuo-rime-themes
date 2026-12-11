@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: perplexity
+name: Perplexity
+name_en: Perplexity
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#151c1e"
+  text: "#e8eff0"
+  accent: "#3aa3b2"
+light:
+  surface: "#f3f8f9"
+  text: "#131f21"
+  accent: "#20808d"

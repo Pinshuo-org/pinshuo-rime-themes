@@ -1,0 +1,15 @@
+# 主题源:与平台无关。改这里,再运行 scripts/generate.py,不要直接改生成的产物。
+id: claude
+name: Claude
+name_en: Claude
+author: Pinshuo-org
+license: Apache-2.0
+# 每个版本只写三个基色,其余角色(次要文字、高亮行、高亮文字、注释……)由 scripts/themelib.py 按对比度规则推出。
+dark:
+  surface: "#1c1815"
+  text: "#f2ebe5"
+  accent: "#e58d6f"
+light:
+  surface: "#faf7f4"
+  text: "#241c17"
+  accent: "#d97757"

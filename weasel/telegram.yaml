@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/telegram/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_telegram_light":
+    name: "拼说Telegram浅色 / Pinshuo Telegram Light"
+    author: "Pinshuo-org"
+    text_color: 0x2b2117
+    back_color: 0xfbf8f4
+    border_color: 0xd6d1cc
+    hilited_text_color: 0x2b2117
+    hilited_back_color: 0xf9ebd2
+    candidate_text_color: 0x2b2117
+    candidate_back_color: 0xfbf8f4
+    hilited_candidate_text_color: 0x2b2117
+    hilited_candidate_back_color: 0xf9ebd2
+    comment_text_color: 0x746e68
+    hilited_comment_text_color: 0x695e4f
+    label_color: 0x9b6f1b
+  "preset_color_schemes/pinshuo_telegram_dark":
+    name: "拼说Telegram深色 / Pinshuo Telegram Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf9f7f5
+    back_color: 0x2b2117
+    border_color: 0x50483f
+    hilited_text_color: 0xf9f7f5
+    hilited_back_color: 0x5b4520
+    candidate_text_color: 0xf9f7f5
+    candidate_back_color: 0x2b2117
+    hilited_candidate_text_color: 0xf9f7f5
+    hilited_candidate_back_color: 0x5b4520
+    comment_text_color: 0x9c9791
+    hilited_comment_text_color: 0xcac1b5
+    label_color: 0xf4b53d
+  style/color_scheme: pinshuo_telegram_light  # 想用深色,改成 pinshuo_telegram_dark

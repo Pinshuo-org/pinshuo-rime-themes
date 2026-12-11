@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/nvidia/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_nvidia_light":
+    name: "拼说NVIDIA浅色 / Pinshuo NVIDIA Light"
+    author: "Pinshuo-org"
+    text_color: 0x132118
+    back_color: 0xf2faf5
+    border_color: 0xcad3cd
+    hilited_text_color: 0x132118
+    hilited_back_color: 0xc9efdf
+    candidate_text_color: 0x132118
+    candidate_back_color: 0xf2faf5
+    hilited_candidate_text_color: 0x132118
+    hilited_candidate_back_color: 0xc9efdf
+    comment_text_color: 0x656f69
+    hilited_comment_text_color: 0x4a5f54
+    label_color: 0x00784d
+    hilited_candidate_label_color: 0x132118
+  "preset_color_schemes/pinshuo_nvidia_dark":
+    name: "拼说NVIDIA深色 / Pinshuo NVIDIA Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5f2ea
+    back_color: 0x131a15
+    border_color: 0x39413b
+    hilited_text_color: 0xe5f2ea
+    hilited_back_color: 0x114732
+    candidate_text_color: 0xe5f2ea
+    candidate_back_color: 0x131a15
+    hilited_candidate_text_color: 0xe5f2ea
+    hilited_candidate_back_color: 0x114732
+    comment_text_color: 0x87918a
+    hilited_comment_text_color: 0xa5bfb3
+    label_color: 0x0ad68c
+    hilited_candidate_label_color: 0xe5f2ea
+  style/color_scheme: pinshuo_nvidia_light
+  style/color_scheme_dark: pinshuo_nvidia_dark

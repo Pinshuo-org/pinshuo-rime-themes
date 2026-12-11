@@ -1,0 +1,35 @@
+# 由 scripts/generate.py 从 themes/stripe/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_stripe_light":
+    name: "拼说Stripe浅色 / Pinshuo Stripe Light"
+    author: "Pinshuo-org"
+    text_color: 0x291617
+    back_color: 0xfcf5f5
+    border_color: 0xd6cdcd
+    hilited_text_color: 0x291617
+    hilited_back_color: 0xfddbdc
+    candidate_text_color: 0x291617
+    candidate_back_color: 0xfcf5f5
+    hilited_candidate_text_color: 0x291617
+    hilited_candidate_back_color: 0xfddbdc
+    comment_text_color: 0x7a6e6f
+    hilited_comment_text_color: 0x685152
+    label_color: 0xf2565e
+  "preset_color_schemes/pinshuo_stripe_dark":
+    name: "拼说Stripe深色 / Pinshuo Stripe Dark"
+    author: "Pinshuo-org"
+    text_color: 0xf8eaea
+    back_color: 0x241515
+    border_color: 0x4a3b3b
+    hilited_text_color: 0xf8eaea
+    hilited_back_color: 0x592e30
+    candidate_text_color: 0xf8eaea
+    candidate_back_color: 0x241515
+    hilited_candidate_text_color: 0xf8eaea
+    hilited_candidate_back_color: 0x592e30
+    comment_text_color: 0x998a8a
+    hilited_comment_text_color: 0xc8b2b2
+    label_color: 0xff7e85
+  style/color_scheme: pinshuo_stripe_light  # 想用深色,改成 pinshuo_stripe_dark

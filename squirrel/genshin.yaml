@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/genshin/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 squirrel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_genshin_light":
+    name: "拼说原神浅色 / Pinshuo Genshin Impact Light"
+    author: "Pinshuo-org"
+    text_color: 0x162024
+    back_color: 0xf3f8fa
+    border_color: 0xcbd1d3
+    hilited_text_color: 0x162024
+    hilited_back_color: 0xd5e8f1
+    candidate_text_color: 0x162024
+    candidate_back_color: 0xf3f8fa
+    hilited_candidate_text_color: 0x162024
+    hilited_candidate_back_color: 0xd5e8f1
+    comment_text_color: 0x676e70
+    hilited_comment_text_color: 0x4f5c61
+    label_color: 0x2f6d8a
+    hilited_candidate_label_color: 0x162024
+  "preset_color_schemes/pinshuo_genshin_dark":
+    name: "拼说原神深色 / Pinshuo Genshin Impact Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe5eef2
+    back_color: 0x151819
+    border_color: 0x3a3f40
+    hilited_text_color: 0xe5eef2
+    hilited_back_color: 0x283e47
+    candidate_text_color: 0xe5eef2
+    candidate_back_color: 0x151819
+    hilited_candidate_text_color: 0xe5eef2
+    hilited_candidate_back_color: 0x283e47
+    comment_text_color: 0x878e90
+    hilited_comment_text_color: 0xacb9bf
+    label_color: 0x66b5d9
+    hilited_candidate_label_color: 0xe5eef2
+  style/color_scheme: pinshuo_genshin_light
+  style/color_scheme_dark: pinshuo_genshin_dark
