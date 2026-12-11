@@ -248,6 +248,51 @@ def render_fcitx5(t, variant):
     return "\n".join(parts)
 
 
+# 展示站按"色相家族"筛选主题。家族由浅色强调色的色相(HSL)决定,边界写在这里,站点只读结果。
+HUE_FAMILIES = (
+    ("red", 338, 15),
+    ("orange", 15, 45),
+    ("yellow", 45, 70),
+    ("green", 70, 165),
+    ("teal", 165, 200),
+    ("blue", 200, 255),
+    ("purple", 255, 315),
+    ("pink", 315, 338),
+)
+
+
+def hue_of(hex_color):
+    """`#rrggbb` -> (HSL 色相 0..359 的整数, 饱和度 0..1)。"""
+    r, g, b = (v / 255.0 for v in parse_hex(hex_color))
+    hi, lo = max(r, g, b), min(r, g, b)
+    d = hi - lo
+    light = (hi + lo) / 2
+    sat = 0.0 if d == 0 else d / (1 - abs(2 * light - 1))
+    if d == 0:
+        return 0, 0.0
+    if hi == r:
+        h = ((g - b) / d) % 6
+    elif hi == g:
+        h = (b - r) / d + 2
+    else:
+        h = (r - g) / d + 4
+    return int(round(h * 60)) % 360, sat
+
+
+def hue_family(hex_color):
+    """强调色所属的色相家族;饱和度很低的归为 neutral。"""
+    deg, sat = hue_of(hex_color)
+    if sat < 0.18:
+        return "neutral"
+    for name, lo, hi in HUE_FAMILIES:
+        if lo > hi:  # 跨 0 度
+            if deg >= lo or deg < hi:
+                return name
+        elif lo <= deg < hi:
+            return name
+    return "neutral"
+
+
 def render_site_data(themes):
     """展示站用的主题数据(JSON)。颜色角色取自 derive,所以站上显示的色板和写进产物的颜色同源。"""
     items = []
@@ -260,6 +305,9 @@ def render_site_data(themes):
             roles["textContrast"] = round(contrast_hex(r["text"], r["surface"]), 1)
             roles["highlightContrast"] = round(contrast_hex(r["hl_text"], r["hl"]), 1)
             item[v] = roles
+        deg, _ = hue_of(item["light"]["accent"])
+        item["hue"] = hue_family(item["light"]["accent"])
+        item["hueDeg"] = deg
         item["files"] = {
             "weasel": f"weasel/{t['id']}.yaml",
             "squirrel": f"squirrel/{t['id']}.yaml",

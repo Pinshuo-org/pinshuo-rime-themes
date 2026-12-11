@@ -1,8 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro"
 import themeData from "@/data/themes.json"
-import { previewFor, type Mode } from "@/lib/previews"
-import { LOCALES, MESSAGES, homePath, type Locale } from "@/i18n"
+import { LOCALES, MESSAGES, fmt, homePath, type Locale } from "@/i18n"
 import { DOCS_URL, ISSUES_URL, ORG_URL, REPO_URL } from "../../site.config.mjs"
 
 interface Props {
@@ -14,10 +13,39 @@ const t = MESSAGES[locale]
 const other = LOCALES.find((code) => code !== locale)!
 const blob = (file: string) => `${REPO_URL}/blob/main/${file}`
 const tree = (dir: string) => `${REPO_URL}/tree/main/${dir}`
-const modes: Mode[] = ["light", "dark"]
+const isZh = locale === "zh-CN"
+
+type Theme = (typeof themeData.themes)[number]
+type Roles = Theme["light"]
+
+// The wall starts in hue order (reds first, greys last), so a cabinet with many drawers reads as a spectrum.
+const hueOrder = (theme: Theme) => (theme.hue === "neutral" ? 1000 : (theme.hueDeg + 22) % 360)
+const themes = [...themeData.themes].sort((a, b) => hueOrder(a) - hueOrder(b) || a.id.localeCompare(b.id))
+const total = themes.length
+
+// Hue families that actually have drawers, in spectrum order, with their counts.
+const familyOrder = ["red", "orange", "yellow", "green", "teal", "blue", "purple", "pink", "neutral"]
+const families = familyOrder.map((id) => ({ id, count: themes.filter((x) => x.hue === id).length })).filter((f) => f.count > 0)
+
+// A drawer carries both colourways as custom properties; `light-dark()` picks one from the page's colour-scheme.
+const vars = (prefix: "l" | "d", r: Roles) =>
+  `--${prefix}s:${r.surface};--${prefix}t:${r.text};--${prefix}m:${r.mute};--${prefix}a:${r.accent};--${prefix}l:${r.label};--${prefix}h:${r.hl};--${prefix}ht:${r.hlText};--${prefix}hm:${r.hlMute};--${prefix}b:${r.border}`
+const roleList = (r: Roles) => [r.surface, r.text, r.mute, r.accent, r.label, r.hl, r.hlText, r.hlMute, r.border].join(",")
+
+// Everything the search matches against, both languages, plus the real colours so a hex fragment finds its theme.
+const zhHues = MESSAGES["zh-CN"].finder.hues
+const enHues = MESSAGES["en-US"].finder.hues
+const haystack = (theme: Theme) =>
+  [theme.name, theme.nameEn, theme.id, theme.author, zhHues[theme.hue], enHues[theme.hue], ...Object.values(theme.light).filter((v) => typeof v === "string"), ...Object.values(theme.dark).filter((v) => typeof v === "string")]
+    .join(" ")
+    .toLowerCase()
+
+const sample = ["拼说", "品说", "拼书"]
+const idSlot = (text: string) =>
+  text.split("<id>").flatMap((part, index, parts) => (index < parts.length - 1 ? [part, "\u0000"] : [part]))
 ---
 
-<BaseLayout locale={locale}>
+<BaseLayout locale={locale} total={total}>
   <header class="site-header">
     <a class="brand" href={homePath(locale)}>
       <img src="/favicon.svg" alt="" width="28" height="28" />
@@ -33,67 +61,134 @@ const modes: Mode[] = ["light", "dark"]
   </header>
 
   <main>
-    <section class="hero">
-      <p class="eyebrow">{t.hero.eyebrow}</p>
-      <h1>{t.hero.title}</h1>
-      <p class="lead">{t.hero.lead}</p>
-      <ul class="platforms">
-        {t.hero.platforms.map((p) => <li><strong>{p.name}</strong><span>{p.frontend}</span></li>)}
-      </ul>
-      <a class="cta" href="#themes">{t.hero.cta}</a>
+    <section class="masthead" aria-labelledby="title">
+      <h1 id="title">{t.hero.title}</h1>
+      <p class="lead">{t.hero.lead(total)}</p>
     </section>
 
-    <section id="themes" class="section">
-      <h2>{t.themes.title}</h2>
-      <p class="lead">{t.themes.lead}</p>
-      <p class="note">{t.themes.previewNote}</p>
-      <div class="theme-list">
-        {themeData.themes.map((theme) => {
-          const name = locale === "zh-CN" ? theme.name : theme.nameEn
-          const previews = modes.map((mode) => ({ mode, preview: previewFor(theme.id, mode) }))
-          const hasPreview = previews.some((p) => p.preview)
+    <section id="themes" class="cabinet" aria-label={t.wall.label}>
+      <form
+        class="finder js-only"
+        role="search"
+        data-finder
+        data-total={total}
+        data-t-all={t.finder.shownAll}
+        data-t-some={t.finder.shownSome}
+        data-t-color={t.finder.byColor}
+        data-t-empty={t.finder.emptyTitle}
+        data-t-copied={t.detail.copied}
+        data-t-copy={t.detail.copy}
+        data-t-open={t.wall.open}
+      >
+        <div class="field">
+          <label class="vh" for="q">{t.finder.label}</label>
+          <input id="q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder={t.finder.placeholder} />
+          <label class="pick" title={t.finder.pickColor}>
+            <span class="vh">{t.finder.pickColor}</span>
+            <input id="pick" type="color" value="#0e7d73" />
+          </label>
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+
+        <div class="chips" role="group" aria-label={t.finder.hueGroup}>
+          {families.map((f) => (
+            <button type="button" class="chip" data-hue={f.id} aria-pressed="false">
+              <i style={`--c:var(--hue-${f.id})`} aria-hidden="true"></i>{t.finder.hues[f.id]}<small data-count>{f.count}</small>
+            </button>
+          ))}
+        </div>
+
+        <div class="tools">
+          <label class="sort">
+            <span>{t.finder.sort}</span>
+            <select id="sort" name="sort">
+              <option value="hue">{t.finder.sorts.hue}</option>
+              <option value="name">{t.finder.sorts.name}</option>
+              <option value="contrast">{t.finder.sorts.contrast}</option>
+            </select>
+          </label>
+          <div class="swap" role="group" aria-label={t.finder.appearance}>
+            <button type="button" data-mode="light" aria-pressed="false">{t.finder.light}</button>
+            <button type="button" data-mode="dark" aria-pressed="false">{t.finder.dark}</button>
+          </div>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite">{fmt(t.finder.shownAll, { b: total })}</p>
+      </form>
+
+      <p class="note">{t.detail.previewNote}</p>
+
+      <ul class={`wall ${isZh ? "zh" : "en"}`} id="wall">
+        {themes.map((theme, index) => {
+          const name = isZh ? theme.name : theme.nameEn
           return (
-            <article class="theme" id={theme.id}>
-              <header>
-                <h3>{name}</h3>
-                <code>{theme.id}</code>
-              </header>
-              {hasPreview ? (
-                <div class="previews">
-                  {previews.map(({ mode, preview }) =>
-                    preview ? (
-                      <figure>
-                        <img src={preview.url} width={preview.width} height={preview.height} loading="lazy" decoding="async" alt={`${name} ${mode === "light" ? t.themes.light : t.themes.dark}`} />
-                        <figcaption>{mode === "light" ? t.themes.light : t.themes.dark}</figcaption>
-                      </figure>
-                    ) : null,
-                  )}
+            <li
+              class="drawer"
+              id={`t-${theme.id}`}
+              data-id={theme.id}
+              data-index={index}
+              data-hue={theme.hue}
+              data-hue-deg={(theme.hueDeg + 22) % 360}
+              data-name={name}
+              data-q={haystack(theme)}
+              data-contrast-l={theme.light.textContrast}
+              data-contrast-d={theme.dark.textContrast}
+              data-hl-contrast-l={theme.light.highlightContrast}
+              data-hl-contrast-d={theme.dark.highlightContrast}
+              data-accent-l={theme.light.accent}
+              data-accent-d={theme.dark.accent}
+              data-l={roleList(theme.light)}
+              data-d={roleList(theme.dark)}
+              data-linux-dark={tree(theme.files.fcitx5.dark)}
+              data-hue-label={t.finder.hues[theme.hue]}
+              style={`${vars("l", theme.light)};${vars("d", theme.dark)}`}
+            >
+              <i class="pull" aria-hidden="true"></i>
+              <h3 class="slip">
+                <span class="slip-name" lang={isZh ? "zh-CN" : "en"}>{name}</span>
+              </h3>
+              <div class="face">
+                <div class="win" aria-hidden="true">
+                  <span class="pre">pin shuo</span>
+                  <ol>
+                    {sample.map((word, i) => (
+                      <li class={i === 0 ? "on" : undefined}><b>{i + 1}</b>{word}</li>
+                    ))}
+                  </ol>
                 </div>
-              ) : (
-                <p class="note">{t.themes.noPreview}</p>
-              )}
-              <div class="swatch-rows" aria-label={t.themes.swatches}>
-                {modes.map((mode) => (
-                  <div class="swatches" role="img" aria-label={`${mode === "light" ? t.themes.light : t.themes.dark}: ${theme[mode].surface} ${theme[mode].hl} ${theme[mode].accent} ${theme[mode].text}`}>
-                    <span class="mode">{mode === "light" ? t.themes.light : t.themes.dark}</span>
-                    {[theme[mode].surface, theme[mode].hl, theme[mode].accent, theme[mode].text].map((color) => <i style={`background:${color}`} title={color} />)}
-                  </div>
-                ))}
               </div>
-              <p class="contrast">{t.themes.contrast(String(theme.light.textContrast), String(theme.dark.textContrast), String(theme.light.highlightContrast), String(theme.dark.highlightContrast))}</p>
-              <nav class="downloads" aria-label={`${t.themes.download} ${name}`}>
-                <a href={blob(theme.files.weasel)}>{t.themes.windows}</a>
-                <a href={blob(theme.files.squirrel)}>{t.themes.macos}</a>
-                <a href={tree(theme.files.fcitx5.light)}>{t.themes.linuxLight}</a>
-                <a href={tree(theme.files.fcitx5.dark)}>{t.themes.linuxDark}</a>
+              <p class="meta">
+                <code>{theme.id}</code>
+                <span title={fmt(t.wall.contrast, { r: theme.light.textContrast })} data-ratio>
+                  {t.wall.contrastShort} <span class="ratio-l">{theme.light.textContrast.toFixed(1)}</span><span class="ratio-d">{theme.dark.textContrast.toFixed(1)}</span>
+                </span>
+              </p>
+              <nav class="dl" aria-label={fmt(t.wall.downloads, { name })}>
+                <a href={blob(theme.files.weasel)}>Windows</a>
+                <a href={blob(theme.files.squirrel)}>macOS</a>
+                <a href={tree(theme.files.fcitx5.light)}>Linux</a>
               </nav>
-            </article>
+              <button type="button" class="open js-only" data-open={theme.id} aria-haspopup="dialog">
+                <span class="vh">{fmt(t.wall.open, { name })}</span>
+              </button>
+            </li>
           )
         })}
+        <li class="drawer add" data-add>
+          <i class="pull" aria-hidden="true"></i>
+          <h3 class="slip"><span class="slip-name">{t.wall.add}</span></h3>
+          <p class="add-hint">{t.wall.addHint}</p>
+          <nav class="dl"><a href={tree("themes")}>themes/</a></nav>
+        </li>
+      </ul>
+
+      <div class="empty js-only" data-empty hidden>
+        <p class="empty-title" data-empty-title></p>
+        <p>{t.finder.emptyHint}</p>
+        <button type="button" data-reset>{t.finder.reset}</button>
       </div>
     </section>
 
-    <section id="install" class="section">
+    <section id="install" class="install">
       <h2>{t.install.title}</h2>
       <p class="lead">{t.install.lead}</p>
       <p class="note">{t.install.unverified}</p>
@@ -107,6 +202,92 @@ const modes: Mode[] = ["light", "dark"]
       </div>
     </section>
   </main>
+
+  <dialog class="tray js-only" id="tray" aria-labelledby="tray-title" data-tray>
+    <div class="tray-inner">
+      <header class="tray-head">
+        <div class="tray-title">
+          <h2 id="tray-title" data-tray-name></h2>
+          <code data-tray-id></code>
+          <span class="tray-hue" data-tray-hue></span>
+        </div>
+        <div class="tray-actions">
+          <button type="button" data-prev>{t.detail.prev}</button>
+          <button type="button" data-next>{t.detail.next}</button>
+          <button type="button" data-share>{t.detail.shareLink}</button>
+          <button type="button" data-close class="solid">{t.detail.close}</button>
+        </div>
+      </header>
+
+      <div class="specimens">
+        {(["light", "dark"] as const).map((mode) => (
+          <figure class="specimen" data-spec={mode}>
+            <div class="spec-win" data-spec-win={mode}>
+              <span class="pre">pin shuo</span>
+              <ol>
+                {t.detail.candidates.map((word, i) => (
+                  <li class={i === 0 ? "on" : undefined}>
+                    <b>{i + 1}</b><span>{word}</span>{t.detail.comments[i] ? <em>{t.detail.comments[i]}</em> : null}
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <figcaption>
+              {mode === "light" ? t.finder.light : t.finder.dark}
+              <span>{t.detail.textContrast} <b data-spec-ratio={mode}></b> · {t.detail.highlightContrast} <b data-spec-hl={mode}></b></span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+
+      <div class="tray-grid">
+        <section class="roles" aria-labelledby="roles-title">
+          <h3 id="roles-title">{t.detail.roles}</h3>
+          <table>
+            <thead>
+              <tr><th scope="col"></th><th scope="col">{t.finder.light}</th><th scope="col">{t.finder.dark}</th></tr>
+            </thead>
+            <tbody>
+              {(["surface", "text", "mute", "accent", "label", "hl", "hlText", "hlMute", "border"] as const).map((role, i) => (
+                <tr>
+                  <th scope="row">{(t.detail.roleNames as Record<string, string>)[role] ?? role}</th>
+                  {(["l", "d"] as const).map((m) => (
+                    <td>
+                      <button type="button" class="hex" data-role-index={i} data-role-mode={m}>
+                        <i aria-hidden="true"></i><code></code>
+                      </button>
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+
+        <section class="take" aria-labelledby="take-title">
+          <h3 id="take-title">{t.detail.download}</h3>
+          <div class="take-links">
+            <a data-dl="weasel" href="#">{t.detail.windows}</a>
+            <a data-dl="squirrel" href="#">{t.detail.macos}</a>
+            <a data-dl="linux-light" href="#">{t.detail.linuxLight}</a>
+            <a data-dl="linux-dark" href="#">{t.detail.linuxDark}</a>
+          </div>
+          <h3>{t.detail.installTitle}</h3>
+          <ul class="how">
+            {t.install.steps.map((s) => (
+              <li>
+                <strong>{s.platform}</strong>
+                <span>
+                  {idSlot(s.items[0]).map((part) => (part === "\u0000" ? <code class="idslot">&lt;id&gt;</code> : part))}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p class="note">{t.install.unverified}</p>
+        </section>
+      </div>
+    </div>
+  </dialog>
 
   <footer class="site-footer">
     <span>{t.footer.license}</span>
