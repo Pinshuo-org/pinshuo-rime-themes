@@ -1,0 +1,21 @@
+title: "インストール"
+lead: "<id> はテーマの英語名に置き換えてください。例: wechat"
+unverified: "これらのファイルは実際のフロントエンドで読み込んで確認したことがまだありません。インストール後にテーマが反映されない場合は、issue を開いてください。"
+steps:
+  - platform: "Windows"
+    frontend: "Weasel(小狼毫)"
+    items:
+      - "weasel/<id>.yaml の patch: 以下の内容を weasel.custom.yaml にマージしてください。"
+      - "再デプロイしてください。既定ではライトが使われます。"
+      - "ダークにする場合は、style/color_scheme を pinshuo_<id>_dark に変更してください。"
+  - platform: "macOS"
+    frontend: "Squirrel(鼠須管)"
+    items:
+      - "squirrel/<id>.yaml の patch: 以下の内容を squirrel.custom.yaml にマージしてください。"
+      - "再デプロイしてください。ライトとダークはシステムの設定に従います。"
+  - platform: "Linux"
+    frontend: "fcitx5-rime"
+    items:
+      - "fcitx5/pinshuo-<id>-light(または -dark)フォルダー全体を ~/.local/share/fcitx5/themes/ にコピーしてください。"
+      - "~/.config/fcitx5/conf/classicui.conf で Theme=pinshuo-<id>-light を設定してください。"
+      - "fcitx5 を再起動してください。"

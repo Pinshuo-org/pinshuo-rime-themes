@@ -1,0 +1,21 @@
+title: "Instalación"
+lead: "Sustituye <id> por el nombre en inglés del tema, por ejemplo wechat."
+unverified: "Los archivos todavía no se han probado en un frontend real. Si un tema no surte efecto tras instalarlo, informa de una incidencia."
+steps:
+  - platform: "Windows"
+    frontend: "Weasel"
+    items:
+      - "Fusiona lo que hay bajo patch: en weasel/<id>.yaml dentro de weasel.custom.yaml."
+      - "Vuelve a desplegar. El esquema claro es el predeterminado."
+      - "Para el modo oscuro, cambia style/color_scheme a pinshuo_<id>_dark."
+  - platform: "macOS"
+    frontend: "Squirrel"
+    items:
+      - "Fusiona lo que hay bajo patch: en squirrel/<id>.yaml dentro de squirrel.custom.yaml."
+      - "Vuelve a desplegar. El modo claro y oscuro siguen al sistema."
+  - platform: "Linux"
+    frontend: "fcitx5-rime"
+    items:
+      - "Copia toda la carpeta fcitx5/pinshuo-<id>-light (o -dark) en ~/.local/share/fcitx5/themes/."
+      - "En ~/.config/fcitx5/conf/classicui.conf, define Theme=pinshuo-<id>-light."
+      - "Reinicia fcitx5."

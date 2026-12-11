@@ -1,0 +1,15 @@
+siteTitle: "Pinshuo Rime 主題"
+siteDescription: "Pinshuo 公開的 Rime 主題:{n} 套候選窗配色,淺色深色成對,可依名稱、色系或色碼搜尋,Windows、macOS、Linux 直接安裝。"
+nav:
+  themes: "主題"
+  install: "安裝"
+  docs: "文件"
+  source: "原始碼"
+  language: "語言"
+hero:
+  title: "為 Rime 候選窗挑一套配色"
+  lead: "{n} 套候選窗主題,淺深成對,適用小狼毫、鼠鬚管、fcitx5。依名稱、色系或色碼找,再拉開抽屜看細節。"
+footer:
+  license: "Apache-2.0 授權"
+  org: "Pinshuo-org"
+  issues: "回報問題"

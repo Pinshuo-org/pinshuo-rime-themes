@@ -1,0 +1,15 @@
+siteTitle: "拼说 Rime 主题"
+siteDescription: "拼说的公开 Rime 主题:{n} 套候选窗配色,浅色深色成对,可按名字、色系或色号搜索,Windows、macOS、Linux 直接安装。"
+nav:
+  themes: "主题"
+  install: "安装"
+  docs: "文档"
+  source: "源码"
+  language: "语言"
+hero:
+  title: "给 Rime 候选窗挑一套配色"
+  lead: "{n} 套候选窗主题,浅深成对,适用小狼毫、鼠须管、fcitx5。按名字、色系或色号找,拉开抽屉看。"
+footer:
+  license: "Apache-2.0 许可"
+  org: "Pinshuo-org"
+  issues: "反馈问题"

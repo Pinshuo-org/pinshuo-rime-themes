@@ -123,6 +123,9 @@ main,
 /* ---------- header ---------- */
 
 .site-header {
+  /* Above the cabinet below, so the language list drops over it. */
+  position: relative;
+  z-index: 20;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -155,6 +158,61 @@ main,
 .site-header nav a:hover {
   color: var(--ink);
   text-decoration: underline;
+}
+
+/* The language chooser is a native <details>: it works without a script. */
+.lang {
+  position: relative;
+}
+
+.lang summary {
+  cursor: pointer;
+  list-style: none;
+  color: var(--mute);
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.lang summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang summary::after {
+  content: "▾";
+  margin-inline-start: 6px;
+  font-size: 0.8em;
+}
+
+.lang[open] summary,
+.lang summary:hover {
+  color: var(--ink);
+}
+
+.lang ul {
+  position: absolute;
+  inset-inline-end: 0;
+  z-index: 5;
+  min-width: 11rem;
+  margin: 4px 0 0;
+  padding: 6px;
+  list-style: none;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px light-dark(rgb(0 0 0 / 0.12), rgb(0 0 0 / 0.5));
+}
+
+.lang ul a {
+  display: block;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.lang ul a[aria-current="page"] {
+  color: var(--ink);
+  font-weight: 600;
+  text-decoration: none;
 }
 
 /* ---------- masthead ---------- */

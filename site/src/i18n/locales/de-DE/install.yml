@@ -1,0 +1,21 @@
+title: "Installation"
+lead: "<id> durch den englischen Namen des Designs ersetzen, zum Beispiel wechat."
+unverified: "Die Dateien wurden noch nicht in einem echten Frontend geladen. Wirkt ein Design nach der Installation nicht, bitte ein Problem melden."
+steps:
+  - platform: "Windows"
+    frontend: "Weasel"
+    items:
+      - "Den Inhalt unter patch: in weasel/<id>.yaml in weasel.custom.yaml übernehmen."
+      - "Neu bereitstellen. Das helle Schema ist der Standard."
+      - "Für dunkel style/color_scheme auf pinshuo_<id>_dark ändern."
+  - platform: "macOS"
+    frontend: "Squirrel"
+    items:
+      - "Den Inhalt unter patch: in squirrel/<id>.yaml in squirrel.custom.yaml übernehmen."
+      - "Neu bereitstellen. Hell und dunkel folgen dem System."
+  - platform: "Linux"
+    frontend: "fcitx5-rime"
+    items:
+      - "Den ganzen Ordner fcitx5/pinshuo-<id>-light (oder -dark) nach ~/.local/share/fcitx5/themes/ kopieren."
+      - "In ~/.config/fcitx5/conf/classicui.conf Theme=pinshuo-<id>-light setzen."
+      - "fcitx5 neu starten."

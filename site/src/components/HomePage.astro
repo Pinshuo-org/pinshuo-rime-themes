@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro"
 import themeData from "@/data/themes.json"
-import { LOCALES, MESSAGES, fmt, homePath, type Locale } from "@/i18n"
+import { LOCALES, LOCALE_META, MESSAGES, fmt, homePath, type Locale } from "@/i18n"
 import { DOCS_URL, ISSUES_URL, ORG_URL, REPO_URL } from "../../site.config.mjs"
 
 interface Props {
@@ -10,10 +10,9 @@ interface Props {
 
 const { locale } = Astro.props
 const t = MESSAGES[locale]
-const other = LOCALES.find((code) => code !== locale)!
 const blob = (file: string) => `${REPO_URL}/blob/main/${file}`
 const tree = (dir: string) => `${REPO_URL}/tree/main/${dir}`
-const isZh = locale === "zh-CN"
+const isZh = LOCALE_META[locale].themeNames === "zh"
 
 type Theme = (typeof themeData.themes)[number]
 type Roles = Theme["light"]
@@ -35,8 +34,9 @@ const roleList = (r: Roles) => [r.surface, r.text, r.mute, r.accent, r.label, r.
 // Everything the search matches against, both languages, plus the real colours so a hex fragment finds its theme.
 const zhHues = MESSAGES["zh-CN"].finder.hues
 const enHues = MESSAGES["en-US"].finder.hues
+const ownHues = t.finder.hues
 const haystack = (theme: Theme) =>
-  [theme.name, theme.nameEn, theme.id, theme.author, zhHues[theme.hue], enHues[theme.hue], ...Object.values(theme.light).filter((v) => typeof v === "string"), ...Object.values(theme.dark).filter((v) => typeof v === "string")]
+  [theme.name, theme.nameEn, theme.id, theme.author, ownHues[theme.hue], zhHues[theme.hue], enHues[theme.hue], ...Object.values(theme.light).filter((v) => typeof v === "string"), ...Object.values(theme.dark).filter((v) => typeof v === "string")]
     .join(" ")
     .toLowerCase()
 
@@ -56,7 +56,16 @@ const idSlot = (text: string) =>
       <a href="#install">{t.nav.install}</a>
       <a href={DOCS_URL}>{t.nav.docs}</a>
       <a href={REPO_URL}>{t.nav.source}</a>
-      <a href={homePath(other)} hreflang={other} lang={other} aria-label={t.nav.language}>{t.nav.otherLocaleLabel}</a>
+      <details class="lang">
+        <summary aria-label={t.nav.language}>{LOCALE_META[locale].label}</summary>
+        <ul>
+          {LOCALES.map((code) => (
+            <li>
+              <a href={homePath(code)} hreflang={code} lang={code} aria-current={code === locale ? "page" : undefined}>{LOCALE_META[code].label}</a>
+            </li>
+          ))}
+        </ul>
+      </details>
     </nav>
   </header>
 
@@ -144,7 +153,7 @@ const idSlot = (text: string) =>
             >
               <i class="pull" aria-hidden="true"></i>
               <h3 class="slip">
-                <span class="slip-name" lang={isZh ? "zh-CN" : "en"}>{name}</span>
+                <span class="slip-name" lang={isZh ? (locale === "zh-Hant" ? "zh-Hans" : "zh-CN") : "en"}>{name}</span>
               </h3>
               <div class="face">
                 <div class="win" aria-hidden="true">

@@ -1,5 +1,19 @@
 ---
-import HomePage from "@/components/HomePage.astro"
+import RootTransit from "@hagicode/hagilight-core/RootTransit"
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, homePath } from "@/i18n"
+import { SITE_URL } from "../../site.config.mjs"
+
+// The root is Hagilight's opening transit page, as on the other HagiCode sites: it forwards to the entry locale after a short
+// sweep and lists every other language as a plain link. It is noindex; the real pages are the ten /<locale>/ routes.
+const links = LOCALES.filter((code) => code !== DEFAULT_LOCALE).map((code) => ({
+  destination: homePath(code),
+  label: LOCALE_META[code].label,
+  lang: code,
+}))
+const absolute = (code: (typeof LOCALES)[number]) => new URL(homePath(code), SITE_URL).href
 ---
 
-<HomePage locale="zh-CN" />
+<RootTransit destination={homePath(DEFAULT_LOCALE)} siteName="Pinshuo Rime Themes" locale={DEFAULT_LOCALE} links={links}>
+  {LOCALES.map((code) => <link slot="head" rel="alternate" hreflang={code} href={absolute(code)} />)}
+  <link slot="head" rel="alternate" hreflang="x-default" href={absolute(DEFAULT_LOCALE)} />
+</RootTransit>

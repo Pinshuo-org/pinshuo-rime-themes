@@ -1,0 +1,21 @@
+title: "安装"
+lead: "把 <id> 换成主题的英文名,例如 wechat。"
+unverified: "产物还没有在真实的前端里加载验证过。装完如果不生效,请开一个 issue。"
+steps:
+  - platform: "Windows"
+    frontend: "小狼毫"
+    items:
+      - "把 weasel/<id>.yaml 里 patch: 下面的内容并进 weasel.custom.yaml。"
+      - "重新部署。默认用浅色。"
+      - "要深色,把 style/color_scheme 改成 pinshuo_<id>_dark。"
+  - platform: "macOS"
+    frontend: "鼠须管"
+    items:
+      - "把 squirrel/<id>.yaml 里 patch: 下面的内容并进 squirrel.custom.yaml。"
+      - "重新部署。浅色和深色跟随系统。"
+  - platform: "Linux"
+    frontend: "fcitx5-rime"
+    items:
+      - "把 fcitx5/pinshuo-<id>-light(或 -dark)整个目录复制到 ~/.local/share/fcitx5/themes/。"
+      - "在 ~/.config/fcitx5/conf/classicui.conf 里设 Theme=pinshuo-<id>-light。"
+      - "重启 fcitx5。"

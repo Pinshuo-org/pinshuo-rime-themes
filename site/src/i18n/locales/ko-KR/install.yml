@@ -1,0 +1,21 @@
+title: "설치"
+lead: "<id>는 테마의 영문 이름으로 바꾸세요. 예: wechat"
+unverified: "이 파일들은 아직 실제 프런트엔드에서 불러와 확인하지 않았습니다. 설치한 뒤에도 테마가 적용되지 않으면 issue를 등록해 주세요."
+steps:
+  - platform: "Windows"
+    frontend: "위즐(Weasel)"
+    items:
+      - "weasel/<id>.yaml의 patch: 아래 내용을 weasel.custom.yaml에 병합하세요."
+      - "다시 배포하세요. 기본은 라이트 색상입니다."
+      - "다크로 바꾸려면 style/color_scheme을 pinshuo_<id>_dark로 변경하세요."
+  - platform: "macOS"
+    frontend: "스쿼럴(Squirrel)"
+    items:
+      - "squirrel/<id>.yaml의 patch: 아래 내용을 squirrel.custom.yaml에 병합하세요."
+      - "다시 배포하세요. 라이트와 다크는 시스템 설정을 따릅니다."
+  - platform: "Linux"
+    frontend: "fcitx5-rime"
+    items:
+      - "fcitx5/pinshuo-<id>-light(또는 -dark) 폴더 전체를 ~/.local/share/fcitx5/themes/에 복사하세요."
+      - "~/.config/fcitx5/conf/classicui.conf에서 Theme=pinshuo-<id>-light로 설정하세요."
+      - "fcitx5를 다시 시작하세요."

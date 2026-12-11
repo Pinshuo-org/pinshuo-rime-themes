@@ -1,0 +1,15 @@
+siteTitle: "Pinshuo Rime-Designs"
+siteDescription: "Öffentliche Rime-Designs von Pinshuo: {n} Farbsets für das Kandidatenfenster, jeweils als helle und dunkle Variante. Nach Name, Farbfamilie oder Hex-Wert suchen und unter Windows, macOS oder Linux installieren."
+nav:
+  themes: "Designs"
+  install: "Installation"
+  docs: "Dokumentation"
+  source: "Quellcode"
+  language: "Sprache"
+hero:
+  title: "Ein Farbset für das Rime-Kandidatenfenster wählen"
+  lead: "{n} Designs für das Kandidatenfenster, hell und dunkel als Paare, für Weasel, Squirrel und fcitx5. Nach Name, Farbfamilie oder Hex-Wert finden und dann die Schublade öffnen."
+footer:
+  license: "Lizenziert unter Apache-2.0"
+  org: "Pinshuo-org"
+  issues: "Problem melden"

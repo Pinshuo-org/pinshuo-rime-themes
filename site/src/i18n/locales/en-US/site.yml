@@ -1,0 +1,15 @@
+siteTitle: "Pinshuo Rime Themes"
+siteDescription: "Public Rime themes from Pinshuo: {n} candidate-window colour sets in light and dark pairs. Search by name, colour family or hex, then install on Windows, macOS or Linux."
+nav:
+  themes: "Themes"
+  install: "Install"
+  docs: "Docs"
+  source: "Source"
+  language: "Language"
+hero:
+  title: "Pick a colour set for the Rime candidate window"
+  lead: "{n} candidate-window themes in light and dark pairs, for Weasel, Squirrel and fcitx5. Find one by name, colour family or hex, then pull its drawer open."
+footer:
+  license: "Apache-2.0 licensed"
+  org: "Pinshuo-org"
+  issues: "Report an issue"

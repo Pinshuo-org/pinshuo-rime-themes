@@ -1,7 +1,7 @@
 ---
 import Footer from "@hagicode/hagilight/Footer"
 import { SITE_URL } from "../../site.config.mjs"
-import { LOCALES, homePath, MESSAGES, type Locale } from "@/i18n"
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, homePath, MESSAGES, type Locale } from "@/i18n"
 import "@/styles/site.css"
 
 interface Props {
@@ -23,7 +23,7 @@ const canonical = new URL(homePath(locale), SITE_URL).href
     <meta name="description" content={t.siteDescription(total)} />
     <link rel="canonical" href={canonical} />
     {LOCALES.map((code) => <link rel="alternate" hreflang={code} href={new URL(homePath(code), SITE_URL).href} />)}
-    <link rel="alternate" hreflang="x-default" href={new URL(homePath("zh-CN"), SITE_URL).href} />
+    <link rel="alternate" hreflang="x-default" href={new URL(homePath(DEFAULT_LOCALE), SITE_URL).href} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
     <!-- The only two scripts the site ships, both first-party and only for progressive enhancement: this one marks the page as
@@ -33,7 +33,8 @@ const canonical = new URL(homePath(locale), SITE_URL).href
     <meta property="og:title" content={t.siteTitle} />
     <meta property="og:description" content={t.siteDescription(total)} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:locale" content={locale.replace("-", "_")} />
+    <meta property="og:locale" content={LOCALE_META[locale].og} />
+    {LOCALES.filter((code) => code !== locale).map((code) => <meta property="og:locale:alternate" content={LOCALE_META[code].og} />)}
   </head>
   <body>
     <slot />

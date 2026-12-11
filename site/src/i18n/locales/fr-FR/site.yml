@@ -1,0 +1,15 @@
+siteTitle: "Thèmes Rime de Pinshuo"
+siteDescription: "Thèmes Rime publics de Pinshuo : {n} jeux de couleurs pour la fenêtre de candidats, en paires claires et sombres. Recherchez par nom, famille de couleur ou code hexadécimal, puis installez sous Windows, macOS ou Linux."
+nav:
+  themes: "Thèmes"
+  install: "Installation"
+  docs: "Documentation"
+  source: "Source"
+  language: "Langue"
+hero:
+  title: "Choisir un jeu de couleurs pour la fenêtre de candidats Rime"
+  lead: "{n} thèmes de fenêtre de candidats en paires claire et sombre, pour Weasel, Squirrel et fcitx5. Trouvez-en un par nom, famille de couleur ou code hexadécimal, puis ouvrez son tiroir."
+footer:
+  license: "Sous licence Apache-2.0"
+  org: "Pinshuo-org"
+  issues: "Signaler un problème"

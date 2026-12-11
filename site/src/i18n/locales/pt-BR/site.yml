@@ -1,0 +1,15 @@
+siteTitle: "Temas Rime da Pinshuo"
+siteDescription: "Temas Rime públicos da Pinshuo para a janela de candidatos, em pares claro e escuro. Total: {n}. Pesquise por nome, família de cor ou hex e instale no Windows, macOS ou Linux."
+nav:
+  themes: "Temas"
+  install: "Instalar"
+  docs: "Documentação"
+  source: "Código-fonte"
+  language: "Idioma"
+hero:
+  title: "Escolha um conjunto de cores para a janela de candidatos do Rime"
+  lead: "Temas da janela de candidatos em pares claro e escuro, para Weasel, Squirrel e fcitx5. Total: {n}. Encontre um pelo nome, pela família de cor ou pelo hex e depois abra a gaveta dele."
+footer:
+  license: "Licenciado sob Apache-2.0"
+  org: "Pinshuo-org"
+  issues: "Relatar um problema"
