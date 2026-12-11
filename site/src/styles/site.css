@@ -463,7 +463,7 @@ main,
 
 .wall {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(214px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
   gap: 0;
   margin: 16px 0 0;
   padding: 0;
@@ -486,17 +486,16 @@ main,
 
   position: relative;
   display: grid;
-  grid-template-columns: 40px minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: 8px 10px;
-  grid-template-rows: auto auto 1fr;
-  padding: 20px 14px 10px;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto auto;
+  gap: 12px;
+  padding: 22px 16px 12px;
   background: var(--drawer-bg);
   border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   content-visibility: auto;
-  contain-intrinsic-size: auto 176px;
-  transition: background-color 0.15s;
+  contain-intrinsic-size: auto 318px;
+  transition: background-color 0.18s var(--ease);
 }
 .drawer[hidden] {
   display: none;
@@ -511,188 +510,298 @@ main,
 
 .pull {
   position: absolute;
-  top: 6px;
+  top: 7px;
   left: 50%;
-  width: 34px;
+  width: 38px;
   height: 5px;
-  margin-left: -17px;
+  margin-left: -19px;
   border-radius: 3px;
   background: var(--brass);
   opacity: 0.55;
-  transition: opacity 0.15s;
+  transition: opacity 0.18s var(--ease), width 0.18s var(--ease), margin-left 0.18s var(--ease);
 }
 .drawer:hover .pull,
 .drawer:has(.open:focus-visible) .pull {
   opacity: 1;
+  width: 48px;
+  margin-left: -24px;
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
 }
 
 .slip {
-  grid-column: 1;
-  grid-row: 1 / 3;
   margin: 0;
-  display: grid;
-  place-items: start center;
-  padding: 8px 0;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
   background: var(--paper);
   color: var(--paper-ink);
   border-radius: 2px;
   box-shadow: inset 0 0 0 1px rgb(31 26 20 / 0.18);
   font-weight: 400;
+  min-width: 0;
 }
 .slip-name {
-  writing-mode: vertical-rl;
   font-family: var(--font-cjk-label);
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: 0.12em;
-  text-orientation: upright;
-  max-height: 100%;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
-/* In English the slip is a horizontal strip over the drawer face. */
-.wall.en .drawer {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto auto 1fr;
-}
-.wall.en .slip {
-  grid-column: 1;
-  grid-row: 1;
-  place-items: center start;
-  padding: 3px 10px;
-}
 .wall.en .slip-name {
-  writing-mode: horizontal-tb;
   font-family: var(--font);
-  font-size: 0.98rem;
+  font-size: 1rem;
   letter-spacing: 0;
-  text-orientation: mixed;
 }
-.wall.en .face {
-  grid-column: 1;
-  grid-row: 2;
+
+.drawer-sub {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex-shrink: 0;
 }
-.wall.en .meta {
-  grid-column: 1;
-  grid-row: 3;
+.drawer-sub code {
+  color: var(--mute);
+  font-size: 0.75rem;
 }
-.wall.en .dl {
-  grid-column: 1;
-  grid-row: 4;
+.drawer-hue {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.74rem;
+  color: var(--mute);
+  white-space: nowrap;
+}
+.drawer-hue i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--c);
+}
+
+.faces {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: stretch;
 }
 
 .face {
-  grid-column: 2;
-  grid-row: 1;
-  align-self: stretch;
   display: grid;
-  place-items: center;
-  padding: 9px 8px;
-  background: var(--s);
-  color: var(--t);
-  border: 1px solid var(--b);
-  border-radius: 6px;
+  grid-template-rows: 1fr auto;
+  gap: 8px;
+  padding: 10px 10px 8px;
+  background: var(--fs);
+  color: var(--ft);
+  border: 1px solid var(--fb);
+  border-radius: 8px;
+  transition: transform 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.drawer:hover .face {
+  transform: translateY(-1px);
+}
+
+/* Highlight whichever variant matches the active page appearance without hiding its sibling. */
+:root[data-mode="light"] .face-light,
+:root[data-mode="dark"] .face-dark {
+  border-color: var(--brass);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-mode]) .face-light {
+    border-color: var(--brass);
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-mode]) .face-dark {
+    border-color: var(--brass);
+  }
 }
 
 .win {
   display: grid;
   gap: 5px;
   width: 100%;
-  justify-items: start;
+  align-content: start;
+}
+.win-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
 }
 .win .pre {
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   line-height: 1.2;
-  color: var(--t);
+  color: var(--ft);
   font-family: var(--font);
 }
+.face-tag {
+  font-size: 0.68rem;
+  line-height: 1;
+  color: var(--fm);
+  white-space: nowrap;
+}
 .win ol {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 3px;
+  display: grid;
+  gap: 2px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 .win li {
-  display: inline-flex;
-  gap: 3px;
+  display: grid;
+  grid-template-columns: 1.15em minmax(0, 1fr) auto;
+  gap: 4px;
   align-items: baseline;
-  padding: 1px 5px;
-  border-radius: 3px;
-  font-size: 0.88rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.84rem;
   line-height: 1.35;
-  color: var(--t);
+  color: var(--ft);
 }
 .win li b {
   font-weight: 400;
-  font-size: 0.66rem;
-  color: var(--l);
+  font-size: 0.68rem;
+  color: var(--fl);
+}
+.win li em {
+  font-style: normal;
+  font-size: 0.68rem;
+  color: var(--fm);
+  white-space: nowrap;
 }
 .win li.on {
-  background: var(--h);
-  color: var(--ht);
+  background: var(--fh);
+  color: var(--fht);
 }
 .win li.on b {
-  color: var(--ht);
+  color: var(--fht);
+}
+.win li.on em {
+  color: var(--fhm);
 }
 
-.meta {
-  flex-wrap: wrap;
-  grid-column: 2;
-  grid-row: 2;
+.face-foot {
   display: flex;
-  align-items: baseline;
   justify-content: space-between;
-  gap: 8px;
-  margin: 0;
-  font-size: 0.78rem;
+  align-items: center;
+  padding-top: 5px;
+  border-top: 1px solid var(--fb);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  line-height: 1.2;
+  color: var(--fm);
+  font-variant-numeric: tabular-nums;
+}
+
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  font-size: 0.76rem;
   color: var(--mute);
 }
-.meta code {
-  color: var(--ink);
-  font-size: 0.74rem;
-  overflow-wrap: anywhere;
+.swatches {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
 }
-.meta [data-ratio] {
+.swatch-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 8px 3px 5px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--ground);
+}
+.swatch-main i {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  border: 1px solid rgb(128 128 128 / 0.25);
+  flex: none;
+}
+.swatch-role {
+  color: var(--mute);
+  font-size: 0.72rem;
+}
+.swatch-main code {
+  color: var(--ink);
+  font-size: 0.72rem;
+}
+.swatch-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.swatch-dots i {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  border: 1px solid rgb(128 128 128 / 0.28);
+}
+
+.meta-ratio {
   flex: none;
   font-family: var(--mono);
   font-size: 0.72rem;
   font-variant-numeric: tabular-nums;
 }
-.ratio-l {
+.ratio-l,
+.hex-l {
   display: inline;
 }
-.ratio-d {
+.ratio-d,
+.hex-d {
   display: none;
 }
-:root[data-mode="dark"] .ratio-l {
+:root[data-mode="dark"] .ratio-l,
+:root[data-mode="dark"] .hex-l {
   display: none;
 }
-:root[data-mode="dark"] .ratio-d {
+:root[data-mode="dark"] .ratio-d,
+:root[data-mode="dark"] .hex-d {
   display: inline;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-mode]) .ratio-l {
+  :root:not([data-mode]) .ratio-l,
+  :root:not([data-mode]) .hex-l {
     display: none;
   }
-  :root:not([data-mode]) .ratio-d {
+  :root:not([data-mode]) .ratio-d,
+  :root:not([data-mode]) .hex-d {
     display: inline;
   }
 }
 
 .dl {
-  grid-column: 1 / -1;
-  grid-row: 3;
   position: relative;
   z-index: 2;
   display: flex;
   flex-wrap: wrap;
-  gap: 2px 12px;
+  gap: 2px 14px;
   align-self: end;
-  padding-top: 4px;
+  padding-top: 6px;
   border-top: 1px solid var(--line);
-  font-size: 0.78rem;
+  font-size: 0.8rem;
 }
 .dl a {
   display: inline-block;
@@ -716,29 +825,21 @@ main,
 
 .drawer.add {
   background: transparent;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto 1fr auto;
 }
 .drawer.add .slip {
-  grid-row: 1;
   background: transparent;
   color: var(--ink);
   box-shadow: inset 0 0 0 1px var(--line);
 }
 .add-hint {
-  grid-column: 2;
   margin: 0;
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: 0.86rem;
+  line-height: 1.55;
   color: var(--mute);
-}
-.wall.en .add-hint {
-  grid-column: 1;
-  grid-row: 2;
+  align-self: center;
 }
 .drawer.add .dl {
-  grid-row: 2;
-}
-.wall.en .drawer.add .dl {
   grid-row: 3;
 }
 
@@ -1130,7 +1231,7 @@ main,
     flex: none;
   }
   .wall {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: minmax(0, 1fr);
   }
   .masthead h1 {
     font-size: 1.5rem;
@@ -1146,9 +1247,18 @@ main,
     font-size: 0.9rem;
   }
   .drawer {
-    grid-template-columns: 34px minmax(0, 1fr);
-    padding: 18px 8px 8px;
-    gap: 6px 8px;
+    padding: 20px 12px 10px;
+    gap: 10px;
+  }
+  .faces {
+    gap: 8px;
+  }
+  .face {
+    padding: 8px 8px 6px;
+  }
+  .win li {
+    font-size: 0.8rem;
+    padding: 2px 4px;
   }
   .slip-name {
     font-size: 1rem;
@@ -1171,7 +1281,7 @@ main,
     font-size: 1.1rem;
   }
   .wall {
-    grid-template-columns: repeat(auto-fill, minmax(236px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(390px, 1fr));
   }
   .install-grid {
     grid-template-columns: repeat(3, minmax(0, 520px));

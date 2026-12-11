@@ -40,7 +40,8 @@ const haystack = (theme: Theme) =>
     .join(" ")
     .toLowerCase()
 
-const sample = ["拼说", "品说", "拼书"]
+const previewWords = t.detail.candidates.slice(0, 4)
+const previewComments = t.detail.comments
 const idSlot = (text: string) =>
   text.split("<id>").flatMap((part, index, parts) => (index < parts.length - 1 ? [part, "\u0000"] : [part]))
 ---
@@ -152,25 +153,67 @@ const idSlot = (text: string) =>
               style={`${vars("l", theme.light)};${vars("d", theme.dark)}`}
             >
               <i class="pull" aria-hidden="true"></i>
-              <h3 class="slip">
-                <span class="slip-name" lang={isZh ? (locale === "zh-Hant" ? "zh-Hans" : "zh-CN") : "en"}>{name}</span>
-              </h3>
-              <div class="face">
-                <div class="win" aria-hidden="true">
-                  <span class="pre">pin shuo</span>
-                  <ol>
-                    {sample.map((word, i) => (
-                      <li class={i === 0 ? "on" : undefined}><b>{i + 1}</b>{word}</li>
-                    ))}
-                  </ol>
+              <div class="drawer-head">
+                <h3 class="slip">
+                  <span class="slip-name" lang={isZh ? (locale === "zh-Hant" ? "zh-Hans" : "zh-CN") : "en"}>{name}</span>
+                </h3>
+                <div class="drawer-sub">
+                  <code>{theme.id}</code>
+                  <span class="drawer-hue">
+                    <i style={`--c:var(--hue-${theme.hue})`} aria-hidden="true"></i>
+                    {t.finder.hues[theme.hue]}
+                  </span>
                 </div>
               </div>
-              <p class="meta">
-                <code>{theme.id}</code>
-                <span title={fmt(t.wall.contrast, { r: theme.light.textContrast })} data-ratio>
-                  {t.wall.contrastShort} <span class="ratio-l">{theme.light.textContrast.toFixed(1)}</span><span class="ratio-d">{theme.dark.textContrast.toFixed(1)}</span>
+              <div class="faces" aria-hidden="true">
+                {(["light", "dark"] as const).map((variant) => {
+                  const r = theme[variant]
+                  const p = variant === "light" ? "l" : "d"
+                  return (
+                    <div class={`face face-${variant}`} data-face={variant} style={`--fs:var(--${p}s);--ft:var(--${p}t);--fm:var(--${p}m);--fa:var(--${p}a);--fl:var(--${p}l);--fh:var(--${p}h);--fht:var(--${p}ht);--fhm:var(--${p}hm);--fb:var(--${p}b)`}>
+                      <div class="win">
+                        <div class="win-top">
+                          <span class="pre">pin shuo</span>
+                          <span class="face-tag">{variant === "light" ? t.finder.light : t.finder.dark}</span>
+                        </div>
+                        <ol>
+                          {previewWords.map((word, i) => (
+                            <li class={i === 0 ? "on" : undefined}>
+                              <b>{i + 1}</b>
+                              <span>{word}</span>
+                              {previewComments[i] ? <em>{previewComments[i]}</em> : null}
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
+                      <div class="face-foot">
+                        <span>{t.wall.contrastShort} {r.textContrast.toFixed(1)} · {r.highlightContrast.toFixed(1)}</span>
+                      </div>
+                    </div>
+                  )
+                })}
+              </div>
+              <div class="palette">
+                <div class="swatches" aria-hidden="true">
+                  <span class="swatch-main" title={t.detail.roleNames.accent}>
+                    <i style="background:var(--a)"></i>
+                    <span class="swatch-role">{t.detail.roleNames.accent}</span>
+                    <code class="hex-l">{theme.light.accent}</code>
+                    <code class="hex-d">{theme.dark.accent}</code>
+                  </span>
+                  <span class="swatch-dots">
+                    <i style="background:var(--s)" title={t.detail.roleNames.surface}></i>
+                    <i style="background:var(--h)" title={t.detail.roleNames.hl}></i>
+                    <i style="background:var(--t)" title={t.detail.roleNames.text}></i>
+                    <i style="background:var(--l)" title={t.detail.roleNames.label}></i>
+                  </span>
+                </div>
+                <span class="meta-ratio" title={fmt(t.wall.contrast, { r: theme.light.textContrast })} data-ratio>
+                  {t.wall.contrastShort}{" "}
+                  <span class="ratio-l">{theme.light.textContrast.toFixed(1)}</span>
+                  <span class="ratio-d">{theme.dark.textContrast.toFixed(1)}</span>
                 </span>
-              </p>
+              </div>
               <nav class="dl" aria-label={fmt(t.wall.downloads, { name })}>
                 <a href={blob(theme.files.weasel)}>Windows</a>
                 <a href={blob(theme.files.squirrel)}>macOS</a>

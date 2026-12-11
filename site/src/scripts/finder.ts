@@ -323,8 +323,9 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
   function show(li: HTMLLIElement, from?: HTMLElement | null) {
     fill(li)
     opener = from ?? null
-    const face = li.querySelector<HTMLElement>(".face")
-    const target = $<HTMLElement>(`[data-spec-win="${currentMode()}"]`)
+    const mode = currentMode()
+    const face = li.querySelector<HTMLElement>(`.face[data-face="${mode}"]`) ?? li.querySelector<HTMLElement>(".face")
+    const target = $<HTMLElement>(`[data-spec-win="${mode}"]`)
     const openNow = () => {
       if (!tray.open) tray.showModal()
     }
