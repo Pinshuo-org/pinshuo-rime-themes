@@ -1,7 +1,6 @@
 wall:
   label: "테마 월"
   add: "한 칸 더"
-  addHint: "테마는 theme.yaml 파일 하나만 작성하면 추가됩니다. 세 플랫폼용 파일과 이 화면은 그 파일로부터 자동으로 생성됩니다."
   open: "{name} 열기"
   contrast: "텍스트 대비 {r}"
   contrastShort: "대비"

@@ -1,9 +1,7 @@
 label: "テーマを検索"
 placeholder: "名前、色、または #カラーコード"
-clear: "検索をクリア"
 pickColor: "色を選んで探す"
 hueGroup: "色系統で絞り込む"
-allHues: "すべて"
 hues:
   red: "赤"
   orange: "オレンジ"

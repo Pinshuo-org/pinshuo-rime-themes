@@ -1,7 +1,6 @@
 wall:
   label: "Designwand"
   add: "Ein weiterer Platz"
-  addHint: "Ein Design hinzufügen, indem eine einzige theme.yaml geschrieben wird. Die Dateien für alle drei Plattformen und diese Wand entstehen daraus."
   open: "Schublade von {name} öffnen"
   contrast: "Textkontrast {r}"
   contrastShort: "Kontrast"

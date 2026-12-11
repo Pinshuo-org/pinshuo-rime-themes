@@ -1,9 +1,7 @@
 label: "Поиск тем"
 placeholder: "Название, цвет или #hex"
-clear: "Очистить поиск"
 pickColor: "Найти по цвету"
 hueGroup: "Фильтр по цветовой группе"
-allHues: "Все"
 hues:
   red: "Красный"
   orange: "Оранжевый"

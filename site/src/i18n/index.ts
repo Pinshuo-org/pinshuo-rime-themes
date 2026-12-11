@@ -44,10 +44,8 @@ export interface Messages {
   finder: {
     label: string
     placeholder: string
-    clear: string
     pickColor: string
     hueGroup: string
-    allHues: string
     hues: Record<string, string>
     sort: string
     sorts: { mixed: string; hue: string; name: string; contrast: string }
@@ -61,7 +59,7 @@ export interface Messages {
     emptyHint: string
     reset: string
   }
-  wall: { label: string; add: string; addHint: string; open: string; contrast: string; contrastShort: string; downloads: string }
+  wall: { label: string; add: string; open: string; contrast: string; contrastShort: string; downloads: string }
   detail: {
     close: string
     prev: string

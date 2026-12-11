@@ -1,7 +1,6 @@
 wall:
   label: "Mur des thèmes"
   add: "Un emplacement de plus"
-  addHint: "Ajoutez un thème en écrivant un seul fichier theme.yaml. Les fichiers des trois plateformes et ce mur en sont générés."
   open: "Ouvrir le tiroir {name}"
   contrast: "Contraste du texte {r}"
   contrastShort: "Contraste"

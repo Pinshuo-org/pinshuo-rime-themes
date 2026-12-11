@@ -1,7 +1,6 @@
 wall:
   label: "主題牆"
   add: "再加一格"
-  addHint: "新增一套主題:只要寫一份 theme.yaml,三個平台的檔案和這面牆都會自動產生。"
   open: "拉開 {name}"
   contrast: "文字對比度 {r}"
   contrastShort: "對比度"

@@ -1,7 +1,6 @@
 wall:
   label: "テーマ一覧"
   add: "枠を追加"
-  addHint: "テーマは theme.yaml を 1 つ書けば追加できます。3 つのプラットフォーム向けのファイルとこの一覧は、そこから自動で生成されます。"
   open: "{name} を開く"
   contrast: "文字のコントラスト {r}"
   contrastShort: "コントラスト"

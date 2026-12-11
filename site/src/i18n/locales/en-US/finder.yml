@@ -1,9 +1,7 @@
 label: "Search themes"
 placeholder: "Name, colour or #hex"
-clear: "Clear search"
 pickColor: "Find by picking a colour"
 hueGroup: "Filter by colour family"
-allHues: "All"
 hues:
   red: "Red"
   orange: "Orange"

@@ -1,9 +1,7 @@
 label: "Buscar temas"
 placeholder: "Nombre, color o #hex"
-clear: "Borrar búsqueda"
 pickColor: "Buscar con el selector de color"
 hueGroup: "Filtrar por familia de color"
-allHues: "Todas"
 hues:
   red: "Rojo"
   orange: "Naranja"

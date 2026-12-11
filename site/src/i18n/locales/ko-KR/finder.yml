@@ -1,9 +1,7 @@
 label: "테마 검색"
 placeholder: "이름, 색상 또는 #색상코드"
-clear: "검색 지우기"
 pickColor: "색을 골라서 찾기"
 hueGroup: "색 계열로 거르기"
-allHues: "전체"
 hues:
   red: "빨강"
   orange: "주황"

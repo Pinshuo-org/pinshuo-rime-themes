@@ -1,7 +1,6 @@
 wall:
   label: "Theme wall"
   add: "One more slot"
-  addHint: "Add a theme by writing one theme.yaml. The files for all three platforms and this wall are generated from it."
   open: "Pull open {name}"
   contrast: "Text contrast {r}"
   contrastShort: "Contrast"

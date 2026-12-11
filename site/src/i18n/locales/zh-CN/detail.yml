@@ -1,7 +1,6 @@
 wall:
   label: "主题墙"
   add: "再添一格"
-  addHint: "新增一套主题:只写一份 theme.yaml,三个平台的文件和这面墙都会自动生成。"
   open: "拉开 {name}"
   contrast: "文字对比度 {r}"
   contrastShort: "对比度"

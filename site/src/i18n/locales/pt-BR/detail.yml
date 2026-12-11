@@ -1,7 +1,6 @@
 wall:
   label: "Mural de temas"
   add: "Mais um espaço"
-  addHint: "Adicione um tema escrevendo um único theme.yaml. Os arquivos das três plataformas e este mural são gerados a partir dele."
   open: "Abrir {name}"
   contrast: "Contraste do texto {r}"
   contrastShort: "Contraste"

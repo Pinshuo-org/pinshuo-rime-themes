@@ -1,9 +1,7 @@
 label: "搜尋主題"
 placeholder: "名稱、色系或 #色碼"
-clear: "清除搜尋"
 pickColor: "用取色器依顏色找"
 hueGroup: "依色系篩選"
-allHues: "全部"
 hues:
   red: "紅"
   orange: "橘"

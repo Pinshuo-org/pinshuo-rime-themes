@@ -1,9 +1,7 @@
 label: "Designs suchen"
 placeholder: "Name, Farbe oder #Hex"
-clear: "Suche leeren"
 pickColor: "Per Farbauswahl finden"
 hueGroup: "Nach Farbfamilie filtern"
-allHues: "Alle"
 hues:
   red: "Rot"
   orange: "Orange"

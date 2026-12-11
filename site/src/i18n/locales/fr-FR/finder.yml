@@ -1,9 +1,7 @@
 label: "Rechercher des thèmes"
 placeholder: "Nom, couleur ou #hex"
-clear: "Effacer la recherche"
 pickColor: "Trouver avec le sélecteur de couleur"
 hueGroup: "Filtrer par famille de couleur"
-allHues: "Toutes"
 hues:
   red: "Rouge"
   orange: "Orange"
