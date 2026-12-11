@@ -619,7 +619,7 @@
       "Don't tint the ground, drawer lacquer, hairlines or ink with a theme colour.",
       "Don't fill large areas with brass. It is for state and primary actions.",
       "Don't use hard offset shadows or a coloured shadow. Shadows are soft and built from `--shadow`.",
-      "Don't add third-party scripts, inline scripts or analytics. The site ships two first-party scripts (`mode.js` and the finder).",
+      "Don't add third-party scripts, inline scripts or analytics beyond Hagilight's own. The site ships first-party scripts (`mode.js`, the finder and Hagilight's footer module) and Hagilight's PostHog bootstrap, which waits for the visitor's consent.",
       "Don't use icon glyphs in the chrome. The build has none; only the favicon.",
       "Don't animate interface motion beyond 0.3s."
     ]

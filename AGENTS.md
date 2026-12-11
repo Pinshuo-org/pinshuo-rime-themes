@@ -52,13 +52,13 @@
 
 - **多语言(hagi18n)**:界面文案是 YAML,在 `site/src/i18n/locales/<locale>/{site,finder,detail,install}.yml`,基准 `en-US`,配置 `site/hagi18n.yaml`;`site/src/i18n/index.ts` 在构建时读取。改文案先改 `en-US`,再同步其余 9 种语言,然后在 `site/` 里跑 `hagi18n audit` 和 `hagi18n doctor`。`auditIdenticalAllowlist` 只认源码仓库 `repos/hagi18n` 的构建(`node <hagi18n>/dist/cli.js audit`);npm 上的 `@hagicode/hagi18n@0.2.0` 还不认它,会把白名单里的值报成相同。语言范围同时写在 `src/i18n/index.ts`、`astro.config.mjs` 的 `i18n`、`scripts/verify-site.mjs` 和 `hagi18n.yaml`,`pnpm test` 会检查它们一致。中文名只在 `zh-CN`、`zh-Hant` 显示,其余语言显示英文名;候选窗里的示例词(拼说等)在所有语言里都是中文,是输入法的示例,不翻译。
 - **开屏跳转页**:`src/pages/index.astro` 用 `@hagicode/hagilight-core/RootTransit`,保持默认:`noindex`,带它自己的脚本,默认还会向 `img-gen.hagicode.com` 请求一张开屏图。下面"两个自家脚本"的限制只管 `/<locale>/` 页面,不管这个根页;`verify-site.mjs` 对根页单独检查(`verifyTransit`)。
-- **脚本**(`/<locale>/` 页面):页面只允许两个自家的外部脚本,不含统计(`verify-site.mjs` 检查):`public/mode.js`(首屏前套用已存的明暗选择,几行)和打包出来的 `src/scripts/finder.ts`(搜索、色系筛选、按色号找、排序、明暗切换、详情)。不允许内联脚本、第三方脚本、统计。首页默认交错展示不同色系;不开脚本时仍是同一顺序的完整列表,每个抽屉有下载链接。开启脚本可手动切换为按色相排序。
+- **脚本**(`/<locale>/` 页面):页面的自家外部脚本最多三个(`verify-site.mjs` 检查):`public/mode.js`(首屏前套用已存的明暗选择,几行)、打包出来的 `src/scripts/finder.ts`(搜索、色系筛选、按色号找、排序、明暗切换、详情),以及 hagi Light 的页脚模块。内联脚本只允许 hagi Light 写入的 PostHog 引导脚本(带 `data-hagilight-analytics="posthog"` 标记),其余内联脚本、第三方脚本和 GA、51LA、Umami 等统计一律不允许。首页默认交错展示不同色系;不开脚本时仍是同一顺序的完整列表,每个抽屉有下载链接。开启脚本可手动切换为按色相排序。
 - **规模**:按 100 到 500 套设计。抽屉在服务端全部渲染,浏览器端只切换 `hidden` 和顺序(抽屉用 `content-visibility: auto`),没有虚拟滚动;到上千套再考虑分页或虚拟列表。色系家族(`hue`、`hueDeg`)由 `scripts/themelib.py` 的 `HUE_FAMILIES` 按浅色强调色算出,写进 `themes.json`。
 - **压测**:要试远多于 100 套的规模时,临时把 `site/src/data/themes.json` 换成合成数据(用 `themelib.render_site_data` 生成 130 套左右)构建、截图,看完用 `python3 scripts/generate.py` 还原。不要把合成主题提交进仓库。
 - 域名和项目链接只写在 `site/site.config.mjs`。
 
 - 命令(在 `site/` 里):`pnpm install`、`pnpm dev`、`pnpm run verify`(构建并检查 `dist/`)、`pnpm run typecheck`、`pnpm test`、`pnpm run check:registry`。
-- 站点接入了 `@hagicode/hagilight`(`astro.config.mjs` 的集成、`BaseLayout.astro` 的页脚)。**PostHog 和同意弹窗已关**(`analytics.posthog.enabled: false`),页脚用 `randomAvatar={false}`,因为头像选择器是脚本;不要打开它们,否则 `verify-site.mjs` 会失败。站点自己写 `sitemap.xml` 和 `robots.txt`,页脚的站点地图链接已指向 `/sitemap.xml`。
+- 站点接入了 `@hagicode/hagilight`(`astro.config.mjs` 的 `hagilight()`、`BaseLayout.astro` 的页脚)。**统计默认开启**:`hagilight()` 不传 `analytics`,PostHog 按 hagi Light 默认注入,并由严格的事先同意弹窗控制,访客同意后才加载。不要再写 `analytics.posthog.enabled: false`,也不要加 GA、51LA 或其他统计;改统计设置时同步改 `verify-site.mjs` 和这里的说明。页脚用 `randomAvatar={false}`,因为头像选择器是脚本。站点自己写 `sitemap.xml` 和 `robots.txt`,页脚的站点地图链接已指向 `/sitemap.xml`。
 - 主题数据来自 `site/src/data/themes.json`。改了 `themes/` 的源,先 `python3 scripts/generate.py` 再看站。
 
 ### 部署
