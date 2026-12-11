@@ -1,0 +1,60 @@
+localesRoot: src/i18n/locales
+repoRoot: .
+baseLocale: en-US
+targetLocales:
+  - zh-CN
+  - zh-Hant
+  - ja-JP
+  - ko-KR
+  - de-DE
+  - fr-FR
+  - es-ES
+  - pt-BR
+  - ru-RU
+# 与英文基线相同、且在各语言里本就应当相同的值(品牌名、平台名、技术标识、通用借词),按「文件 → 键」精确列出,每条写理由。
+# 名单对所有目标语言生效:只有在所有仍与英文相同的语言里英文写法都正确时才加入;其余一律翻译。
+auditIdenticalAllowlist:
+  site.yml:
+    - footer.org # 组织名 Pinshuo-org
+    - nav.source # fr 通用借词 Source
+  finder.yml:
+    - hues.orange # de/fr 同形 Orange
+    - sorts.name # de 同形 Name
+  detail.yml:
+    - detail.windows # 平台名加前端名 Windows Weasel
+    - detail.macos # 平台名加前端名 macOS Squirrel
+    - detail.roleNames.text # de 通用借词 Text
+    - detail.roleNames.label # de/fr 通用借词 Index
+    - detail.roleNames.surface # fr 同形 Surface
+    - detail.roleNames.accent # fr 同形 Accent
+  install.yml:
+    - steps.0.platform # Windows
+    - steps.0.frontend # Weasel(de/pt/ru 保留拉丁名)
+    - steps.1.platform # macOS
+    - steps.1.frontend # Squirrel(de/pt/ru 保留拉丁名)
+    - steps.2.platform # Linux
+    - steps.2.frontend # fcitx5-rime
+doctor:
+  excludedDirectories:
+    - .astro
+    - .git
+    - .deploy
+    - dist
+    - node_modules
+    - public
+  textFileExtensions:
+    - .astro
+    - .css
+    - .js
+    - .json
+    - .mjs
+    - .ts
+    - .yaml
+    - .yml
+  excludedPathPrefixes:
+    - src/data/
+  allowlist:
+    legacy-language-change-call: []
+    legacy-locale-path: []
+    legacy-ui-language-literal: []
+    legacy-ui-language-union: []
