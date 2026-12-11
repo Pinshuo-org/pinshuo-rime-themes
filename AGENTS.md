@@ -22,7 +22,7 @@
 - `squirrel/<id>.yaml`:同上,鼠须管版本,另外设了 `style/color_scheme_dark`,所以明暗跟随系统。
 - `fcitx5/pinshuo-<id>-<light|dark>/theme.conf`:由源生成的 fcitx5 纯色主题(没有图片,所以没有翻页箭头),整个目录复制到 `~/.local/share/fcitx5/themes/`。fcitx5 的主题不分明暗,所以每个主题是两个目录。
 - `scripts/`:`themelib.py`(读源、推导角色、渲染、对比度,共用)、`generate.py`(从源生成三个平台的产物和展示站数据,并删掉源里已不存在的主题的旧产物)、`check.py`(检查)、`previews.py`(画预览图 SVG)。各平台的安装脚本(计划)。
-- `site/`:展示站(Astro,静态,无 JavaScript),域名 `rime-themes.hagicode.com`。有自己的 `package.json` 和 `pnpm-lock.yaml`。
+- `site/`:展示站(Astro,静态;搜索、筛选和详情是渐进增强的一个自家脚本,不开脚本也是完整的静态列表),域名 `rime-themes.hagicode.com`。有自己的 `package.json` 和 `pnpm-lock.yaml`。
 - `site/src/data/themes.json`:展示站读的主题数据,由 `generate.py` 从源生成,**不要手改**(`check.py` 会比对)。
 - `.github/workflows/`:`site-ci.yml`(PR 检查)、`site-deploy-gh-pages.yml`(发布);`.github/gh-pages/wrangler.jsonc`:发布到 `gh-pages` 的 Worker 配置。
 - `.gitea/workflows/sync-main.yml`:NAS 到 GitHub 的 `main` 中转(见"工作流")。
@@ -48,7 +48,12 @@
 
 ## 展示站
 
-`site/` 是 Astro 静态站,中文在 `/`,英文在 `/en/`。页面不含脚本、不含统计(`verify-site.mjs` 检查)。域名、预览图主机和项目链接只写在 `site/site.config.mjs`。
+`site/` 是 Astro 静态站,中文在 `/`,英文在 `/en/`。设计是"百子柜":每套主题一个抽屉,抽屉面上用 CSS 按主题的真实配色画一个候选窗(明暗跟页面的浅、深切换同步),点开是详情(浅深两个候选窗、写进主题的每个颜色、三平台下载)。设计合约在 `.impeccable/surfaces/`,产品事实在 `PRODUCT.md`,设计系统在 `DESIGN.md`。
+
+- **脚本**:页面只允许两个自家的外部脚本,不含统计(`verify-site.mjs` 检查):`public/mode.js`(首屏前套用已存的明暗选择,几行)和打包出来的 `src/scripts/finder.ts`(搜索、色系筛选、按色号找、排序、明暗切换、详情)。不允许内联脚本、第三方脚本、统计。不开脚本时页面仍是按色相排好的完整列表,每个抽屉有下载链接。
+- **规模**:按 100 到 500 套设计。抽屉在服务端全部渲染,浏览器端只切换 `hidden` 和顺序(抽屉用 `content-visibility: auto`),没有虚拟滚动;到上千套再考虑分页或虚拟列表。色系家族(`hue`、`hueDeg`)由 `scripts/themelib.py` 的 `HUE_FAMILIES` 按浅色强调色算出,写进 `themes.json`。
+- **压测**:没有 100 套真实主题时,临时把 `site/src/data/themes.json` 换成合成数据(用 `themelib.render_site_data` 生成 130 套左右)构建、截图,看完用 `python3 scripts/generate.py` 还原。不要把合成主题提交进仓库。
+- 域名、预览图主机和项目链接只写在 `site/site.config.mjs`。
 
 - 命令(在 `site/` 里):`pnpm install`、`pnpm dev`、`pnpm run verify`(构建并检查 `dist/`)、`pnpm run typecheck`、`pnpm test`、`pnpm run check:registry`。
 - 站点接入了 `@hagicode/hagilight`(`astro.config.mjs` 的集成、`BaseLayout.astro` 的页脚)。**PostHog 和同意弹窗已关**(`analytics.posthog.enabled: false`),页脚用 `randomAvatar={false}`,因为头像选择器是脚本;不要打开它们,否则 `verify-site.mjs` 会失败。站点自己写 `sitemap.xml` 和 `robots.txt`,页脚的站点地图链接已指向 `/sitemap.xml`。
@@ -62,6 +67,8 @@
 4. 提交 `previews.json`。站点只显示清单里列出的预览;没列出的主题只显示色板,不会出现裂图。部署工作流在构建前也跑一遍 `previews:check`,清单里有而 R2 里没有就停下,不发布。
 
 改了主题颜色或预览图的画法,就重新跑 1 到 4:哈希变了就是新对象,旧对象不会被覆盖,可以之后再清理。预览图是按配色画的示意,不是真实输入法的截图,页面上也这样写。
+
+**注意**:展示站改版后,页面不再引用这些 AVIF,抽屉和详情里的候选窗是用 CSS 按配色实时画的,所以新增主题不必再上传 R2。AVIF 流程和 `previews:check` 保留,留作分享图(og:image)等用途;不需要时可以整体移除。
 
 ### 部署
 
@@ -95,5 +102,5 @@ Cloudflare 一侧的写操作先 `--dry-run` 再执行;账号 id、邮箱和令�
 
 ## 已验证和没验证的
 
-- 验证过:`scripts/check.py` 在改动产物、改动源、多出文件时会失败。展示站在本机构建、`verify-site.mjs` 通过,用本地起的静态服务加载 AVIF 预览,在 Chromium 里浅色、深色和窄屏下都能正常显示;`pnpm test` 和 `astro check` 通过。
-- 没验证:GitHub Actions 的两个工作流还没在真实的 GitHub 上跑过;Workers Builds 还没从 `gh-pages` 构建过。`sync-main.yml` 已在 NAS 上成功运行一次。产物还没有在真实的小狼毫、鼠须管、fcitx5 里加载过。Rime 的键名和 `0xBBGGRR` 取自 `rime/weasel` 和 `rime/squirrel` 的默认 yaml;fcitx5 的分组和键取自上游默认主题 `src/ui/classic/themes/default/theme.conf.in`。小狼毫的默认 yaml 里没有 `color_scheme_dark`,所以小狼毫补丁不设它。
+- 验证过:`scripts/check.py` 在改动产物、改动源、多出文件时会失败。展示站在本机构建、`verify-site.mjs` 通过,`pnpm test` 和 `astro check` 通过;在 Chromium 里用 132 套合成主题(临时数据,已还原)验证过:中英文、浅深、390 宽手机、搜索(名字、色系、`#色号`、空结果)、色系筛选、排序、详情(开合、上一套/下一套、键盘 Esc)、`/` 聚焦搜索,页面脚本零报错。
+- 没验证:屏幕阅读器的实际朗读、Safari 和 Firefox(详情的过渡动画依赖 View Transitions,不支持时直接打开);GitHub Actions 的两个工作流还没在真实的 GitHub 上跑过;Workers Builds 还没从 `gh-pages` 构建过。`sync-main.yml` 已在 NAS 上成功运行一次。产物还没有在真实的小狼毫、鼠须管、fcitx5 里加载过。Rime 的键名和 `0xBBGGRR` 取自 `rime/weasel` 和 `rime/squirrel` 的默认 yaml;fcitx5 的分组和键取自上游默认主题 `src/ui/classic/themes/default/theme.conf.in`。小狼毫的默认 yaml 里没有 `color_scheme_dark`,所以小狼毫补丁不设它。

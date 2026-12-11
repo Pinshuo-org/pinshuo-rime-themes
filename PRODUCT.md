@@ -1,0 +1,55 @@
+# Product
+
+<!-- impeccable:product-schema 1 -->
+
+## Platform
+
+web
+
+## Stack
+
+Astro 静态站(`site/`),中文在 `/`,英文在 `/en/`;发布到 `gh-pages` 后由 Cloudflare Worker 提供,域名 `rime-themes.hagicode.com`。
+
+## Users
+
+主要访客:已经在用或准备用 Rime(万象等方案)的中文用户,在 Windows(小狼毫)、macOS(鼠须管)或 Linux(fcitx5-rime)上想给候选窗换一套好看、好读的配色。他们的路径是:按颜色和明暗挑,看预览,下载,按平台装进配置。次要访客:想提交新主题的作者(见 `AGENTS.md` 的约定)。
+
+## Product Purpose
+
+给 Rime 候选窗提供公开、可直接安装的主题,三个平台同一份源、深浅成对。展示站让人在很多套主题里快速找到合意的一套并装上。成功 = 访客在一两分钟内找到并下载一套,且装得上。
+
+## Positioning
+
+一份与平台无关的源(`themes/<id>/theme.yaml`:三个基色,深浅各一组)生成三个平台的产物,每套的对比度都在产物里实测达标(文字对底色至少 7)。配色与拼说(Pinshuo)自己的候选卡片一致。
+
+## Operating Context
+
+访客常在装输入法或改 `weasel.custom.yaml` / `squirrel.custom.yaml` / fcitx5 `classicui.conf` 的过程中打开本站,旁边开着编辑器。预览是按配色画的候选窗示意,不是真实输入法截图,页面必须如实说明。
+
+## Capabilities and Constraints
+
+- 主题数据只来自 `site/src/data/themes.json`(由 `scripts/generate.py` 生成,不手改)。
+- 站点需要承载 100 套以上主题并支持搜索与筛选;现有只有 5 套,真实主题之后通过源文件增加,不提交合成的假主题。
+- 站点原承诺零 JavaScript、零统计。已确认的改动:允许加一个自家的小脚本做搜索、筛选、详情(渐进增强:不开 JS 时仍是完整的静态列表和下载链接);仍然不得有统计、追踪、第三方脚本。PostHog 与同意弹窗保持关闭。
+- 预览图(AVIF,存 R2,清单 `previews.json`)的流程保留;站点只显示清单里列出的预览。
+- 域名、预览主机、项目链接只写在 `site/site.config.mjs`。
+- 页面语言:中文、英文两版,文案一一对应。
+
+## Brand Commitments
+
+名称"拼说 Rime 主题 / Pinshuo Rime Themes",组织 Pinshuo-org,Apache-2.0。共用 HagiCode 页脚(`@hagicode/hagilight`)。
+
+## Evidence on Hand
+
+五套真实主题(`dai` 黛青、`indigo` 靛蓝、`amber` 琥珀、`rouge` 胭脂、`moss` 苔绿)及其颜色、对比度、下载文件路径,十张 AVIF 预览(R2)。没有用户数、下载量、评价等数据,不得编造。真实输入法里加载产物的验证还没做,页面不得声称已验证。
+
+## Product Principles
+
+1. 找到比逛完重要:很多套主题时,搜索和筛选是主路径,不是附属功能。
+2. 预览如实:示意就写示意,颜色与产物里写进去的一致。
+3. 先能用再增强:没有 JS 也能看到、下载每一套。
+4. 一份源、三个平台,安装路径写清楚,不夸大已验证的范围。
+
+## Accessibility & Inclusion
+
+文字对底色对比度达到各主题自身的标准(正文至少 7,次要信息至少 4.5);搜索与筛选全键盘可用,结果数用 `aria-live` 通报,尊重 `prefers-reduced-motion` 与 `prefers-color-scheme`;中英文版本同等完整。

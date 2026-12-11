@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T20:01:42Z",
+  "title": "Design System: Pinshuo Rime Themes",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "oklch(92.1% 0.023 84.6)",
+        "tonalRamp": [
+          "#0e0d0a",
+          "#282622",
+          "#48453d",
+          "#6b655a",
+          "#8f887b",
+          "#b3ada3",
+          "#d4d0c9",
+          "#f1eee9"
+        ],
+        "mode": "light"
+      },
+      "ground-dark": {
+        "role": "neutral",
+        "displayName": "Ground (dark)",
+        "canonical": "oklch(19.0% 0.010 67.1)",
+        "tonalRamp": [
+          "#100c09",
+          "#2a2621",
+          "#49443f",
+          "#6a6560",
+          "#8d8883",
+          "#b2ada7",
+          "#d6d0ca",
+          "#f3ede7"
+        ],
+        "mode": "dark"
+      },
+      "drawer-bg": {
+        "role": "neutral",
+        "displayName": "Drawer Lacquer",
+        "canonical": "oklch(95.6% 0.018 86.1)",
+        "tonalRamp": [
+          "#110d05",
+          "#2a261c",
+          "#49453a",
+          "#6b665a",
+          "#8e897d",
+          "#b3ada1",
+          "#d6d0c4",
+          "#f4eee1"
+        ],
+        "mode": "light"
+      },
+      "drawer-bg-dark": {
+        "role": "neutral",
+        "displayName": "Drawer Lacquer (dark)",
+        "canonical": "oklch(22.7% 0.015 67.0)",
+        "tonalRamp": [
+          "#120c07",
+          "#2b251f",
+          "#4b443d",
+          "#6c655d",
+          "#8f8880",
+          "#b4aca4",
+          "#d8cfc7",
+          "#f5ede4"
+        ],
+        "mode": "dark"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(82.3% 0.032 84.6)",
+        "tonalRamp": [
+          "#0f0d09",
+          "#292620",
+          "#4a443a",
+          "#6d6555",
+          "#928875",
+          "#b5ad9e",
+          "#d6d0c6",
+          "#f1eee7"
+        ],
+        "mode": "light"
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark)",
+        "canonical": "oklch(31.7% 0.021 63.9)",
+        "tonalRamp": [
+          "#0f0d0b",
+          "#292623",
+          "#4a443e",
+          "#6d645c",
+          "#92877d",
+          "#b5aca4",
+          "#d6d0ca",
+          "#f2eeea"
+        ],
+        "mode": "dark"
+      },
+      "ink": {
+        "role": "text",
+        "displayName": "Ink",
+        "canonical": "oklch(22.2% 0.014 72.1)",
+        "tonalRamp": [
+          "#110c07",
+          "#2b251f",
+          "#4a443d",
+          "#6b655e",
+          "#8e8880",
+          "#b3ada5",
+          "#d7d0c7",
+          "#f4ede5"
+        ],
+        "mode": "light"
+      },
+      "ink-dark": {
+        "role": "text",
+        "displayName": "Ink (dark)",
+        "canonical": "oklch(92.7% 0.026 84.6)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#282622",
+          "#49453c",
+          "#6c6559",
+          "#908879",
+          "#b3ada1",
+          "#d5d0c8",
+          "#f1eee9"
+        ],
+        "mode": "dark"
+      },
+      "mute": {
+        "role": "text",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(45.4% 0.026 80.5)",
+        "tonalRamp": [
+          "#0f0d0a",
+          "#292622",
+          "#49443c",
+          "#6d6558",
+          "#918879",
+          "#b4ada1",
+          "#d5d0c8",
+          "#f1eee9"
+        ],
+        "mode": "light"
+      },
+      "mute-dark": {
+        "role": "text",
+        "displayName": "Muted Ink (dark)",
+        "canonical": "oklch(70.1% 0.033 81.7)",
+        "tonalRamp": [
+          "#0f0d09",
+          "#292620",
+          "#4a443a",
+          "#6e6555",
+          "#938874",
+          "#b5ad9e",
+          "#d6d0c6",
+          "#f2eee7"
+        ],
+        "mode": "dark"
+      },
+      "brass": {
+        "role": "accent",
+        "displayName": "Brass",
+        "canonical": "oklch(48.9% 0.093 82.3)",
+        "tonalRamp": [
+          "#120c03",
+          "#2e2514",
+          "#534221",
+          "#7c622f",
+          "#a38448",
+          "#c3ab7f",
+          "#e0cfb0",
+          "#f8edda"
+        ],
+        "mode": "light"
+      },
+      "brass-dark": {
+        "role": "accent",
+        "displayName": "Brass (dark)",
+        "canonical": "oklch(76.5% 0.109 84.6)",
+        "tonalRamp": [
+          "#130c02",
+          "#2f2510",
+          "#554218",
+          "#7e6120",
+          "#a68438",
+          "#c5ab75",
+          "#e1cfaa",
+          "#f9edd6"
+        ],
+        "mode": "dark"
+      },
+      "on-brass": {
+        "role": "text",
+        "displayName": "On Brass",
+        "canonical": "oklch(97.1% 0.021 88.7)",
+        "tonalRamp": [
+          "#0e0d0b",
+          "#282623",
+          "#48453e",
+          "#6a665b",
+          "#8e897c",
+          "#b2aea4",
+          "#d3d1ca",
+          "#f0eeea"
+        ],
+        "mode": "light"
+      },
+      "on-brass-dark": {
+        "role": "text",
+        "displayName": "On Brass (dark)",
+        "canonical": "oklch(19.0% 0.010 67.1)",
+        "tonalRamp": [
+          "#100c09",
+          "#2a2621",
+          "#49443f",
+          "#6a6560",
+          "#8d8883",
+          "#b2ada7",
+          "#d6d0ca",
+          "#f3ede7"
+        ],
+        "mode": "dark"
+      },
+      "paper": {
+        "role": "paper",
+        "displayName": "Paper Slip",
+        "canonical": "oklch(92.6% 0.032 89.1)",
+        "tonalRamp": [
+          "#0f0d09",
+          "#282620",
+          "#49453a",
+          "#6c6655",
+          "#908975",
+          "#b3ae9e",
+          "#d5d1c6",
+          "#f1eee7"
+        ],
+        "mode": "both"
+      },
+      "paper-ink": {
+        "role": "text",
+        "displayName": "Slip Ink",
+        "canonical": "oklch(22.2% 0.014 72.1)",
+        "tonalRamp": [
+          "#110c07",
+          "#2b251f",
+          "#4a443d",
+          "#6b655e",
+          "#8e8880",
+          "#b3ada5",
+          "#d7d0c7",
+          "#f4ede5"
+        ],
+        "mode": "both"
+      },
+      "hue-red": {
+        "role": "family-dot",
+        "displayName": "Hue red",
+        "canonical": "oklch(56.4% 0.165 28.0)",
+        "tonalRamp": [
+          "#1c0604",
+          "#3e1a16",
+          "#702d27",
+          "#a64137",
+          "#d75d51",
+          "#ee9185",
+          "#ffbeb4",
+          "#ffe3dc"
+        ],
+        "mode": "both"
+      },
+      "hue-orange": {
+        "role": "family-dot",
+        "displayName": "Hue orange",
+        "canonical": "oklch(68.6% 0.144 60.4)",
+        "tonalRamp": [
+          "#180900",
+          "#38200b",
+          "#65390c",
+          "#955304",
+          "#c37320",
+          "#dd9f6b",
+          "#f3c7a4",
+          "#ffe9d2"
+        ],
+        "mode": "both"
+      },
+      "hue-yellow": {
+        "role": "family-dot",
+        "displayName": "Hue yellow",
+        "canonical": "oklch(76.8% 0.144 92.4)",
+        "tonalRamp": [
+          "#130c00",
+          "#2f2505",
+          "#554300",
+          "#7e6300",
+          "#a68500",
+          "#c4ac5f",
+          "#e1d09d",
+          "#f9eece"
+        ],
+        "mode": "both"
+      },
+      "hue-green": {
+        "role": "family-dot",
+        "displayName": "Hue green",
+        "canonical": "oklch(62.6% 0.131 137.5)",
+        "tonalRamp": [
+          "#061004",
+          "#1c2c15",
+          "#304e24",
+          "#467433",
+          "#639a4d",
+          "#92bc82",
+          "#bedbb3",
+          "#e2f5dc"
+        ],
+        "mode": "both"
+      },
+      "hue-teal": {
+        "role": "family-dot",
+        "displayName": "Hue teal",
+        "canonical": "oklch(63.2% 0.100 187.2)",
+        "tonalRamp": [
+          "#01110f",
+          "#102c29",
+          "#174f4a",
+          "#1a756e",
+          "#359b93",
+          "#79bdb5",
+          "#aedcd6",
+          "#d9f5f2"
+        ],
+        "mode": "both"
+      },
+      "hue-blue": {
+        "role": "family-dot",
+        "displayName": "Hue blue",
+        "canonical": "oklch(55.8% 0.157 262.5)",
+        "tonalRamp": [
+          "#050d1e",
+          "#182641",
+          "#2a4376",
+          "#3c63af",
+          "#5786e2",
+          "#88aef4",
+          "#b7d2ff",
+          "#deefff"
+        ],
+        "mode": "both"
+      },
+      "hue-purple": {
+        "role": "family-dot",
+        "displayName": "Hue purple",
+        "canonical": "oklch(57.3% 0.161 302.0)",
+        "tonalRamp": [
+          "#11081b",
+          "#2b1f3d",
+          "#4f376e",
+          "#7550a4",
+          "#9b70d4",
+          "#bb9dea",
+          "#dac6fc",
+          "#f4e7ff"
+        ],
+        "mode": "both"
+      },
+      "hue-pink": {
+        "role": "family-dot",
+        "displayName": "Hue pink",
+        "canonical": "oklch(64.3% 0.163 355.0)",
+        "tonalRamp": [
+          "#1a050e",
+          "#3b1a28",
+          "#6b2c48",
+          "#9e406a",
+          "#ce5c8e",
+          "#e78fb2",
+          "#fcbcd3",
+          "#ffe2f0"
+        ],
+        "mode": "both"
+      },
+      "hue-neutral": {
+        "role": "family-dot",
+        "displayName": "Hue neutral",
+        "canonical": "oklch(63.7% 0.000 89.9)",
+        "tonalRamp": [
+          "#0d0d0d",
+          "#262626",
+          "#454545",
+          "#666666",
+          "#898989",
+          "#aeaeae",
+          "#d1d1d1",
+          "#eeeeee"
+        ],
+        "mode": "both"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Masthead",
+        "purpose": "One-line headline on the home page; 1.7rem to 2.5rem, weight 600."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text at 16px on a 1.65 line; the lead is capped at 66ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Chips, buttons, meta lines and download links, 0.72rem to 0.9rem."
+      },
+      "slip-cjk": {
+        "displayName": "Slip name (CJK)",
+        "purpose": "Chinese theme name on the paper slip, vertical, 1.15rem, weight 700, letter-spacing 0.12em."
+      },
+      "mono": {
+        "displayName": "Mono (ids, hex, ratios)",
+        "purpose": "Theme ids, hex codes, counts and contrast figures in Azeret Mono 400."
+      }
+    },
+    "shadows": [
+      {
+        "name": "drawer-rest",
+        "value": "0 1px 0 var(--line), 0 6px 14px -8px var(--shadow)",
+        "purpose": "Drawer at rest: a hairline under the edge and a soft ground-coloured fall."
+      },
+      {
+        "name": "drawer-lift",
+        "value": "0 1px 0 var(--line), 0 12px 20px -8px var(--shadow)",
+        "purpose": "Drawer on hover or keyboard focus, with translateY(-3px)."
+      },
+      {
+        "name": "tray",
+        "value": "0 24px 60px -12px var(--shadow)",
+        "purpose": "The detail dialog only."
+      },
+      {
+        "name": "slip-inset",
+        "value": "inset 0 0 0 1px rgb(31 26 20 / 0.18)",
+        "purpose": "Edge of the paper slip; a hairline, not a shadow."
+      },
+      {
+        "name": "scrim",
+        "value": "rgb(18 14 10 / 0.62)",
+        "purpose": "Backdrop behind the open tray; same in both modes."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing for drawer lift, tray and view transitions."
+      },
+      {
+        "name": "dur-state",
+        "value": "0.15s",
+        "purpose": "Border and background colour changes on chips, fields and drawer borders."
+      },
+      {
+        "name": "dur-lift",
+        "value": "0.2s",
+        "purpose": "Drawer transform and shadow."
+      },
+      {
+        "name": "dur-morph",
+        "value": "0.3s",
+        "purpose": "View-transition slide when the finder re-flows the wall (group animation)."
+      },
+      {
+        "name": "dur-specimen",
+        "value": "0.36s",
+        "purpose": "Drawer-face to tray morph. Above the 300ms ceiling; recorded as built, not canonized."
+      },
+      {
+        "name": "dur-fallback",
+        "value": "0.22s",
+        "purpose": "Tray entrance where view-transition-name is unsupported."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "prefers-reduced-motion: durations collapse, drawer lift is removed, and the script skips view transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "620px"
+      },
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "container",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Drawer",
+      "kind": "card",
+      "refersTo": "drawer",
+      "description": "One theme as one drawer: a paper slip, a candidate-window face in the theme's own colours, a contrast figure and three download links.",
+      "html": "<article class=\"ds-drawer\"><i class=\"ds-pull\"></i><h3 class=\"ds-slip\">Example</h3><div class=\"ds-face\">pin shuo</div><p class=\"ds-meta\">example &middot; 7.2</p></article>",
+      "css": ".ds-drawer{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px 10px;padding:18px 12px 10px;background:var(--drawer-bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 1px 0 var(--line),0 6px 14px -8px var(--shadow);transition:transform .2s var(--ease),box-shadow .2s var(--ease),border-color .15s}.ds-drawer:hover,.ds-drawer:focus-within{transform:translateY(-3px);border-color:var(--brass);box-shadow:0 1px 0 var(--line),0 12px 20px -8px var(--shadow)}.ds-pull{position:absolute;top:6px;left:50%;width:34px;height:5px;margin-left:-17px;border-radius:3px;background:var(--line)}.ds-drawer:hover .ds-pull{background:var(--brass)}"
+    },
+    {
+      "name": "Slip",
+      "kind": "custom",
+      "refersTo": "slip",
+      "description": "The vertical rice-paper label with the Chinese name in ink. Paper stays the same colour in both modes.",
+      "html": "<h3 class=\"ds-slip\"><span class=\"ds-slip-name\">拼说</span></h3>",
+      "css": ".ds-slip{grid-column:1;grid-row:1 / 3;margin:0;display:grid;place-items:start center;padding:8px 0;background:var(--paper);color:var(--paper-ink);border-radius:2px;box-shadow:inset 0 0 0 1px rgb(31 26 20 / 0.18)}.ds-slip-name{writing-mode:vertical-rl;text-orientation:upright;font-family:var(--font-cjk-label);font-size:1.15rem;font-weight:700;line-height:1.15;letter-spacing:.12em}"
+    },
+    {
+      "name": "Face (candidate window)",
+      "kind": "custom",
+      "refersTo": "face",
+      "description": "The drawer's window: the theme's surface and text colours with the first candidate highlighted.",
+      "html": "<div class=\"ds-face\"><div class=\"ds-win\"><span class=\"ds-pre\">pin shuo</span><ol><li class=\"ds-on\"><b>1</b>拼说</li><li><b>2</b>品说</li></ol></div></div>",
+      "css": ".ds-face{display:grid;place-items:center;padding:9px 8px;background:var(--drawer-surface,var(--drawer-bg));color:var(--drawer-text,var(--ink));border:1px solid var(--drawer-border,var(--line));border-radius:6px}.ds-win ol{display:flex;flex-wrap:wrap;gap:2px 3px;margin:0;padding:0;list-style:none}.ds-win li{display:inline-flex;gap:3px;padding:1px 5px;border-radius:3px;font-size:.88rem;line-height:1.35}.ds-win li.ds-on{background:var(--drawer-hl,var(--brass));color:var(--drawer-hl-text,var(--on-brass))}.ds-win b{font-weight:400;font-size:.66rem}"
+    },
+    {
+      "name": "Finder bar",
+      "kind": "input",
+      "refersTo": "finder-field",
+      "description": "Sticky search field with an inline colour picker and a / hint. Focus turns the border brass.",
+      "html": "<div class=\"ds-field\"><input type=\"search\" placeholder=\"Search\" aria-label=\"Search\"><kbd>/</kbd></div>",
+      "css": ".ds-field{display:flex;align-items:center;gap:8px;padding:0 8px 0 14px;background:var(--drawer-bg);border:1px solid var(--line);border-radius:10px;transition:border-color .15s}.ds-field:focus-within{border-color:var(--brass);outline:2px solid var(--brass);outline-offset:1px}.ds-field input{flex:1;min-width:0;height:46px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:1.05rem;outline:0}.ds-field input::placeholder{color:var(--mute);opacity:1}.ds-field kbd{font-family:var(--mono);font-size:.75rem;color:var(--mute);border:1px solid var(--line);border-radius:4px;padding:0 6px}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Colour-family filter: a hue dot, a label and a mono count. Pressed state fills brass.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"false\"><i style=\"--c:#2a9d94\"></i>Teal<small>1</small></button>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 12px 0 9px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer;transition:background-color .15s,border-color .15s}.ds-chip i{width:14px;height:14px;border-radius:50%;background:var(--c)}.ds-chip small{font-family:var(--mono);font-size:.72rem;color:var(--mute)}.ds-chip:hover{border-color:var(--brass)}.ds-chip[aria-pressed=\"true\"]{background:var(--brass);border-color:var(--brass);color:var(--on-brass)}.ds-chip:focus-visible{outline:2px solid var(--brass);outline-offset:3px}"
+    },
+    {
+      "name": "Swap toggle",
+      "kind": "button",
+      "refersTo": "swap",
+      "description": "Light and dark segmented toggle in the finder bar; the active segment fills brass. Keeps the page's own mode.",
+      "html": "<div class=\"ds-swap\" role=\"group\" aria-label=\"Appearance\"><button aria-pressed=\"true\">Light</button><button aria-pressed=\"false\">Dark</button></div>",
+      "css": ".ds-swap{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}.ds-swap button{height:32px;padding:0 14px;border:0;background:transparent;color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}.ds-swap button+button{border-left:1px solid var(--line)}.ds-swap button[aria-pressed=\"true\"]{background:var(--brass);color:var(--on-brass)}"
+    },
+    {
+      "name": "Tray (detail dialog)",
+      "kind": "custom",
+      "refersTo": "tray",
+      "description": "A native dialog that opens from a drawer: sticky header with prev, next, share and close, then light and dark specimens, the role table and the download links.",
+      "html": "<dialog class=\"ds-tray\"><header class=\"ds-tray-head\"><h2>Example</h2><button class=\"ds-solid\">Close</button></header></dialog>",
+      "css": ".ds-tray{width:min(980px,100% - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--drawer-bg);color:var(--ink);overflow:auto;box-shadow:0 24px 60px -12px var(--shadow)}.ds-tray::backdrop{background:rgb(18 14 10 / 0.62)}.ds-tray-head{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:14px 22px;background:var(--drawer-bg);border-bottom:1px solid var(--line)}.ds-tray h2{margin:0;font-size:1.7rem;line-height:1.2}.ds-solid{height:34px;padding:0 14px;border:1px solid var(--brass);border-radius:8px;background:var(--brass);color:var(--on-brass);font:inherit;font-size:.9rem;cursor:pointer}"
+    },
+    {
+      "name": "Specimen",
+      "kind": "card",
+      "refersTo": "specimen",
+      "description": "A large candidate window in one mode with exact role labels and contrast figures under it, shown in the tray.",
+      "html": "<figure class=\"ds-specimen\"><div class=\"ds-spec-win\"><span>pin shuo</span><ol><li class=\"ds-on\"><b>1</b><span>拼说</span></li></ol></div><figcaption>Light <span>7.2</span></figcaption></figure>",
+      "css": ".ds-specimen{margin:0;display:grid;gap:8px}.ds-spec-win{padding:18px 20px;background:var(--drawer-surface,var(--drawer-bg));color:var(--drawer-text,var(--ink));border:1px solid var(--drawer-border,var(--line));border-radius:10px;font-size:1.15rem}.ds-spec-win ol{display:grid;gap:2px;margin:0;padding:0;list-style:none}.ds-spec-win li{display:grid;grid-template-columns:1.4em minmax(0,1fr) auto;gap:6px;padding:3px 10px 3px 8px;border-radius:5px}.ds-spec-win li.ds-on{background:var(--drawer-hl,var(--brass));color:var(--drawer-hl-text,var(--on-brass))}.ds-specimen figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:.85rem;font-weight:600}.ds-specimen figcaption span{font-weight:400;color:var(--mute);font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Install card",
+      "kind": "card",
+      "refersTo": "install-card",
+      "description": "One platform's install steps on a drawer-coloured card; steps are plain text with the id in mono.",
+      "html": "<section class=\"ds-install\"><h3>Windows<small>Weasel</small></h3><ol><li>Copy the file into the user folder.</li></ol></section>",
+      "css": ".ds-install{padding:16px 18px;background:var(--drawer-bg);border:1px solid var(--line);border-radius:8px}.ds-install h3{display:flex;align-items:baseline;gap:10px;margin:0 0 8px;font-size:1.05rem}.ds-install h3 small{color:var(--mute);font-size:.82rem;font-weight:400}.ds-install ol{margin:0;padding-left:1.2em;color:var(--mute);font-size:.92rem}.ds-install li+li{margin-top:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Apothecary Cabinet",
+    "overview": "The home page is a Chinese apothecary cabinet. Every Rime colour theme is one labelled drawer, and a visitor finds a theme by narrowing the wall, not by reading a list. The chrome is deliberately quiet: lacquer-dark or paper-pale ground, hairlines, ink, and a single brass accent. Apart from brass and the hue dots, the colour on the page sits inside the drawers, because each drawer shows its own theme's real candidate window drawn from that theme's data.\n\nThe ground and the labels swap together between light and dark through `light-dark()`. Structure stays the same in both modes; only the colourway changes. This is a showcase, so density is high and motion is short. The wall leads and the interface recedes.",
+    "keyCharacteristics": [
+      "Drawers carry the colour; the chrome stays neutral and brass.",
+      "Paper slips keep one colour in both modes, so the theme names read the same on either ground.",
+      "Static HTML first. A small first-party script adds the finder and the tray; without it, every drawer is still listed with its download links.",
+      "Previews are CSS drawings of candidate windows, labelled as drawings on the page."
+    ],
+    "rules": [
+      {
+        "name": "The One Drawer Rule",
+        "body": "Theme colour appears only inside its own drawer, face, specimen or tray. The ground, hairlines and ink never take a theme colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Brass Only Rule",
+        "body": "Brass is the only chrome accent, and it marks state: links, focus, pressed controls and the primary tray action.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lift-On-Intent Rule",
+        "body": "Surfaces are flat at rest, with a hairline and a short shadow. They lift only when the visitor points at or focuses them.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do flip chrome colours through `light-dark()` on `:root` and the `data-mode` attribute. Components do not branch on mode.",
+      "Do give each drawer its own colour set as inline custom properties, both modes, and read them through `light-dark()`.",
+      "Do keep brass as a state colour: focus, pressed, primary action and links.",
+      "Do use a 2px brass focus outline with a 3px offset (1px inside the search field) and keep the 4px radius.",
+      "Do keep motion on `--ease` (`cubic-bezier(0.16, 1, 0.3, 1)`) at 0.15s to 0.3s, and check `prefers-reduced-motion` before starting a view transition.",
+      "Do keep the no-script page complete: every drawer lists its three downloads and the install steps.",
+      "Do label previews as drawings on the page."
+    ],
+    "donts": [
+      "Don't tint the ground, drawer lacquer, hairlines or ink with a theme colour.",
+      "Don't fill large areas with brass. It is for state and primary actions.",
+      "Don't use hard offset shadows or a coloured shadow. Shadows are soft and built from `--shadow`.",
+      "Don't add third-party scripts, inline scripts or analytics. The site ships two first-party scripts (`mode.js` and the finder).",
+      "Don't use icon glyphs in the chrome. The build has none; only the favicon.",
+      "Don't animate interface motion beyond 0.3s."
+    ]
+  }
+}
