@@ -16,7 +16,7 @@
 
 目录按需创建:有第一份内容时才建,不放空目录和占位文件。标"计划"的目录还不存在。
 
-- `themes/<id>/theme.yaml`:**唯一的源**。一个主题一个目录,里面是与平台无关的描述:`id`(与目录名一致)、`name`、`name_en`、`author`、`license`,深色 `dark` 和浅色 `light` 各三个基色 `surface`、`text`、`accent`,颜色一律写小写 `#rrggbb`。其余角色(次要文字、高亮行、高亮文字、注释、边框)由 `scripts/themelib.py` 按对比度规则推出,规则与拼说候选卡片(`pinshuo` 仓库 `frontends/ui/src/theme.rs`)一致。现有 100 套:最初五套 `dai`(黛青)、`indigo`(靛蓝)、`amber`(琥珀)、`rouge`(胭脂)、`moss`(苔绿),另有 95 套按中国传统色名和常见色名取的主题,覆盖红、橙、黄、绿、青、蓝、紫、粉八个色系和一组中性色。新增主题只加 `themes/<id>/theme.yaml`,再 `python3 scripts/generate.py`。
+- `themes/<id>/theme.yaml`:**唯一的源**。一个主题一个目录,里面是与平台无关的描述:`id`(与目录名一致)、`name`、`name_en`、`author`、`license`,深色 `dark` 和浅色 `light` 各三个基色 `surface`、`text`、`accent`,颜色一律写小写 `#rrggbb`。其余角色(次要文字、高亮行、高亮文字、注释、边框)由 `scripts/themelib.py` 按对比度规则推出,规则与拼说候选卡片(`pinshuo` 仓库 `frontends/ui/src/theme.rs`)一致。现有 100 套,按流行软件、AI 大模型、开发工具、科技系统、汽车硬件、电商金融、游戏主机与经典消费品牌等产品特征归类(例如 `wechat`、`qq`、`facebook`、`tesla`、`youtube`、`github`、`claude`、`spotify`)。新增主题只加 `themes/<id>/theme.yaml`,再 `python3 scripts/generate.py`。
 - 展示站不用图片:候选窗是页面里用 CSS 按主题配色实时画的,仓库里没有预览图,也没有图片存储(R2)。
 - `weasel/<id>.yaml`:由源生成的小狼毫补丁,每个主题含浅、深两个配色 `pinshuo_<id>_light`、`pinshuo_<id>_dark`,并把 `style/color_scheme` 指向浅色。可并进 `weasel.custom.yaml`。**颜色是 BGR 顺序 `0xBBGGRR`**,和源里的 RGB 相反,只由生成脚本换算,不要手写。
 - `squirrel/<id>.yaml`:同上,鼠须管版本,另外设了 `style/color_scheme_dark`,所以明暗跟随系统。
@@ -48,9 +48,11 @@
 
 ## 展示站
 
-`site/` 是 Astro 静态站,中文在 `/`,英文在 `/en/`。设计是"百子柜":每套主题一个抽屉,抽屉面上用 CSS 按主题的真实配色画一个候选窗(明暗跟页面的浅、深切换同步),点开是详情(浅深两个候选窗、写进主题的每个颜色、三平台下载)。设计合约在 `.impeccable/surfaces/`,产品事实在 `PRODUCT.md`,设计系统在 `DESIGN.md`。
+`site/` 是 Astro 静态站,按哈基 light 站点的默认规则做 10 种语言(`en-US`、`zh-CN`、`zh-Hant`、`ja-JP`、`ko-KR`、`de-DE`、`fr-FR`、`es-ES`、`pt-BR`、`ru-RU`),每种语言一个路由 `/<locale>/`,入口语言 `en-US`;根路径 `/` 是哈基 light 的开屏跳转页(`RootTransit`),按默认配置跳到 `/en-US/` 并列出其余语言链接。旧的 `/en/` 已去掉,不做兼容。设计是"百子柜":每套主题一个抽屉,抽屉面上用 CSS 按主题的真实配色画一个候选窗(明暗跟页面的浅、深切换同步),点开是详情(浅深两个候选窗、写进主题的每个颜色、三平台下载)。设计合约在 `.impeccable/surfaces/`,产品事实在 `PRODUCT.md`,设计系统在 `DESIGN.md`。
 
-- **脚本**:页面只允许两个自家的外部脚本,不含统计(`verify-site.mjs` 检查):`public/mode.js`(首屏前套用已存的明暗选择,几行)和打包出来的 `src/scripts/finder.ts`(搜索、色系筛选、按色号找、排序、明暗切换、详情)。不允许内联脚本、第三方脚本、统计。不开脚本时页面仍是按色相排好的完整列表,每个抽屉有下载链接。
+- **多语言(hagi18n)**:界面文案是 YAML,在 `site/src/i18n/locales/<locale>/{site,finder,detail,install}.yml`,基准 `en-US`,配置 `site/hagi18n.yaml`;`site/src/i18n/index.ts` 在构建时读取。改文案先改 `en-US`,再同步其余 9 种语言,然后在 `site/` 里跑 `hagi18n audit` 和 `hagi18n doctor`。`auditIdenticalAllowlist` 只认源码仓库 `repos/hagi18n` 的构建(`node <hagi18n>/dist/cli.js audit`);npm 上的 `@hagicode/hagi18n@0.2.0` 还不认它,会把白名单里的值报成相同。语言范围同时写在 `src/i18n/index.ts`、`astro.config.mjs` 的 `i18n`、`scripts/verify-site.mjs` 和 `hagi18n.yaml`,`pnpm test` 会检查它们一致。中文名只在 `zh-CN`、`zh-Hant` 显示,其余语言显示英文名;候选窗里的示例词(拼说等)在所有语言里都是中文,是输入法的示例,不翻译。
+- **开屏跳转页**:`src/pages/index.astro` 用 `@hagicode/hagilight-core/RootTransit`,保持默认:`noindex`,带它自己的脚本,默认还会向 `img-gen.hagicode.com` 请求一张开屏图。下面"两个自家脚本"的限制只管 `/<locale>/` 页面,不管这个根页;`verify-site.mjs` 对根页单独检查(`verifyTransit`)。
+- **脚本**(`/<locale>/` 页面):页面只允许两个自家的外部脚本,不含统计(`verify-site.mjs` 检查):`public/mode.js`(首屏前套用已存的明暗选择,几行)和打包出来的 `src/scripts/finder.ts`(搜索、色系筛选、按色号找、排序、明暗切换、详情)。不允许内联脚本、第三方脚本、统计。不开脚本时页面仍是按色相排好的完整列表,每个抽屉有下载链接。
 - **规模**:按 100 到 500 套设计。抽屉在服务端全部渲染,浏览器端只切换 `hidden` 和顺序(抽屉用 `content-visibility: auto`),没有虚拟滚动;到上千套再考虑分页或虚拟列表。色系家族(`hue`、`hueDeg`)由 `scripts/themelib.py` 的 `HUE_FAMILIES` 按浅色强调色算出,写进 `themes.json`。
 - **压测**:要试远多于 100 套的规模时,临时把 `site/src/data/themes.json` 换成合成数据(用 `themelib.render_site_data` 生成 130 套左右)构建、截图,看完用 `python3 scripts/generate.py` 还原。不要把合成主题提交进仓库。
 - 域名和项目链接只写在 `site/site.config.mjs`。
@@ -70,7 +72,7 @@
 已完成:
 
 - NAS 上本仓库的推送镜像已删除,`sync-main.yml` 已加到 NAS 的 `main` 并成功运行一次。
-- Cloudflare Worker `pinshuo-rime-themes` 已创建(用 `cf deploy` 从 `dist/` 的临时副本部署,配置里 `name` 和 `domains` 已设),自定义域名 `rime-themes.hagicode.com` 已绑定(代理的 `AAAA 100::` 记录由绑定自动创建),`https://rime-themes.hagicode.com/` 和 `/en/` 返回 200,页面里的预览图指向 R2。
+- Cloudflare Worker `pinshuo-rime-themes` 已创建(用 `cf deploy` 从 `dist/` 的临时副本部署,配置里 `name` 和 `domains` 已设),自定义域名 `rime-themes.hagicode.com` 已绑定(代理的 `AAAA 100::` 记录由绑定自动创建),`https://rime-themes.hagicode.com/` 返回 200(语言页改为 `/<locale>/` 之后需重新部署并核对),页面里的预览图指向 R2。
 - Workers Builds 已连到本仓库的 `gh-pages` 分支(部署命令 `npx wrangler deploy`,预览已开启,构建令牌与 `pinshuo-docs` 相同;Cloudflare 的 GitHub App 早已装在 `Pinshuo-org`)。
 - 早先放预览图的 R2 桶 `pinshuo-rime-themes` 和自定义域名 `rime-themes-img.hagicode.com` 已在 2026-12-11 删除(站点已不引用,桶里只有十张 AVIF)。
 

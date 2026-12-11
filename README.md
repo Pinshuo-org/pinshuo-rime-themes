@@ -16,7 +16,7 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 
 ## 主题
 
-100 套,每套都有浅色和深色,覆盖红、橙、黄、绿、青、蓝、紫、粉八个色系和一组中性色,例如黛青(`dai`)、靛蓝(`indigo`)、琥珀(`amber`)、胭脂(`rouge`)、苔绿(`moss`)、朱砂(`cinnabar`)、青瓷(`celadon`)、紫藤(`wisteria`)、墨(`ink`)。完整列表见展示站或 `themes/` 目录。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
+100 套,每套都有浅色和深色,按常见软件、AI 工具、开发者生态、硬件出行与消费品牌等产品特征归类,例如微信(`wechat`)、QQ(`qq`)、Facebook(`facebook`)、特斯拉(`tesla`)、YouTube(`youtube`)、GitHub(`github`)、Claude(`claude`)、Spotify(`spotify`)。完整列表见展示站或 `themes/` 目录。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
 
 ## 安装
 
