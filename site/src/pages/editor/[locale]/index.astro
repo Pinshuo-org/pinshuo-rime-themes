@@ -7,6 +7,7 @@ import CookieConsent from "@hagicode/hagilight-core/CookieConsent"
 import AnalyticsHead from "@/components/AnalyticsHead.astro"
 import { SITE_URL } from "../../../../site.config.mjs"
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, MESSAGES, editorPath, type Locale } from "@/i18n"
+import SiteHeader from "@/components/SiteHeader.astro"
 import App from "@/editor/App.tsx"
 import "@/styles/editor.css"
 
@@ -44,8 +45,14 @@ const canonical = absolute(locale)
     {LOCALES.filter((code) => code !== locale).map((code) => <meta property="og:locale:alternate" content={LOCALE_META[code].og} />)}
   </head>
   <body>
-    <noscript><p class="editor-noscript">{messages.editor.noscript}</p></noscript>
-    <App client:only="react" messages={messages.editor} themeNames={LOCALE_META[locale].themeNames} />
+    <div class="ed-page">
+      <!-- The same site header as the language pages (components/SiteHeader.astro); only the language menu points back to this page. -->
+      <SiteHeader locale={locale} page="editor" />
+      <div class="ed-app">
+        <noscript><p class="editor-noscript">{messages.editor.noscript}</p></noscript>
+        <App client:only="react" messages={messages.editor} themeNames={LOCALE_META[locale].themeNames} />
+      </div>
+    </div>
     <!-- The shared HagiCode footer, the same one the language pages carry. No random avatar (its picker is a script). -->
     <Footer locale={locale} randomAvatar={false} links={{ overrides: { sitemap: { href: "/sitemap.xml" } } }} />
     <CookieConsent providers={["googleAnalytics", "fiftyOneLa", "posthog"]} locale={locale} />

@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "@/layouts/BaseLayout.astro"
+import SiteHeader from "@/components/SiteHeader.astro"
 import themeData from "@/data/themes.json"
-import { LOCALES, LOCALE_META, MESSAGES, fmt, homePath, type Locale } from "@/i18n"
-import { DOCS_URL, ISSUES_URL, ORG_URL, REPO_URL } from "../../site.config.mjs"
+import { LOCALE_META, MESSAGES, fmt, type Locale } from "@/i18n"
+import { ISSUES_URL, ORG_URL, REPO_URL } from "../../site.config.mjs"
 
 interface Props {
   locale: Locale
@@ -58,29 +59,7 @@ const idSlot = (text: string) =>
 ---
 
 <BaseLayout locale={locale} total={total}>
-  <header class="site-header">
-    <a class="brand" href={homePath(locale)}>
-      <img src="/favicon.svg" alt="" width="28" height="28" />
-      <span>{t.siteTitle}</span>
-    </a>
-    <nav aria-label="Main">
-      <a href="#themes">{t.nav.themes}</a>
-      <a href="#install">{t.nav.install}</a>
-      <a href={DOCS_URL}>{t.nav.docs}</a>
-      <a href={REPO_URL}>{t.nav.source}</a>
-      <a href={`/editor/${locale}/`}>{t.nav.editor}</a>
-      <details class="lang">
-        <summary aria-label={t.nav.language}>{LOCALE_META[locale].label}</summary>
-        <ul>
-          {LOCALES.map((code) => (
-            <li>
-              <a href={homePath(code)} hreflang={code} lang={code} aria-current={code === locale ? "page" : undefined}>{LOCALE_META[code].label}</a>
-            </li>
-          ))}
-        </ul>
-      </details>
-    </nav>
-  </header>
+  <SiteHeader locale={locale} page="home" />
 
   <main>
     <section class="masthead" aria-labelledby="title">

@@ -1,0 +1,40 @@
+---
+// 站点头部:首页(/<locale>/)和编辑器(/editor/<locale>/)共用这一份标记和样式(src/styles/header.css)。
+// `page` 只决定语言菜单指向哪一页:在首页切换语言回首页,在编辑器里切换语言回编辑器。
+import "@/styles/header.css"
+import { LOCALES, LOCALE_META, MESSAGES, editorPath, homePath, type Locale } from "@/i18n"
+import { DOCS_URL, REPO_URL } from "../../site.config.mjs"
+
+interface Props {
+  locale: Locale
+  page: "home" | "editor"
+}
+
+const { locale, page } = Astro.props
+const t = MESSAGES[locale]
+const langPath = (code: Locale) => (page === "editor" ? editorPath(code) : homePath(code))
+---
+
+<header class="site-header">
+  <a class="brand" href={homePath(locale)}>
+    <img src="/favicon.svg" alt="" width="28" height="28" />
+    <span>{t.siteTitle}</span>
+  </a>
+  <nav aria-label="Main">
+    <a href={`${homePath(locale)}#themes`}>{t.nav.themes}</a>
+    <a href={`${homePath(locale)}#install`}>{t.nav.install}</a>
+    <a href={DOCS_URL}>{t.nav.docs}</a>
+    <a href={REPO_URL}>{t.nav.source}</a>
+    <a href={editorPath(locale)} aria-current={page === "editor" ? "page" : undefined}>{t.nav.editor}</a>
+    <details class="lang">
+      <summary aria-label={t.nav.language}>{LOCALE_META[locale].label}</summary>
+      <ul>
+        {LOCALES.map((code) => (
+          <li>
+            <a href={langPath(code)} hreflang={code} lang={code} aria-current={code === locale ? "page" : undefined}>{LOCALE_META[code].label}</a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  </nav>
+</header>

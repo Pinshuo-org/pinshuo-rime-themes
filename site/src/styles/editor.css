@@ -41,6 +41,15 @@
 
 :root {
   color-scheme: light dark;
+  /* The shared site header (styles/header.css) reads these names; the editor's own tokens are the same colours as the language pages. */
+  --font: var(--font-body);
+  --ground: var(--color-ground);
+  --ink: var(--color-ink);
+  --mute: var(--color-mute);
+  --line: var(--color-line);
+  --brass: var(--color-brass);
+  --page-max: 2560px;
+  --gutter: 1rem;
 }
 :root[data-mode="light"] {
   color-scheme: light;
@@ -143,6 +152,18 @@ body {
    顶部是一条预览横带(平台标签 + 浅色、深色两个候选窗),下面是工作区:四列面板,每个面板可展开/收起。
    ≥80rem:页面撑满视口,工作区的四列各自滚动,所有控件都在一屏里。
    窄屏:单列,顺序是 选主题 → 预览 → 颜色 → 预设 → 对比度 → 导出 → 平台支持 → 保存 → 导入。 */
+/* 站点头部下面的页面:头部占一行,工作区(.ed-app)占剩下的高度。≥80rem 时整页撑满视口(见下面的媒体查询)。 */
+.ed-page {
+  display: flex;
+  flex-direction: column;
+}
+.ed-app,
+.ed-app > astro-island {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+}
 .ed-shell {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -331,10 +352,13 @@ body {
 }
 
 @media (min-width: 80rem) {
+  .ed-page {
+    height: 100dvh;
+  }
   .ed-shell {
     grid-template-rows: auto auto minmax(0, 1fr);
     gap: 0.75rem;
-    height: 100dvh;
+    flex: 1 1 auto;
     min-height: 0;
     padding: 0.75rem 1rem 1rem;
     overflow: hidden;
