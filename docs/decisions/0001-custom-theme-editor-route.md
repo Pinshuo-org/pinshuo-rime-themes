@@ -30,7 +30,7 @@
 - **路由**:编辑器放在 `/editor/<locale>/`,不放在 `/<locale>/editor/`。理由:后者要么放宽 `/<locale>/` 的规则,要么在严格范围里加例外,一旦例外写错,所有语言页都会被放宽。
 - **verify-site.mjs 的两个命名范围**:
   - `locale-pages`:规则不变,仍然只允许 `mode.js` 和 `finder.ts`,不允许内联脚本、第三方脚本和编辑器产物。
-  - `editor-pages`:只允许本次构建为编辑器入口产出的站内脚本(`_astro/` 下带哈希的文件),以及下面 §3 验证到的两个 Astro 内联引导脚本(按 SHA-256 精确匹配)。其余一律失败:第三方脚本、统计脚本、未列出的内联脚本。
+  - `editor-pages`:只允许本次构建为编辑器入口产出的站内脚本(`_astro/` 下带哈希的文件)、`/mode.js`,以及下面 §3 验证到的两个 Astro 内联引导脚本(按 SHA-256 精确匹配)。2026-12-11 起编辑器页也带 hagi Light 的统计和同意弹窗(与语言页相同),所以 hagi Light 的统计数据块(`type="application/json"`)也放行,并要求同意弹窗存在。其余一律失败:第三方脚本、其他统计脚本、未列出的内联脚本。
   - 编辑器产物被 `/<locale>/` 页面引用时,`locale-pages` 失败。
 - **island 的水合方式**:`client:only="react"`。编辑器的状态全部来自浏览器(颜色、localStorage),服务端渲染没有用处,而且会和 localStorage 的状态不一致。页面上是一个静态外壳加一条本地化的 `<noscript>` 提示。
 - **共享源位置**:`shared/theme-rules.json`,放在仓库根下。Python 从仓库根读取;站点通过相对路径读取(这一点在 2.1 和 3.2 里用构建结果确认)。
@@ -110,10 +110,9 @@
 - 日志:`/home/newbe36524/.claude-tmp/scratch-theme-facts/layout-final2.log`。
 - 过程中发现并修复的问题:站点没有 preflight,`w-full` 加 `px-4` 使主区横向溢出 32px;在 `editor.css` 中对编辑器范围设置 `box-sizing: border-box`。另外调整了栅格的 `minmax(0,1fr)`、预览的 `auto-fit` 栅格、路径的 `break-all`,并给对比度表加了横向滚动容器。
 
-### 7.2 网络检查(任务 5.8、4.5)
+### 7.2 网络检查(任务 5.8、4.5,已撤销)
 
-- `src/editor/__tests__/App.test.tsx` 在 jsdom 中替换 `fetch`、`WebSocket`、`EventSource`、`navigator.sendBeacon` 和 `XMLHttpRequest` 的 `open`/`send`,然后执行编辑、保存、导出和导入。断言没有任何出站请求。
-- `scripts/__tests__/static-output.test.mjs` 扫描构建产物中的编辑器文件(排除 `__tests__`),检查没有 `fetch`、`sendBeacon` 等网络调用,也没有服务端端点或适配器。
+原先的要求是编辑器"零网络调用":`App.test.tsx` 在 jsdom 里监视 `fetch`、`WebSocket`、`EventSource`、`sendBeacon`、`XMLHttpRequest`,`static-output` 测试扫描编辑器源码里的网络 API。2026-12-11 按用户决定撤销,理由:编辑器页要和语言页一样带 hagi Light 的统计与同意弹窗,统计本身就是网络请求,这条要求不合理。已删除上述测试与 `networkProblems` 检查。保留的只有 `static-output` 里的"无服务端产物":没有适配器、没有服务端端点、没有请求时代码。编辑器本身仍不上传主题数据,但这不再由测试强制。
 
 ### 7.3 下载文件名(决定 f)
 
@@ -147,7 +146,7 @@
 - **偏差 (d)**:任务 5.5 要求扩展现有的 CSS 预览组件。编辑器的预览以 React 组件实现(`CandidateWindow.tsx`、`PreviewPanel.tsx`),没有扩展原有组件。因此 5.5 保持未勾选。
 - **偏差 (e)**:待确认。(摘要中只记下了编号,原文未能从会话记录中恢复,需要补写。)
 - **缺口 (a)**:规范要求 Weasel 与 Squirrel 的产物包含字体栈,但六组预设目录里没有字体组,规范中也写明目录恰好有六组。任务 5.6 因此暂缓,不自行增加第七组。
-- **缺口 (b)**:编辑器页的同意对话框场景,与"页面无统计脚本"场景互相冲突。需要用户决定以哪一条为准。
+- **缺口 (b)**:已解决(2026-12-11)。编辑器页带统计和同意弹窗,"页面无统计脚本"和零网络要求都已撤销,见 §3 与 §7.2。
 - **缺口 (c)**:Weasel `color_scheme_dark` 已验证支持,但默认不生成(见 §4 与决定 5)。是否在编辑器中提供需要用户决定。
 - **缺口 (f)**:下载文件名的处理见 7.3。
 

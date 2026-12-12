@@ -216,7 +216,7 @@ Each drawer's head is a pull: a 34px by 5px bar with a 3px radius, centred on th
 One theme is one drawer: a 40px slip column, a face, and a meta line with the id and the contrast figure. The whole drawer is the hit target for the detail dialog through an invisible button; the three download links (Windows, macOS, Linux) live in that dialog.
 
 - **Rest:** Drawer Lacquer background, shared hairline borders, no shadow.
-- **Hover / focus:** a lighter background and a full-opacity brass pull. Keyboard focus shows a 2px brass outline drawn inside the drawer.
+- **Hover / focus:** a lighter background, a full-opacity brass pull, and the face leans 3px out of the drawer (the drawer itself never moves, so the pointer target stays put). Keyboard focus shows a 2px brass outline drawn inside the drawer and the same lean.
 - **Add slot:** a transparent drawer at the end of the wall that points to `themes/`; it is hidden while a search or filter is active.
 
 ### Slip
@@ -233,6 +233,9 @@ A sticky grid below the masthead: a search field with an inline colour picker an
 - **Field:** Drawer Lacquer, hairline border, 10px radius, 46px input at 1.05rem. Focus sets a brass border and a 2px brass outline at 1px offset. The `/` hint hides on focus and on coarse pointers.
 - **Colour picker:** 34px square with a 26px native colour input. It takes the same focus ring.
 - **Status:** muted, 0.85rem, tabular numerals, `aria-live="polite"`.
+
+### Start-here Guide
+One line under the finder, before the wall: "Not sure where to start? Try" plus three example pills (`teal`, `#0e7d73`, `github`, mono 0.78rem, 30px, hairline pill) and a muted sentence about the next step (open a drawer, take the file for your system). Clicking an example fills the search. It steps aside (view-transition fade, 0.2s) as soon as a search or filter is active or a drawer has been opened, and returns when the wall is whole again. Nothing is stored. The empty state carries the same three examples.
 
 ### Chip
 A colour-family filter: a 14px hue dot, a label at 0.9rem, and a mono count at 0.72rem, in a 34px-high pill with a hairline. Hover sets a brass border. Pressed fills brass with On Brass text. Chips with zero matches dim to 45% opacity.
@@ -251,6 +254,18 @@ One mode's candidate window at large size: 10px radius, 18px by 20px padding, th
 
 On open, the drawer's face morphs into the tray's specimen through a shared view-transition name. That morph runs 0.36s, above the 0.3s interface ceiling below; it is recorded as built drift, not as a rule.
 
+Then the candidate drop plays once per opening: the pre-edit text `pin shuo` is revealed (0.24s), and the candidates fall into place 40ms apart (0.28s each) with the highlight landing on the first. It starts when the morph has finished, so the whole sequence is about 0.55s from the click, a second authored exception to the 0.3s ceiling. Previous and next theme do not replay it. With `prefers-reduced-motion` or without View Transitions support it does not run, or runs without the morph delay.
+
+**Your system.** The tray reads the visitor's platform from the browser (`detectPlatform` in `finder.ts`; phones and unknown systems get nothing). The matching download links come first and carry a small "Your system" mark, and the matching install row is marked the same way. Starting a download (links open in a new tab) tints that platform's install row in brass once, fading over 0.6s; with reduced motion the tint stays, static, until close. Copying a colour or the share link pops the swatch once (0.22s) and announces "Copied" in the tray's status region.
+
+### Editor first-use guide
+The editor (`/editor/<locale>/`, its own stylesheet) has a one-row guide under its heading: four numbered pills (pick a starting theme, adjust colours and style, check the contrast, export the files). The first step not yet done is brass-filled; finished steps carry a drawn check and "done" for screen readers; each pill scrolls to its panel and focuses the panel's fold button. Progress comes only from what happened in this session (a pick or `?from=`, a colour or preset change, a passing contrast table, a download or copy); nothing is stored. After the first export a note appears: put each file where its note says, then redeploy; it also says the files are not yet verified in a real input method.
+
+Feedback in the editor, all on the same ease: preview windows blend colours over 0.18s while a base colour is typed; a contrast row whose result changed fades a brass tint once (0.5s); the export file for the current target platform sorts first with a "Your preview target" mark; after a download or copy that file's "where it goes" line fades a brass tint once (0.6s); "Copied" and "Saved" drop in 4px over 0.2s. With reduced motion the tints stay static and nothing moves.
+
+### Light / dark swap
+Switching the light/dark segment fades the new colourway in over the old one across the whole page (0.22s, root view transition, flagged by `data-vt="mode"` while it runs). Without View Transitions or with reduced motion it flips at once.
+
 ### Install Card
 A Drawer Lacquer card with a hairline border, 8px radius and 16px by 18px padding, in a `repeat(auto-fit, minmax(260px, 1fr))` grid. A heading with the platform name and the frontend name in small muted type, then a numbered list in muted 0.92rem text.
 
@@ -261,7 +276,8 @@ A Drawer Lacquer card with a hairline border, 8px radius and 16px by 18px paddin
 - **Do** give each drawer its own colour set as inline custom properties, both modes, and read them through `light-dark()`.
 - **Do** keep brass as a state colour: focus, pressed, primary action and links.
 - **Do** use a 2px brass focus outline with a 3px offset (1px inside the search field) and keep the 4px radius.
-- **Do** keep motion on `--ease` (`cubic-bezier(0.16, 1, 0.3, 1)`) at 0.15s to 0.3s, and check `prefers-reduced-motion` before starting a view transition.
+- **Do** keep motion on `--ease` (`cubic-bezier(0.16, 1, 0.3, 1)`) at 0.15s to 0.3s, and check `prefers-reduced-motion` before starting a view transition. The two authored exceptions are the drawer-to-specimen morph and the candidate drop in the tray, both once per opening.
+- **Do** let the hovered drawer stay still and let its face carry the motion.
 - **Do** keep the three downloads and the install steps in the detail dialog, reached from every drawer.
 - **Do** label previews as drawings on the page.
 
