@@ -6,6 +6,7 @@ nav:
   docs: "文档"
   source: "源码"
   language: "语言"
+  editor: "编辑器"
 hero:
   title: "给 Rime 候选窗挑一套配色"
   lead: "{n} 套候选窗主题,浅深成对,适用小狼毫、鼠须管、fcitx5。按名字、色系或色号找,拉开抽屉看。"

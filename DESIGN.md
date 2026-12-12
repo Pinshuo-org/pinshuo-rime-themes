@@ -129,7 +129,7 @@ The ground and the labels swap together between light and dark through `light-da
 Key Characteristics:
 - Drawers carry the colour; the chrome stays neutral and brass.
 - Paper slips keep one colour in both modes, so the theme names read the same on either ground.
-- Static HTML first. A small first-party script adds the finder and the tray; without it, every drawer is still listed with its download links.
+- Static HTML first. A small first-party script adds the finder and the tray, and the tray holds the download links; the drawers themselves carry no download row.
 - Previews are CSS drawings of candidate windows, labelled as drawings on the page.
 
 ## Colors
@@ -186,7 +186,7 @@ Measured on the built colours (WCAG relative luminance): ink on drawer lacquer 1
 
 The container is `min(2560px, 100% - 2 * var(--gutter))` with `--gutter: clamp(14px, 3vw, 48px)`, so the wall keeps adding columns on wide screens (about 10 at 2560px, 14 at 3440px) instead of stopping at a fixed width. The finder bar's ground and rules run edge to edge through a `100vw` pseudo-element while its contents stay in the page column. From 1100px the finder is one row (field, chips, tools) with the status line under it; from 1700px the headline, lead and drawers scale up a step and the install cards stop at 520px. The page is a single column: a compact masthead, a sticky finder bar, the wall, the install cards and the footer. The sticky finder sits at `top: 0` above the wall; below 620px it is static, because stacked field, chips, tools and status would cover half a phone screen.
 
-The wall is a CSS grid of `repeat(auto-fill, minmax(214px, 1fr))` with no gap: the wall is a bank of drawers sharing one hairline (the wall carries the top and left borders, each drawer its right and bottom). Drawer rows share their bottom edge, so the download links sit at the same height across a row. Drawers render server-side and are hidden by the script, not removed. Each drawer uses `content-visibility: auto` with a 176px intrinsic size.
+The wall is a CSS grid of `repeat(auto-fill, minmax(214px, 1fr))` with no gap: the wall is a bank of drawers sharing one hairline (the wall carries the top and left borders, each drawer its right and bottom). Drawer rows share their bottom edge, so the drawer faces line up across a row. Drawers render server-side and are hidden by the script, not removed. Each drawer uses `content-visibility: auto` with a 176px intrinsic size.
 
 Responsive steps: at 900px and below, the finder stacks into field, chips, tools and status, and the tray and specimens go to one column. At 620px and below, the wall becomes two columns, the drawer grid becomes 34px plus content, and the chips scroll horizontally on one line.
 
@@ -213,7 +213,7 @@ Each drawer's head is a pull: a 34px by 5px bar with a 3px radius, centred on th
 ## Components
 
 ### Drawer
-One theme is one drawer: a 40px slip column, a face, a meta line with the id and the contrast figure, and a row of three download links (Windows, macOS, Linux). The whole drawer is the hit target for the detail dialog through an invisible button; the links sit above it.
+One theme is one drawer: a 40px slip column, a face, and a meta line with the id and the contrast figure. The whole drawer is the hit target for the detail dialog through an invisible button; the three download links (Windows, macOS, Linux) live in that dialog.
 
 - **Rest:** Drawer Lacquer background, shared hairline borders, no shadow.
 - **Hover / focus:** a lighter background and a full-opacity brass pull. Keyboard focus shows a 2px brass outline drawn inside the drawer.
@@ -262,13 +262,13 @@ A Drawer Lacquer card with a hairline border, 8px radius and 16px by 18px paddin
 - **Do** keep brass as a state colour: focus, pressed, primary action and links.
 - **Do** use a 2px brass focus outline with a 3px offset (1px inside the search field) and keep the 4px radius.
 - **Do** keep motion on `--ease` (`cubic-bezier(0.16, 1, 0.3, 1)`) at 0.15s to 0.3s, and check `prefers-reduced-motion` before starting a view transition.
-- **Do** keep the no-script page complete: every drawer lists its three downloads and the install steps.
+- **Do** keep the three downloads and the install steps in the detail dialog, reached from every drawer.
 - **Do** label previews as drawings on the page.
 
 ### Don't:
 - **Don't** tint the ground, drawer lacquer, hairlines or ink with a theme colour.
 - **Don't** fill large areas with brass. It is for state and primary actions.
 - **Don't** use hard offset shadows or a coloured shadow. Shadows are soft and built from `--shadow`.
-- **Don't** add third-party scripts, inline scripts or analytics beyond Hagilight's own. The site ships first-party scripts (`mode.js`, the finder and Hagilight's footer module) and Hagilight's PostHog bootstrap, which waits for the visitor's consent.
+- **Don't** add third-party scripts, inline scripts or analytics beyond Hagilight's own. The site ships first-party scripts (`mode.js`, the finder and Hagilight's footer module) and Hagilight's analytics (PostHog, Google Analytics, 51LA), each waiting for the visitor's consent.
 - **Don't** use icon glyphs in the chrome. The build has none; only the favicon.
 - **Don't** animate interface motion beyond 0.3s.

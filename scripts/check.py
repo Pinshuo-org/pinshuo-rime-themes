@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """检查主题源和生成产物。有问题时退出码为 1。
 
-1. 每个源的格式(id 与目录一致,颜色是小写 #rrggbb,深色底是深的、浅色底是浅的)。
+1. 每个源的格式(id 与目录一致,颜色是小写 #rrggbb,深色底是深的、浅色底是浅的;可选的 style: 只能选预设名)。
 2. 产物与重新生成的结果逐字一致,没有多余的文件(防止有人直接改了产物)。
 3. 对比度:从产物里读出实际写进去的颜色再量,不是量推导前的数。
    文字对底色至少 7,次要文字和标签对底色至少 4.5,高亮文字对高亮底至少 7,高亮注释对高亮底至少 4.5。
 4. 产物自身的格式:Rime 的 yaml 能解析、颜色是 0xBBGGRR、选择项指向存在的配色;fcitx5 的 theme.conf 有必需的分组。
 5. 展示站的数据 site/src/data/themes.json 与源一致(属于第 2 项);主题数量和 id 唯一性在第 1 项检查。
+6. 金样本 tests/golden 与当前规则一致(scripts/write_goldens.py 生成)。
 
 用法:python3 scripts/check.py
 """
@@ -17,9 +18,10 @@ import sys
 import yaml
 
 import themelib as L
+import write_goldens as W
 
-TEXT = 7.0
-SOFT = 4.5
+TEXT = L.RULES["contrast"]["text"]  # 阈值来自 shared/theme-rules.json
+SOFT = L.RULES["contrast"]["soft"]
 
 
 def check_contrast(problems, where, pairs):
@@ -134,6 +136,12 @@ def main():
             check_rime(problems, rel, actual, by_id, squirrel=True)
         elif rel.startswith("fcitx5/"):
             check_fcitx5(problems, rel, actual)
+
+    # 金样本(tests/golden)必须与当前规则生成的结果一致,否则改了映射却没有重新生成
+    for rel, text in sorted(W.build().items()):
+        path = W.GOLDEN / rel
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
+            problems.append(f"tests/golden/{rel}: 金样本过期(运行 python3 scripts/write_goldens.py)")
 
     if problems:
         for p in problems:

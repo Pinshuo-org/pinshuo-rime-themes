@@ -1,0 +1,467 @@
+{
+  "version": 1,
+  "_comment": "共用的推导规则、对比度阈值、预设目录和各平台映射。只放数据,不放代码。scripts/themelib.py 和浏览器编辑器(site/src/lib/theme-engine)都读这个文件。改这里之后重新运行 scripts/generate.py,再运行 scripts/check.py。",
+  "poles": {
+    "white": "#ffffff",
+    "black": "#000000"
+  },
+  "derive": {
+    "darkBelowLuminance": 0.4,
+    "ensureSteps": 20,
+    "text": {
+      "minContrast": 7.1
+    },
+    "mute": {
+      "towards": "surface",
+      "mix": 0.45,
+      "minContrast": 4.6
+    },
+    "border": {
+      "towards": "text",
+      "mix": 0.18
+    },
+    "label": {
+      "minContrast": 4.6
+    },
+    "highlight": {
+      "minContrast": 7.15,
+      "searchSteps": 100,
+      "sameTextIfLuminanceBelowOnBlack": 0.2,
+      "sameTextIfLuminanceAboveOnWhite": 0.5,
+      "muteMix": 0.28,
+      "muteMinContrast": 4.65
+    }
+  },
+  "contrast": {
+    "text": 7.0,
+    "soft": 4.5
+  },
+  "fcitx5": {
+    "baseline": {
+      "inputBackgroundMargin": 1,
+      "inputHighlightMargin": 6,
+      "inputTextMargin": 6,
+      "inputContentMargin": 2,
+      "menuBackgroundMargin": 1,
+      "menuHighlightMargin": 6,
+      "menuTextMargin": 6,
+      "menuContentMargin": 2,
+      "borderWidth": 1
+    },
+    "margins": {
+      "inputBackgroundMargin": "InputPanel/Background/Margin",
+      "inputHighlightMargin": "InputPanel/Highlight/Margin",
+      "inputTextMargin": "InputPanel/TextMargin",
+      "inputContentMargin": "InputPanel/ContentMargin",
+      "menuBackgroundMargin": "Menu/Background/Margin",
+      "menuHighlightMargin": "Menu/Highlight/Margin",
+      "menuTextMargin": "Menu/TextMargin",
+      "menuContentMargin": "Menu/ContentMargin"
+    },
+    "factors": {
+      "labelTextSizeFactor": "InputPanel/LabelTextSizeFactor",
+      "commentTextSizeFactor": "InputPanel/CommentTextSizeFactor"
+    }
+  },
+  "platforms": [
+    "weasel",
+    "squirrel",
+    "fcitx5"
+  ],
+  "groups": {
+    "shape": {
+      "label": "圆角与边框",
+      "default": "standard",
+      "options": {
+        "standard": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {}
+          }
+        },
+        "soft": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/corner_radius": 8,
+              "style/layout/hilited_corner_radius": 6
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/corner_radius": 8,
+              "style/hilited_corner_radius": 6
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        },
+        "sharp": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/corner_radius": 0,
+              "style/layout/hilited_corner_radius": 0
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/corner_radius": 0,
+              "style/hilited_corner_radius": 0
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        }
+      }
+    },
+    "density": {
+      "label": "间距",
+      "default": "standard",
+      "options": {
+        "standard": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {}
+          }
+        },
+        "compact": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/margin_x": 6,
+              "style/layout/margin_y": 4,
+              "style/layout/candidate_spacing": 4
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/spacing": 4
+            }
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {
+              "inputTextMargin": 4,
+              "inputContentMargin": 1,
+              "menuTextMargin": 4,
+              "menuContentMargin": 1
+            }
+          }
+        },
+        "cozy": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/margin_x": 12,
+              "style/layout/margin_y": 8,
+              "style/layout/candidate_spacing": 8
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/spacing": 8
+            }
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {
+              "inputTextMargin": 8,
+              "inputContentMargin": 3,
+              "menuTextMargin": 8,
+              "menuContentMargin": 3
+            }
+          }
+        }
+      }
+    },
+    "text": {
+      "label": "字号与行高",
+      "default": "standard",
+      "options": {
+        "standard": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {}
+          }
+        },
+        "small": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/linespacing": 2
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/font_point": 12,
+              "style/line_spacing": 2
+            }
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {
+              "labelTextSizeFactor": 90,
+              "commentTextSizeFactor": 90
+            }
+          }
+        },
+        "large": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/linespacing": 6
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/font_point": 18,
+              "style/line_spacing": 6
+            }
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {
+              "labelTextSizeFactor": 110,
+              "commentTextSizeFactor": 110
+            }
+          }
+        }
+      }
+    },
+    "shadow": {
+      "label": "阴影",
+      "default": "standard",
+      "options": {
+        "standard": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        },
+        "none": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/shadow_radius": 0
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/shadow_size": 0
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        },
+        "soft": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/shadow_radius": 6
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/shadow_size": 6
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        }
+      }
+    },
+    "translucency": {
+      "label": "半透明",
+      "default": "standard",
+      "options": {
+        "standard": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "unverified",
+            "keys": {}
+          }
+        },
+        "translucent": {
+          "weasel": {
+            "support": "unsupported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/translucency": true
+            }
+          },
+          "fcitx5": {
+            "support": "unverified",
+            "keys": {}
+          }
+        }
+      }
+    },
+    "layout": {
+      "label": "候选布局",
+      "default": "horizontal",
+      "options": {
+        "horizontal": {
+          "weasel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {}
+          },
+          "fcitx5": {
+            "support": "supported",
+            "keys": {}
+          }
+        },
+        "vertical": {
+          "weasel": {
+            "support": "supported",
+            "keys": {
+              "style/layout/type": "vertical"
+            }
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/text_orientation": "vertical"
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        },
+        "stacked": {
+          "weasel": {
+            "support": "unsupported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/candidate_list_layout": "stacked"
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        },
+        "linear": {
+          "weasel": {
+            "support": "unsupported",
+            "keys": {}
+          },
+          "squirrel": {
+            "support": "supported",
+            "keys": {
+              "style/candidate_list_layout": "linear"
+            }
+          },
+          "fcitx5": {
+            "support": "unsupported",
+            "keys": {}
+          }
+        }
+      }
+    }
+  },
+  "evidence": {
+    "weasel": {
+      "style/layout/corner_radius": "rime/weasel include/WeaselStyleKeys.h:250 @78ca35b",
+      "style/layout/hilited_corner_radius": "rime/weasel include/WeaselStyleKeys.h:245 @78ca35b",
+      "style/layout/margin_x": "rime/weasel include/WeaselStyleKeys.h:210 @78ca35b",
+      "style/layout/margin_y": "rime/weasel include/WeaselStyleKeys.h:215 @78ca35b",
+      "style/layout/candidate_spacing": "rime/weasel include/WeaselStyleKeys.h:225 @78ca35b",
+      "style/layout/linespacing": "rime/weasel include/WeaselStyleKeys.h:295 @78ca35b",
+      "style/layout/shadow_radius": "rime/weasel include/WeaselStyleKeys.h:255 @78ca35b",
+      "style/layout/type": "rime/weasel include/WeaselStyleKeys.h:115 @78ca35b (键名已验证,取值 vertical 未在设备上验证)",
+      "style/color_scheme": "rime/weasel include/WeaselStyleKeys.h:105 @78ca35b",
+      "style/color_scheme_dark": "rime/weasel include/WeaselStyleKeys.h:110 @78ca35b, CHANGELOG.md:229 (0.16.0)"
+    },
+    "squirrel": {
+      "style/corner_radius": "rime/squirrel sources/SquirrelTheme.swift:222 @5304e30",
+      "style/hilited_corner_radius": "rime/squirrel sources/SquirrelTheme.swift:223 @5304e30",
+      "style/spacing": "rime/squirrel sources/SquirrelTheme.swift:228 @5304e30",
+      "style/line_spacing": "rime/squirrel sources/SquirrelTheme.swift:227 @5304e30",
+      "style/font_point": "rime/squirrel sources/SquirrelTheme.swift:233 @5304e30",
+      "style/shadow_size": "rime/squirrel sources/SquirrelTheme.swift:230 @5304e30",
+      "style/translucency": "rime/squirrel sources/SquirrelTheme.swift:213 @5304e30",
+      "style/candidate_list_layout": "rime/squirrel sources/SquirrelTheme.swift:209 @5304e30",
+      "style/text_orientation": "rime/squirrel sources/SquirrelTheme.swift:210 @5304e30",
+      "style/color_scheme_dark": "rime/squirrel sources/SquirrelTheme.swift:241 @5304e30, CHANGELOG.md:89"
+    },
+    "fcitx5": {
+      "inputTextMargin": "fcitx/fcitx5 src/ui/classic/theme.h (TextMargin), src/ui/classic/themes/default/theme.conf.in",
+      "inputContentMargin": "fcitx/fcitx5 src/ui/classic/theme.h (ContentMargin)",
+      "menuTextMargin": "fcitx/fcitx5 src/ui/classic/themes/default/theme.conf.in ([Menu/TextMargin])",
+      "menuContentMargin": "fcitx/fcitx5 src/ui/classic/candidatemenu.cpp (contentMargin)",
+      "labelTextSizeFactor": "fcitx/fcitx5 src/ui/classic/theme.h (LabelTextSizeFactor)",
+      "commentTextSizeFactor": "fcitx/fcitx5 src/ui/classic/theme.h (CommentTextSizeFactor)",
+      "PageButtonAlignment": "fcitx/fcitx5 src/ui/classic/theme.h (PageButtonAlignment)",
+      "FullWidthHighlight": "fcitx/fcitx5 src/ui/classic/theme.h (FullWidthHighlight)",
+      "ShadowMargin": "fcitx/fcitx5 src/ui/classic/theme.h (ShadowMargin)",
+      "KWin blur": "未验证:只找到选项文案 'Enable Blur on KWin',没有找到配置键名"
+    }
+  }
+}

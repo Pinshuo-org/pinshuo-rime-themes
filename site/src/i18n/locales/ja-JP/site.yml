@@ -6,6 +6,7 @@ nav:
   docs: "ドキュメント"
   source: "ソース"
   language: "言語"
+  editor: "エディター"
 hero:
   title: "Rime の候補ウィンドウの配色を選ぶ"
   lead: "明暗のペアになった候補ウィンドウのテーマが {n} 種類あります。Weasel(小狼毫)、Squirrel(鼠須管)、fcitx5 に対応しています。名前や色系統、カラーコードで探し、詳細を開いてください。"

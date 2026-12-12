@@ -66,6 +66,7 @@ const idSlot = (text: string) =>
       <a href="#install">{t.nav.install}</a>
       <a href={DOCS_URL}>{t.nav.docs}</a>
       <a href={REPO_URL}>{t.nav.source}</a>
+      <a href={`/editor/${locale}/`}>{t.nav.editor}</a>
       <details class="lang">
         <summary aria-label={t.nav.language}>{LOCALE_META[locale].label}</summary>
         <ul>
@@ -159,6 +160,9 @@ const idSlot = (text: string) =>
               data-l={roleList(theme.light)}
               data-d={roleList(theme.dark)}
               data-linux-dark={tree(theme.files.fcitx5.dark)}
+              data-dl-weasel={blob(theme.files.weasel)}
+              data-dl-squirrel={blob(theme.files.squirrel)}
+              data-dl-linux-light={tree(theme.files.fcitx5.light)}
               data-hue-label={t.finder.hues[theme.hue]}
               style={`${vars("l", theme.light)};${vars("d", theme.dark)}`}
             >
@@ -224,11 +228,6 @@ const idSlot = (text: string) =>
                   <span class="ratio-d">{theme.dark.textContrast.toFixed(1)}</span>
                 </span>
               </div>
-              <nav class="dl" aria-label={fmt(t.wall.downloads, { name })}>
-                <a href={blob(theme.files.weasel)}>Windows</a>
-                <a href={blob(theme.files.squirrel)}>macOS</a>
-                <a href={tree(theme.files.fcitx5.light)}>Linux</a>
-              </nav>
               <button type="button" class="open js-only" data-open={theme.id} aria-haspopup="dialog">
                 <span class="vh">{fmt(t.wall.open, { name })}</span>
               </button>

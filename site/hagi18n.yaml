@@ -17,6 +17,7 @@ auditIdenticalAllowlist:
   site.yml:
     - footer.org # 组织名 Pinshuo-org
     - nav.source # fr 通用借词 Source
+    - nav.editor # de/es/pt 同形 Editor(编辑器的通用借词)
   finder.yml:
     - hues.orange # de/fr 同形 Orange
     - sorts.name # de 同形 Name
@@ -27,6 +28,23 @@ auditIdenticalAllowlist:
     - detail.roleNames.label # de/fr 通用借词 Index
     - detail.roleNames.surface # fr 同形 Surface
     - detail.roleNames.accent # fr 同形 Accent
+  editor.yml:
+    - section.export # de 同形 Export(通用借词)
+    - section.import # de 同形 Import(通用借词)
+    - colors.surface # fr 同形 Surface
+    - colors.text # de 同形 Text
+    - colors.accent # fr 同形 Accent
+    - presets.option.standard # de/fr 同形 Standard
+    - presets.option.compact # fr 同形 Compact
+    - presets.option.horizontal # de/fr/es/pt 同形 Horizontal
+    - presets.option.vertical # fr/es/pt 同形 Vertical
+    - presets.option.linear # de/pt 同形 Linear
+    - contrast.minimum # fr 同形 minimum
+    - support.option # de 同形 Option
+    - export.file.source # fr 同形 Source(theme.yaml 文件名不译)
+    - previews.weasel # 平台名加前端名 Weasel (Windows)
+    - previews.squirrel # 平台名加前端名 Squirrel (macOS)
+    - previews.fcitx5 # 平台名加前端名 fcitx5 (Linux)
   install.yml:
     - steps.0.platform # Windows
     - steps.0.frontend # Weasel(de/pt/ru 保留拉丁名)

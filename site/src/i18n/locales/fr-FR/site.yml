@@ -6,6 +6,7 @@ nav:
   docs: "Documentation"
   source: "Source"
   language: "Langue"
+  editor: "Éditeur"
 hero:
   title: "Choisir un jeu de couleurs pour la fenêtre de candidats Rime"
   lead: "{n} thèmes de fenêtre de candidats en paires claire et sombre, pour Weasel, Squirrel et fcitx5. Trouvez-en un par nom, famille de couleur ou code hexadécimal, puis ouvrez son tiroir."

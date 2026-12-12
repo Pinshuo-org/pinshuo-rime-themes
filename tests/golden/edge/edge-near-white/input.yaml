@@ -1,0 +1,13 @@
+id: edge-near-white
+name: edge-near-white
+name_en: edge-near-white
+author: golden
+license: MIT
+dark:
+  surface: '#0a0a0c'
+  text: '#ffffff'
+  accent: '#00ffff'
+light:
+  surface: '#fffffe'
+  text: '#101010'
+  accent: '#ffff00'

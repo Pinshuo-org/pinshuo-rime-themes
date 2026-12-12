@@ -1,0 +1,26 @@
+---
+// 编辑器页面(任务 4.1)。路由在 /editor/<locale>/,不在 /<locale>/ 下,所以 /<locale>/ 页面的脚本规则不受影响。
+// 本页不使用 BaseLayout:BaseLayout 会加载统计与同意弹窗,编辑器的脚本范围不允许统计。
+import { LOCALES, LOCALE_META, MESSAGES, type Locale } from "@/i18n"
+import App from "@/editor/App.tsx"
+import "@/styles/editor.css"
+
+export function getStaticPaths() {
+  return LOCALES.map((locale) => ({ params: { locale } }))
+}
+
+const { locale } = Astro.params as { locale: Locale }
+const messages = MESSAGES[locale]
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{messages.editor.title}</title>
+  </head>
+  <body>
+    <noscript><p class="editor-noscript">{messages.editor.noscript}</p></noscript>
+    <App client:only="react" messages={messages.editor} themeNames={LOCALE_META[locale].themeNames} />
+  </body>
+</html>

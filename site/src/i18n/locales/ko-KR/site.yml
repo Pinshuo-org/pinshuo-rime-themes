@@ -6,6 +6,7 @@ nav:
   docs: "문서"
   source: "소스"
   language: "언어"
+  editor: "편집기"
 hero:
   title: "Rime 후보 창에 쓸 색상 세트를 고르세요"
   lead: "밝은 색과 어두운 색이 짝을 이룬 후보 창 테마가 {n}개 있습니다. 위즐(Weasel), 스쿼럴(Squirrel), fcitx5에서 사용할 수 있습니다. 이름, 색 계열, 색상 코드로 찾아 보고 세부 정보를 펼쳐 보세요."

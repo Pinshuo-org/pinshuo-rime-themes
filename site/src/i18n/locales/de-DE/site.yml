@@ -6,6 +6,7 @@ nav:
   docs: "Dokumentation"
   source: "Quellcode"
   language: "Sprache"
+  editor: "Editor"
 hero:
   title: "Ein Farbset für das Rime-Kandidatenfenster wählen"
   lead: "{n} Designs für das Kandidatenfenster, hell und dunkel als Paare, für Weasel, Squirrel und fcitx5. Nach Name, Farbfamilie oder Hex-Wert finden und dann die Schublade öffnen."

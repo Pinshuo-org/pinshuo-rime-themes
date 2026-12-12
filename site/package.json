@@ -10,21 +10,40 @@
     "preview": "astro preview",
     "astro": "astro",
     "typecheck": "astro check",
-    "verify": "pnpm run build && node scripts/verify-site.mjs",
+    "verify": "pnpm run build && node scripts/verify-site.mjs && pnpm run test:built",
     "deploy:payload": "node scripts/assemble-gh-pages-payload.mjs",
     "deploy:warmup": "node scripts/warm-deployment-domains.mjs",
-    "test": "node --test \"scripts/__tests__/*.test.mjs\"",
-    "check:registry": "node scripts/check-registry-neutrality.mjs"
+    "test": "node --test \"scripts/__tests__/*.test.mjs\" && vitest run",
+    "check:registry": "node scripts/check-registry-neutrality.mjs",
+    "test:built": "node --test \"scripts/built-checks/*.test.mjs\"",
+    "check:layout": "node scripts/layout-check.mjs"
   },
   "dependencies": {
+    "@astrojs/react": "7.1.10",
     "@hagicode/hagilight": "0.26.0",
     "@hagicode/hagilight-core": "0.26.0",
     "astro": "^7.3.8",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.89.0",
+    "oxc-transform-react": "^0.156.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.10",
-    "typescript": "^6.0.3"
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "jsdom": "^31.1.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.16.1"
 }

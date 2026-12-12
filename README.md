@@ -45,6 +45,31 @@ site/                             展示站(Astro),site/src/data/themes.json 是
 
 改主题只改源,再运行 `python3 scripts/generate.py`,提交前运行 `python3 scripts/check.py`(需要 PyYAML)。详细约定见 `AGENTS.md`。
 
+### 可选的 `style:` 段
+
+源里可以加一段 `style:`,只选预设名,不接受数字。没有这一段的主题,产物与以前逐字节相同。
+
+```yaml
+style:
+  shape: soft
+  density: compact
+  text: large
+  shadow: soft
+  translucency: translucent
+  layout: stacked
+```
+
+| 组 | 可选的名字(第一个是默认) | 说明 |
+| --- | --- | --- |
+| `shape` | `standard`、`soft`、`sharp` | 圆角。fcitx5 不支持 |
+| `density` | `standard`、`compact`、`cozy` | 间距。fcitx5 写文字和内容边距 |
+| `text` | `standard`、`small`、`large` | 字号与行高。fcitx5 写标签和注释的字号系数 |
+| `shadow` | `standard`、`none`、`soft` | 阴影。fcitx5 不支持 |
+| `translucency` | `standard`、`translucent` | 半透明。只有 Squirrel 支持 |
+| `layout` | `horizontal`、`vertical`、`stacked`、`linear` | `stacked`、`linear` 只有 Squirrel 支持 |
+
+预设的值和每个平台的键写在 `shared/theme-rules.json`。某个平台不支持或还没验证的选项不输出,对应的键不会出现在该平台的文件里。哪些键已经在上游源码中找到、哪些还未验证,见 `docs/decisions/0001-custom-theme-editor-route.md`。
+
 ## 状态
 
 100 套主题已完成(浅、深各一组,对比度检查通过)。展示站按 100 套以上设计(搜索、色系筛选、按色号找),代码和发布流程已写好,站点上线还在准备中(见 `AGENTS.md` 的"部署状态")。还没有各平台的详细安装文档(`docs/install/`)。

@@ -1,5 +1,8 @@
 import { parse } from "yaml"
 
+import { fmt } from "./format.ts"
+import { CANDIDATES, COMMENTS } from "./samples.ts"
+
 // The locale range follows Hagilight's ten site locales (see @hagicode/hagilight-core, root-transit-locale), so every language the
 // HagiCode sites offer is offered here too. The copy lives in YAML under ./locales/<locale>/ and is maintained with hagi18n.
 export const LOCALES = ["en-US", "zh-CN", "zh-Hant", "ja-JP", "ko-KR", "de-DE", "fr-FR", "es-ES", "pt-BR", "ru-RU"] as const
@@ -39,7 +42,7 @@ export interface Messages {
   lang: string
   siteTitle: string
   siteDescription: (count: number) => string
-  nav: { themes: string; install: string; docs: string; source: string; language: string }
+  nav: { themes: string; install: string; docs: string; source: string; language: string; editor: string }
   hero: { title: string; lead: (count: number) => string }
   finder: {
     label: string
@@ -88,14 +91,13 @@ export interface Messages {
     steps: { platform: string; frontend: string; items: string[] }[]
   }
   footer: { license: string; org: string; issues: string }
+  // The editor strings: flat dotted keys (e.g. "colors.invalid") with {placeholders}; the same key set in every locale (a test checks it).
+  editor: Record<string, string>
 }
 
 // Fills {placeholders} in a message template. The same templates reach the browser script as data attributes.
-export const fmt = (template: string, values: Record<string, string | number>) => template.replace(/\{(\w+)\}/gu, (_, key: string) => String(values[key] ?? ""))
+export { fmt }
 
-// The sample words in the candidate window are Chinese on purpose: they show the input method, not the page language.
-const CANDIDATES = ["拼说", "品说", "拼书", "频说", "贫说"]
-const COMMENTS = ["pīn shuō", "", "", "", ""]
 
 const files = import.meta.glob<string>("./locales/*/*.yml", { query: "?raw", import: "default", eager: true })
 
@@ -110,6 +112,7 @@ const build = (locale: Locale): Messages => {
   const finder = read(locale, "finder")
   const detail = read(locale, "detail")
   const install = read(locale, "install")
+  const editor = read(locale, "editor")
   return {
     lang: locale,
     siteTitle: site.siteTitle,
@@ -118,6 +121,7 @@ const build = (locale: Locale): Messages => {
     hero: { title: site.hero.title, lead: (n) => fmt(site.hero.lead, { n }) },
     finder: finder as Messages["finder"],
     wall: detail.wall,
+    editor: editor as Record<string, string>,
     detail: { ...detail.detail, candidates: CANDIDATES, comments: COMMENTS },
     install: install as Messages["install"],
     footer: site.footer,

@@ -1,0 +1,134 @@
+/* 编辑器专用样式(任务 5.1)。只由 /editor/<locale>/ 导入,不进任何 /<locale>/ 页面(tests/built-checks 检查)。
+   颜色和字体取自 DESIGN.md 的令牌;用 light-dark(),跟随系统的明暗(编辑器页没有 mode.js)。
+   没有 Tailwind 的 preflight:只导入 theme 和 utilities。 */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Azeret Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/azeret-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-display: "Hanken Grotesk", system-ui, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Hanken Grotesk", system-ui, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, "SF Mono", Consolas, monospace;
+
+  --color-ground: light-dark(#ece4d4, #17130f);
+  --color-drawer: light-dark(#f6f0e3, #211b15);
+  --color-ink: light-dark(#1f1a14, #efe6d4);
+  --color-mute: light-dark(#5e5546, #a99d88);
+  --color-line: light-dark(#cfc4ae, #3a3027);
+  --color-brass: light-dark(#7a5a12, #d3ad5c);
+  --color-on-brass: light-dark(#fbf5e6, #17130f);
+
+  --radius-face: 6px;
+  --radius-tray: 10px;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+/* 没有 preflight,这里只补 box-sizing:w-full 加 px-4 时,内边距要算进宽度里,否则页面会比视口宽。 */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* 候选窗样张(PreviewPanel / CandidateWindow)。颜色、圆角、间距由组件的 CSS 变量给出,与导出文件的数值一致(在 CSS 能表达的范围内)。 */
+.pv-win {
+  background: var(--pv-surface);
+  color: var(--pv-text);
+  border: 1px solid var(--pv-border);
+  border-radius: var(--pv-radius);
+  padding: 6px;
+  display: grid;
+  gap: 4px;
+  box-shadow: 0 1px var(--pv-shadow) rgb(0 0 0 / 0.18);
+  font-size: calc(0.84rem * var(--pv-scale));
+}
+.pv-win[data-translucent="true"] {
+  background: color-mix(in srgb, var(--pv-surface) 85%, transparent);
+  backdrop-filter: blur(6px);
+}
+.pv-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 0.72rem;
+  color: var(--pv-mute);
+}
+.pv-win ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pv-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.pv-win[data-layout="horizontal"] ol,
+.pv-win[data-layout="linear"] ol {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.pv-win[data-layout="stacked"] ol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.pv-win li {
+  display: grid;
+  grid-template-columns: 1.15em minmax(0, 1fr) auto;
+  gap: 4px;
+  align-items: baseline;
+  padding: 2px 6px;
+  border-radius: var(--pv-radius);
+}
+.pv-win li b {
+  font-weight: 400;
+  font-size: 0.68rem;
+  color: var(--pv-label);
+}
+.pv-win li em {
+  font-style: normal;
+  font-size: 0.68rem;
+  color: var(--pv-mute);
+  white-space: nowrap;
+}
+.pv-win li.on {
+  background: var(--pv-hl);
+  color: var(--pv-hl-text);
+}
+.pv-win li.on b {
+  color: var(--pv-hl-text);
+}
+.pv-win li.on em {
+  color: var(--pv-hl-mute);
+}
+.pv-win li.on {
+  border-radius: var(--pv-hi-radius);
+}

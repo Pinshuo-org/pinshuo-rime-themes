@@ -6,6 +6,7 @@ nav:
   docs: "Documentación"
   source: "Código fuente"
   language: "Idioma"
+  editor: "Editor"
 hero:
   title: "Elige un conjunto de colores para la ventana de candidatos de Rime"
   lead: "{n} temas de la ventana de candidatos en pares claro y oscuro, para Weasel, Squirrel y fcitx5. Encuentra uno por nombre, familia de color o hex y abre su cajón."

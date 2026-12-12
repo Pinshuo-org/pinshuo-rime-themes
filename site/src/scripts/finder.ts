@@ -1,5 +1,5 @@
 // Progressive enhancement for the theme wall: search, colour-family chips, colour search, sorting, the light/dark
-// swap and the detail tray. Without this script the page is still the complete static wall with download links.
+// swap and the detail tray. The download links live in the detail tray, which this script fills from data attributes.
 // No network requests, no storage except the saved light/dark choice, no tracking.
 
 type Mode = "light" | "dark"
@@ -64,10 +64,6 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
   const byId = new Map(items.map((li) => [li.dataset.id!, li]))
 
   const currentMode = (): Mode => (root.getAttribute("data-mode") as Mode | null) ?? (dark.matches ? "dark" : "light")
-
-  // The tray lists every download, so with the script on, the per-drawer links leave the tab order. Keyboard users
-  // then tab through one stop per drawer instead of four; the links stay clickable and are the no-script fallback.
-  for (const a of wall.querySelectorAll<HTMLAnchorElement>(".drawer .dl a")) a.tabIndex = -1
 
   // ----- light / dark swap -----
 
@@ -313,10 +309,9 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     $("[data-spec-ratio=dark]").textContent = li.dataset.contrastD!
     $("[data-spec-hl=light]").textContent = li.dataset.hlContrastL!
     $("[data-spec-hl=dark]").textContent = li.dataset.hlContrastD!
-    const links = li.querySelectorAll<HTMLAnchorElement>(".dl a")
-    $<HTMLAnchorElement>("[data-dl=weasel]").href = links[0].href
-    $<HTMLAnchorElement>("[data-dl=squirrel]").href = links[1].href
-    $<HTMLAnchorElement>("[data-dl=linux-light]").href = links[2].href
+    $<HTMLAnchorElement>("[data-dl=weasel]").href = li.dataset.dlWeasel!
+    $<HTMLAnchorElement>("[data-dl=squirrel]").href = li.dataset.dlSquirrel!
+    $<HTMLAnchorElement>("[data-dl=linux-light]").href = li.dataset.dlLinuxLight!
     $<HTMLAnchorElement>("[data-dl=linux-dark]").href = li.dataset.linuxDark!
     tray.querySelectorAll(".idslot").forEach((el) => (el.textContent = li.dataset.id!))
   }

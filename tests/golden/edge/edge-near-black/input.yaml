@@ -1,0 +1,13 @@
+id: edge-near-black
+name: edge-near-black
+name_en: edge-near-black
+author: golden
+license: MIT
+dark:
+  surface: '#050505'
+  text: '#f0f0f0'
+  accent: '#ff3300'
+light:
+  surface: '#fffffe'
+  text: '#000001'
+  accent: '#ffee00'

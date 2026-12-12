@@ -1,0 +1,38 @@
+# 由 scripts/generate.py 从 themes/wechat/theme.yaml 生成,不要直接改。
+# 用法:把 patch 下面的内容并进你的 weasel.custom.yaml(已有 patch: 就合并,不要写两个),然后重新部署。
+# 颜色是 BGR 顺序 0xBBGGRR,和常见的 RGB 十六进制相反;换算由生成脚本做,不要手写。
+patch:
+  "preset_color_schemes/pinshuo_wechat_light":
+    name: "拼说微信浅色 / Pinshuo WeChat Light"
+    author: "Pinshuo-org"
+    text_color: 0x191919
+    back_color: 0xf5f7f5
+    border_color: 0xcdcfcd
+    hilited_text_color: 0x191919
+    hilited_back_color: 0x60c107
+    candidate_text_color: 0x191919
+    candidate_back_color: 0xf5f7f5
+    hilited_candidate_text_color: 0x191919
+    hilited_candidate_back_color: 0x60c107
+    comment_text_color: 0x696a69
+    hilited_comment_text_color: 0x284112
+    label_color: 0x3e7d05
+  "preset_color_schemes/pinshuo_wechat_dark":
+    name: "拼说微信深色 / Pinshuo WeChat Dark"
+    author: "Pinshuo-org"
+    text_color: 0xe8eae8
+    back_color: 0x191919
+    border_color: 0x3e3f3e
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x67ae2a
+    candidate_text_color: 0xe8eae8
+    candidate_back_color: 0x191919
+    hilited_candidate_text_color: 0x000000
+    hilited_candidate_back_color: 0x67ae2a
+    comment_text_color: 0x8b8c8b
+    hilited_comment_text_color: 0x1d310c
+    label_color: 0x67ae2a
+  style/color_scheme: pinshuo_wechat_light  # 想用深色,改成 pinshuo_wechat_dark
+  style/layout/margin_x: 6
+  style/layout/margin_y: 4
+  style/layout/candidate_spacing: 4

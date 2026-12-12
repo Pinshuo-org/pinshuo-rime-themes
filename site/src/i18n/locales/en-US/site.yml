@@ -6,6 +6,7 @@ nav:
   docs: "Docs"
   source: "Source"
   language: "Language"
+  editor: "Editor"
 hero:
   title: "Pick a colour set for the Rime candidate window"
   lead: "{n} candidate-window themes in light and dark pairs, for Weasel, Squirrel and fcitx5. Find one by name, colour family or hex, then pull its drawer open."

@@ -3,7 +3,7 @@ import test from "node:test"
 
 import { readFile } from "node:fs/promises"
 
-import { DEFAULT_LOCALE, LOCALES, verifyPage, verifyTransit } from "../verify-site.mjs"
+import { DEFAULT_LOCALE, EDITOR_INLINE_HASHES, LOCALES, verifyEditorPage, verifyPage, verifyTransit } from "../verify-site.mjs"
 
 const page = (extra = "") =>
   `<html lang="zh-CN"><head><link rel="canonical" href="https://x.test/"><link hreflang="x-default"></head><body><ul><li class="drawer" data-id="dai"></li></ul>${extra}</body></html>`
@@ -22,12 +22,21 @@ void test("verifyPage accepts Hagilight's PostHog bootstrap as the only inline s
   assert.deepEqual(result.problems, [])
 })
 
-void test("verifyPage rejects other inline or foreign scripts, a fourth script, tracking, remote images and missing drawers", () => {
+void test("verifyPage accepts Hagilight's consent descriptors and rejects an unknown provider or a duplicate", () => {
+  const descriptor = (provider) => `<script type="application/json" data-hagilight-analytics="${provider}">{}</script>`
+  const ok = verifyPage({ ...base, html: page(descriptor("posthog") + descriptor("googleAnalytics") + descriptor("fiftyOneLa")) })
+  assert.deepEqual(ok.problems, [])
+  assert.ok(verifyPage({ ...base, html: page(descriptor("mystery")) }).problems.some((p) => p.includes("not an allowed provider")))
+  assert.ok(verifyPage({ ...base, html: page(descriptor("posthog") + descriptor("posthog")) }).problems.some((p) => p.includes("more than once")))
+})
+
+void test("verifyPage rejects other inline or foreign scripts, too many scripts, tracking, remote images and missing drawers", () => {
   assert.ok(verifyPage({ ...base, html: page("<script>1</script>") }).problems.some((p) => p.includes("inline")))
   assert.ok(verifyPage({ ...base, html: page('<script src="https://cdn.test/x.js"></script>') }).problems.some((p) => p.includes("own files")))
-  assert.ok(verifyPage({ ...base, html: page('<script src="/mode.js"></script><script src="/_astro/a.js"></script><script src="/_astro/b.js"></script><script src="/_astro/c.js"></script>') }).problems.some((p) => p.includes("at most 3")))
+  const seven = Array.from({ length: 7 }, (_, i) => `<script src="/_astro/s${i}.js"></script>`).join("")
+  assert.ok(verifyPage({ ...base, html: page(seven) }).problems.some((p) => p.includes("at most 6")))
   assert.ok(verifyPage({ ...base, html: page("<p>googletagmanager</p>") }).problems.some((p) => p.includes("tracking")))
-  assert.ok(verifyPage({ ...base, html: page("<p>posthog</p>") }).problems.some((p) => p.includes("tracking")))
+  assert.ok(verifyPage({ ...base, html: page('<p>gtag("config")</p>') }).problems.some((p) => p.includes("tracking")))
   assert.ok(verifyPage({ ...base, html: page('<img src="https://img.test/a.avif">') }).problems.some((p) => p.includes("another host")))
   assert.ok(verifyPage({ ...base, themeIds: ["dai", "moss"], html: page() }).problems.some((p) => p.includes("moss")))
 })
@@ -57,4 +66,45 @@ void test("verifyTransit accepts the transit root and rejects a page that is ind
   assert.ok(verifyTransit({ ...options, html: transit().replace("noindex", "index") }).problems.some((p) => p.includes("noindex")))
   assert.ok(verifyTransit({ ...options, html: transit().replace('href="/ru-RU/"', "") }).problems.some((p) => p.includes("ru-RU")))
   assert.ok(verifyTransit({ ...options, html: "<html></html>" }).problems.some((p) => p.includes("transit")))
+})
+
+// The first inline bootstrap Astro writes on the editor page; its CSP hash is pinned in EDITOR_INLINE_HASHES.
+const PINNED_BOOTSTRAP = `(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(\`astro:only\`))})();`
+const ISLAND = '<astro-island uid="Z1" component-url="/_astro/App.abc123.js" renderer-url="/_astro/client.def456.js" props="{}"></astro-island>'
+const editor = (extra = "", bootstrap = PINNED_BOOTSTRAP) =>
+  `<!DOCTYPE html><html lang="zh-CN"><head><title>x</title></head><body><noscript>no js</noscript>${ISLAND}<script>${bootstrap}</script>${extra}</body></html>`
+
+void test("verifyPage rejects an analytics script from another host or an inline analytics call", () => {
+  assert.ok(verifyPage({ ...base, html: page('<script src="https://www.googletagmanager.com/gtag/js?id=G-1"></script>') }).problems.some((p) => p.includes("own files")))
+  assert.ok(verifyPage({ ...base, html: page("<script>gtag('config', 'G-1')</script>") }).problems.some((p) => p.includes("inline")))
+})
+
+void test("verifyPage rejects an editor island or editor bundle on a language page, and foreign stylesheets", () => {
+  assert.ok(verifyPage({ ...base, html: page(ISLAND) }).problems.some((p) => p.includes("language page")))
+  const entries = ["/_astro/App.abc123.js", "/_astro/client.def456.js"]
+  const withBundle = page('<script type="module" src="/_astro/App.abc123.js"></script>')
+  assert.ok(verifyPage({ ...base, editorEntries: entries, html: withBundle }).problems.some((p) => p.includes("editor bundle /_astro/App.abc123.js")))
+  assert.deepEqual(verifyPage({ ...base, editorEntries: entries, html: page('<script src="/mode.js"></script>') }).problems, [])
+  assert.ok(verifyPage({ ...base, html: page('<link rel="stylesheet" href="https://cdn.test/a.css">') }).problems.some((p) => p.includes("stylesheet")))
+  assert.deepEqual(verifyPage({ ...base, html: page('<link rel="stylesheet" href="/_astro/index.abc.css">') }).problems, [])
+})
+
+void test("verifyEditorPage accepts the editor island with its pinned bootstrap and site modules", () => {
+  assert.equal(EDITOR_INLINE_HASHES.size, 2)
+  assert.deepEqual(verifyEditorPage({ lang: "zh-CN", html: editor('<script type="module" src="/_astro/index.abc.js"></script>') }).problems, [])
+})
+
+void test("verifyEditorPage rejects an unpinned inline script, one-character changes to the bootstrap, and foreign or analytics code", () => {
+  const lang = "zh-CN"
+  assert.ok(verifyEditorPage({ lang, html: editor("<script>alert(1)</script>") }).problems.some((p) => p.includes("pinned")))
+  assert.ok(verifyEditorPage({ lang, html: editor("", PINNED_BOOTSTRAP.replace("only=e", "only=e;")) }).problems.some((p) => p.includes("pinned")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<script src="https://cdn.test/x.js"></script>') }).problems.some((p) => p.includes("site-owned")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<script src="/mode.js"></script>') }).problems.some((p) => p.includes("site-owned")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<script type="application/json" data-hagilight-analytics="posthog">{}</script>') }).problems.some((p) => p.includes("analytics")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<img src="https://img.test/a.png">') }).problems.some((p) => p.includes("another host")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<link rel="stylesheet" href="https://fonts.test/a.css">') }).problems.some((p) => p.includes("stylesheet")))
+  assert.ok(verifyEditorPage({ lang, html: editor("<p>googletagmanager</p>") }).problems.some((p) => p.includes("tracking")))
+  assert.ok(verifyEditorPage({ lang, html: editor().replace(ISLAND, "") }).problems.some((p) => p.includes("island")))
+  assert.ok(verifyEditorPage({ lang, html: editor().replace(ISLAND, ISLAND.replace("/_astro/App.abc123.js", "https://cdn.test/App.js")) }).problems.some((p) => p.includes("component-url")))
+  assert.ok(verifyEditorPage({ lang: "ru-RU", html: editor() }).problems.some((p) => p.includes("html lang")))
 })
