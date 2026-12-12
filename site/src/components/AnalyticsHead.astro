@@ -1,0 +1,15 @@
+---
+// Hagilight's analytics, composed once for every page that has them (the language pages and the editor): PostHog, Google Analytics
+// and 51LA, each of which waits for the visitor's consent in the CookieConsent popup the page renders in its body.
+import PostHog from "@hagicode/hagilight-core/PostHog"
+import GoogleAnalytics from "@hagicode/hagilight-core/GoogleAnalytics"
+import Analytics51LA from "@hagicode/hagilight-core/Analytics51LA"
+
+// Hagilight's shared defaults, the same measurement ID and site ID the Starlight plugin uses when nothing is configured.
+const GOOGLE_ANALYTICS_ID = "G-EN03FMT2Q4"
+const FIFTY_ONE_LA_ID = "L6b88a5yK4h2Xnci"
+---
+
+<PostHog framework="astro" consent={true} />
+<GoogleAnalytics measurementId={GOOGLE_ANALYTICS_ID} consent={true} />
+<Analytics51LA siteId={FIFTY_ONE_LA_ID} consent={true} />

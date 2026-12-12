@@ -1,7 +1,12 @@
 ---
 // 编辑器页面(任务 4.1)。路由在 /editor/<locale>/,不在 /<locale>/ 下,所以 /<locale>/ 页面的脚本规则不受影响。
-// 本页不使用 BaseLayout:BaseLayout 会加载统计与同意弹窗,编辑器的脚本范围不允许统计。
-import { LOCALES, LOCALE_META, MESSAGES, type Locale } from "@/i18n"
+// 本页不使用 BaseLayout(它还加载语言页的 finder 脚本),但页面外壳与语言页一致:同样的 head(图标、字体预加载、明暗选择、
+// canonical/hreflang、og)、同样的 hagi Light 统计与同意弹窗,和同一个 hagi Light 页脚。
+import Footer from "@hagicode/hagilight/Footer"
+import CookieConsent from "@hagicode/hagilight-core/CookieConsent"
+import AnalyticsHead from "@/components/AnalyticsHead.astro"
+import { SITE_URL } from "../../../../site.config.mjs"
+import { DEFAULT_LOCALE, LOCALES, LOCALE_META, MESSAGES, editorPath, type Locale } from "@/i18n"
 import App from "@/editor/App.tsx"
 import "@/styles/editor.css"
 
@@ -11,16 +16,38 @@ export function getStaticPaths() {
 
 const { locale } = Astro.params as { locale: Locale }
 const messages = MESSAGES[locale]
+const absolute = (code: Locale) => new URL(editorPath(code), SITE_URL).href
+const canonical = absolute(locale)
 ---
 <!doctype html>
 <html lang={locale}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
     <title>{messages.editor.title}</title>
+    <meta name="description" content={messages.editor.intro} />
+    <link rel="canonical" href={canonical} />
+    {LOCALES.map((code) => <link rel="alternate" hreflang={code} href={absolute(code)} />)}
+    <link rel="alternate" hreflang="x-default" href={absolute(DEFAULT_LOCALE)} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- The same first-party script as the language pages: applies a saved light/dark choice before first paint. -->
+    <script is:inline src="/mode.js"></script>
+    <!-- Analytics as on the language pages: each loader waits for the visitor's consent in the popup below. -->
+    <AnalyticsHead />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={messages.editor.title} />
+    <meta property="og:description" content={messages.editor.intro} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content={LOCALE_META[locale].og} />
+    {LOCALES.filter((code) => code !== locale).map((code) => <meta property="og:locale:alternate" content={LOCALE_META[code].og} />)}
   </head>
   <body>
     <noscript><p class="editor-noscript">{messages.editor.noscript}</p></noscript>
     <App client:only="react" messages={messages.editor} themeNames={LOCALE_META[locale].themeNames} />
+    <!-- The shared HagiCode footer, the same one the language pages carry. No random avatar (its picker is a script). -->
+    <Footer locale={locale} randomAvatar={false} links={{ overrides: { sitemap: { href: "/sitemap.xml" } } }} />
+    <CookieConsent providers={["googleAnalytics", "fiftyOneLa", "posthog"]} locale={locale} />
   </body>
 </html>

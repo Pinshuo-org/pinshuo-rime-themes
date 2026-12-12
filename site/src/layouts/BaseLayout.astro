@@ -1,9 +1,7 @@
 ---
 import Footer from "@hagicode/hagilight/Footer"
-import PostHog from "@hagicode/hagilight-core/PostHog"
-import GoogleAnalytics from "@hagicode/hagilight-core/GoogleAnalytics"
-import Analytics51LA from "@hagicode/hagilight-core/Analytics51LA"
 import CookieConsent from "@hagicode/hagilight-core/CookieConsent"
+import AnalyticsHead from "@/components/AnalyticsHead.astro"
 import { SITE_URL } from "../../site.config.mjs"
 import { DEFAULT_LOCALE, LOCALES, LOCALE_META, homePath, MESSAGES, type Locale } from "@/i18n"
 import "@/styles/site.css"
@@ -15,9 +13,6 @@ interface Props {
 
 const { locale, total } = Astro.props
 const t = MESSAGES[locale]
-// Hagilight's shared defaults, the same measurement ID and site ID the Starlight plugin uses when nothing is configured.
-const GOOGLE_ANALYTICS_ID = "G-EN03FMT2Q4"
-const FIFTY_ONE_LA_ID = "L6b88a5yK4h2Xnci"
 const canonical = new URL(homePath(locale), SITE_URL).href
 ---
 
@@ -37,9 +32,7 @@ const canonical = new URL(homePath(locale), SITE_URL).href
          script-capable and applies a saved light/dark choice before first paint; the finder script below does the rest. -->
     <script is:inline src="/mode.js"></script>
     <!-- Analytics are on by default (PostHog, Google Analytics, 51LA). Each loader waits for the visitor's consent in the popup below. -->
-    <PostHog framework="astro" consent={true} />
-    <GoogleAnalytics measurementId={GOOGLE_ANALYTICS_ID} consent={true} />
-    <Analytics51LA siteId={FIFTY_ONE_LA_ID} consent={true} />
+    <AnalyticsHead />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={t.siteTitle} />
     <meta property="og:description" content={t.siteDescription(total)} />

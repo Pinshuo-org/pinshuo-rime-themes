@@ -72,7 +72,7 @@ void test("verifyTransit accepts the transit root and rejects a page that is ind
 const PINNED_BOOTSTRAP = `(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(\`astro:only\`))})();`
 const ISLAND = '<astro-island uid="Z1" component-url="/_astro/App.abc123.js" renderer-url="/_astro/client.def456.js" props="{}"></astro-island>'
 const editor = (extra = "", bootstrap = PINNED_BOOTSTRAP) =>
-  `<!DOCTYPE html><html lang="zh-CN"><head><title>x</title></head><body><noscript>no js</noscript>${ISLAND}<script>${bootstrap}</script>${extra}</body></html>`
+  `<!DOCTYPE html><html lang="zh-CN"><head><title>x</title><link rel="canonical" href="https://rime-themes.hagicode.com/editor/zh-CN/"><link rel="alternate" hreflang="x-default" href="https://rime-themes.hagicode.com/editor/en-US/"><link rel="icon" type="image/svg+xml" href="/favicon.svg"></head><body><noscript>no js</noscript>${ISLAND}<script>${bootstrap}</script><script type="application/json" id="hagilight-consent-config">{}</script><footer class="hagilight-footer"></footer>${extra}</body></html>`
 
 void test("verifyPage rejects an analytics script from another host or an inline analytics call", () => {
   assert.ok(verifyPage({ ...base, html: page('<script src="https://www.googletagmanager.com/gtag/js?id=G-1"></script>') }).problems.some((p) => p.includes("own files")))
@@ -89,7 +89,9 @@ void test("verifyPage rejects an editor island or editor bundle on a language pa
   assert.deepEqual(verifyPage({ ...base, html: page('<link rel="stylesheet" href="/_astro/index.abc.css">') }).problems, [])
 })
 
-void test("verifyEditorPage accepts the editor island with its pinned bootstrap and site modules", () => {
+void test("verifyEditorPage accepts the editor island with its pinned bootstrap, site modules and Hagilight's analytics data", () => {
+  const analytics = '<script type="application/json" data-hagilight-analytics="posthog">{}</script><script type="application/json" data-hagilight-analytics="googleAnalytics">{}</script><script type="application/json" data-hagilight-analytics="fiftyOneLa">{}</script>'
+  assert.deepEqual(verifyEditorPage({ lang: "zh-CN", html: editor(analytics) }).problems, [])
   assert.equal(EDITOR_INLINE_HASHES.size, 2)
   assert.deepEqual(verifyEditorPage({ lang: "zh-CN", html: editor('<script type="module" src="/_astro/index.abc.js"></script>') }).problems, [])
 })
@@ -99,8 +101,14 @@ void test("verifyEditorPage rejects an unpinned inline script, one-character cha
   assert.ok(verifyEditorPage({ lang, html: editor("<script>alert(1)</script>") }).problems.some((p) => p.includes("pinned")))
   assert.ok(verifyEditorPage({ lang, html: editor("", PINNED_BOOTSTRAP.replace("only=e", "only=e;")) }).problems.some((p) => p.includes("pinned")))
   assert.ok(verifyEditorPage({ lang, html: editor('<script src="https://cdn.test/x.js"></script>') }).problems.some((p) => p.includes("site-owned")))
-  assert.ok(verifyEditorPage({ lang, html: editor('<script src="/mode.js"></script>') }).problems.some((p) => p.includes("site-owned")))
-  assert.ok(verifyEditorPage({ lang, html: editor('<script type="application/json" data-hagilight-analytics="posthog">{}</script>') }).problems.some((p) => p.includes("analytics")))
+  assert.deepEqual(verifyEditorPage({ lang, html: editor('<script src="/mode.js"></script>') }).problems, [])
+  assert.ok(verifyEditorPage({ lang, html: editor('<script src="/other.js"></script>') }).problems.some((p) => p.includes("site-owned")))
+  assert.ok(verifyEditorPage({ lang, html: editor().replace('<footer class="hagilight-footer"></footer>', "") }).problems.some((p) => p.includes("footer")))
+  assert.ok(verifyEditorPage({ lang, html: editor().replace('<link rel="icon" type="image/svg+xml" href="/favicon.svg">', "") }).problems.some((p) => p.includes("icon")))
+  assert.ok(verifyEditorPage({ lang, canonical: "https://rime-themes.hagicode.com/editor/en-US/", html: editor() }).problems.some((p) => p.includes("canonical")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<script type="application/json" data-hagilight-analytics="mixpanel">{}</script>') }).problems.some((p) => p.includes("not an allowed provider")))
+  assert.ok(verifyEditorPage({ lang, html: editor('<script data-hagilight-analytics="posthog">alert(1)</script>') }).problems.some((p) => p.includes("pinned")))
+  assert.ok(verifyEditorPage({ lang, html: editor().replace('<script type="application/json" id="hagilight-consent-config">{}</script>', "") }).problems.some((p) => p.includes("consent popup")))
   assert.ok(verifyEditorPage({ lang, html: editor('<img src="https://img.test/a.png">') }).problems.some((p) => p.includes("another host")))
   assert.ok(verifyEditorPage({ lang, html: editor('<link rel="stylesheet" href="https://fonts.test/a.css">') }).problems.some((p) => p.includes("stylesheet")))
   assert.ok(verifyEditorPage({ lang, html: editor("<p>googletagmanager</p>") }).problems.some((p) => p.includes("tracking")))

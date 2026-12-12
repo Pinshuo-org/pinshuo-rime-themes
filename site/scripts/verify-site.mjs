@@ -4,8 +4,10 @@
 // finder and Hagilight's footer module under /_astro/, all from this site and never from another host. The one inline script allowed
 // is Hagilight's PostHog bootstrap (analytics are on by default; the consent popup gates them). Any other analytics or tracking fails,
 // and no language page may load the theme editor's code. "editor-pages": every /editor/<locale>/ page loads only site-owned /_astro/
-// modules and the two pinned Astro island bootstrap scripts, has no analytics or consent markup and no tracking, and loads nothing
-// from another host. The root (/) is Hagilight's RootTransit page, checked separately by verifyTransit. Run after `pnpm run build`.
+// modules, the site's own /mode.js and the two pinned Astro island bootstrap scripts, ships the same Hagilight analytics and consent popup
+// as a language page (and no other tracking), and loads nothing from another host; it carries the same head basics (canonical,
+// hreflang, icon) and footer as a language page. The root (/) is Hagilight's RootTransit page, checked separately by verifyTransit.
+// Run after `pnpm run build`.
 import { createHash } from "node:crypto"
 import { existsSync } from "node:fs"
 import { readFile } from "node:fs/promises"
@@ -76,24 +78,36 @@ export function verifyPage({ html, lang, canonical, themeIds, editorEntries = []
   return { problems, drawers: (html.match(/class="drawer"/gu) ?? []).length }
 }
 
-// Scope "editor-pages": /editor/<locale>/. Its only code is the Astro island (App and the island renderer, both under /_astro/) and
-// the two pinned inline bootstrap scripts. It carries no analytics or consent data, no tracking and no third-party resource.
-export function verifyEditorPage({ html, lang }) {
+// Scope "editor-pages": /editor/<locale>/. Its only code is the Astro island (App and the island renderer, both under /_astro/), the
+// light/dark script /mode.js (the one the language pages use), Hagilight's analytics and consent popup (the same ones the language
+// pages ship, consent-gated) and the two pinned inline bootstrap scripts. No other tracking and no third-party resource.
+export function verifyEditorPage({ html, lang, canonical }) {
   const problems = []
   const expect = (condition, message) => {
     if (!condition) problems.push(message)
   }
   expect(html.includes(`<html lang="${lang}"`), `html lang is not ${lang}`)
   expect(/<astro-island\b/u.test(html), "the editor island is missing")
-  expect(!/data-hagilight-analytics|hagilight-consent-config/u.test(html), "Hagilight analytics or consent markup is on the editor page")
+  // The same page basics as a language page: canonical, hreflang alternates, the site icon and the shared Hagilight footer.
+  if (canonical) expect(html.includes(`<link rel="canonical" href="${canonical}"`), `canonical link is not ${canonical}`)
+  expect(html.includes('hreflang="x-default"'), "missing x-default hreflang")
+  expect(html.includes('<link rel="icon"'), "the site icon link is missing")
+  expect(/<footer\b[^>]*\bclass="hagilight-footer"/u.test(html), "the shared Hagilight footer is missing")
+  // Analytics are on, as on a language page, so the consent popup that gates them must be there too.
+  expect(html.includes('id="hagilight-consent-config"'), "the consent popup is missing from the editor page")
+  const providers = [...html.matchAll(/data-hagilight-analytics="([^"]+)"/gu)].map((match) => match[1])
+  for (const provider of providers) expect(HAGILIGHT_PROVIDERS.includes(provider), `analytics descriptor for ${provider} is not an allowed provider`)
+  expect(new Set(providers).size === providers.length, "an analytics provider is described more than once")
   for (const [, attrs, body] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gu)) {
     const src = /\bsrc="([^"]+)"/u.exec(attrs)?.[1]
     if (src) {
-      expect(SITE_JS.test(src), `script ${src} is not a site-owned /_astro/ module`)
+      expect(src === "/mode.js" || SITE_JS.test(src), `script ${src} is not a site-owned /_astro/ module or /mode.js`)
       continue
     }
+    // Inline code is only the pinned Astro bootstrap or Hagilight's own inert JSON data blocks (the analytics descriptors and the consent configuration).
+    const isHagilightData = /\btype="application\/json"/u.test(attrs) && HAGILIGHT_DATA_BLOCK.test(attrs)
     const hash = createHash("sha256").update(body).digest("base64")
-    expect(EDITOR_INLINE_HASHES.has(hash), `an inline <script> is not a pinned Astro bootstrap (sha256-${hash})`)
+    expect(isHagilightData || EDITOR_INLINE_HASHES.has(hash), `an inline <script> is not a pinned Astro bootstrap or Hagilight's analytics data (sha256-${hash})`)
   }
   for (const [, attr, value] of html.matchAll(/\b(component-url|renderer-url)="([^"]+)"/gu)) {
     expect(SITE_JS.test(value), `${attr} ${value} is not a site-owned /_astro/ module`)
@@ -101,6 +115,7 @@ export function verifyEditorPage({ html, lang }) {
   for (const [tag] of html.matchAll(/<link\b[^>]*>/gu)) {
     const href = /\bhref="([^"]+)"/u.exec(tag)?.[1] ?? ""
     if (/\brel="stylesheet"/u.test(tag)) expect(SITE_CSS.test(href), `stylesheet ${href} is not one of the site's own files`)
+    else if (/\brel="(?:canonical|alternate)"/u.test(tag)) expect(href.startsWith(`${SITE_URL}/`), `link ${href} points to another host`)
     else expect(href.startsWith("/") && !href.startsWith("//"), `link ${href} points to another host`)
   }
   for (const [, src] of html.matchAll(/<(?:img|iframe|source)\b[^>]*\bsrc="([^"]+)"/gu)) {
@@ -144,7 +159,7 @@ async function main() {
       continue
     }
     const html = await readFile(path.join(root, file), "utf8")
-    problems.push(...verifyEditorPage({ html, lang: code }).problems.map((p) => `${file}: ${p}`))
+    problems.push(...verifyEditorPage({ html, lang: code, canonical: `${SITE_URL}/editor/${code}/` }).problems.map((p) => `${file}: ${p}`))
     for (const [, ref] of html.matchAll(/\b(?:component-url|renderer-url)="([^"]+)"/gu)) editorEntries.add(ref)
   }
   const pages = LOCALES.map((code) => ({ file: `dist/${code}/index.html`, lang: code, canonical: `${SITE_URL}/${code}/` }))

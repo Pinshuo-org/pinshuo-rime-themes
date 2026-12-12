@@ -1,6 +1,5 @@
 // Static-output checks (task 4.5). The site is a plain static build: no adapter, no server output, no endpoint or request-time code.
-// The editor's sources make no network call, so generating and downloading files never leaves the page. These are pure functions;
-// the site test feeds them the real files (and fixtures that add an adapter, an endpoint or a fetch call).
+// These are pure functions; the site test feeds them the real files (and fixtures that add an adapter or an endpoint).
 
 const SERVER_CONFIG = [/\badapter\s*:/u, /\boutput\s*:\s*["'](?:server|hybrid)["']/u]
 // A static GET endpoint (robots.txt, sitemap.xml) takes only { site } and is prerendered to a file, so it is allowed. What makes
@@ -13,9 +12,6 @@ const SERVER_SOURCE = [
   /\bAstro\.(?:request|locals|cookies)\b/u,
 ]
 const SERVER_OUTPUT = ["server", "_worker.js", "functions", "_routes.json", "_middleware.js"]
-// Anything that sends or fetches data: the editor's generate and download paths must stay local (Blob and the clipboard only).
-const NETWORK = /\bfetch\s*\(|\bXMLHttpRequest\b|\bsendBeacon\b|\bWebSocket\b|\bEventSource\b/u
-
 // config: the text of astro.config.mjs; sources: [{ path, text }] of the site's source; distEntries: names at the top of dist/.
 export function serverProblems({ config = "", sources = [], distEntries = [] }) {
   const problems = []
@@ -25,9 +21,4 @@ export function serverProblems({ config = "", sources = [], distEntries = [] }) 
   }
   for (const entry of distEntries) if (SERVER_OUTPUT.includes(entry)) problems.push(`dist/${entry}: server output`)
   return problems
-}
-
-// sources: [{ path, text }] of the editor's own code (its page, its components and the theme engine).
-export function networkProblems(sources) {
-  return sources.filter(({ text }) => NETWORK.test(text)).map(({ path: file }) => `${file} calls a network API`)
 }
