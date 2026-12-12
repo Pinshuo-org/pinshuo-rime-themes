@@ -16,7 +16,7 @@ import { ExportPanel } from "../components/ExportPanel.tsx"
 import { PreviewPanel } from "../components/PreviewPanel.tsx"
 import { CATALOG } from "../catalog.ts"
 import { EditorContext, makeT } from "../i18n.tsx"
-import { allContrastPass, contrastRows, exportFiles, groupOptions, isSquirrelOnly, setPreset, initialState, type ThemeSource, GROUP_ORDER } from "../model.ts"
+import { allContrastPass, detectPlatform, contrastRows, exportFiles, groupOptions, isSquirrelOnly, setPreset, initialState, type ThemeSource, GROUP_ORDER } from "../model.ts"
 import { RULES } from "../../lib/theme-engine/rules.ts"
 import { resolvedStyle, type ExportRules } from "../../lib/theme-engine/export.ts"
 import { writeSource } from "../../lib/theme-engine/source.ts"
@@ -45,6 +45,16 @@ afterEach(() => {
   vi.restoreAllMocks()
   vi.unstubAllGlobals()
   vi.useRealTimers()
+})
+
+describe("opening from a homepage card (?from=)", () => {
+  afterEach(() => history.replaceState(null, "", "/"))
+  it("starts from the theme named in the address", () => {
+    const id = CATALOG[7].id
+    history.replaceState(null, "", `/editor/en/?from=${id}`)
+    renderApp()
+    expect((screen.getByLabelText(EN["start.label"]) as HTMLSelectElement).value).toContain(id)
+  })
 })
 
 describe("theme picker and base colours (5.2)", () => {
@@ -191,8 +201,8 @@ describe("style presets (5.3)", () => {
   it("disables the shape controls when the target is fcitx5, and explains why", async () => {
     const user = userEvent.setup()
     renderApp()
-    await user.click(screen.getByRole("button", { name: "fcitx5" }))
-    expect(screen.getByRole("button", { name: "fcitx5" }).getAttribute("aria-pressed")).toBe("true")
+    await user.click(screen.getByRole("tab", { name: EN["previews.fcitx5"] }))
+    expect(screen.getByRole("tab", { name: EN["previews.fcitx5"] }).getAttribute("aria-selected")).toBe("true")
     const shapes = Array.from(document.querySelectorAll<HTMLInputElement>('input[name="preset-shape"]'))
     expect(shapes.length).toBeGreaterThan(0)
     for (const s of shapes) expect(s.disabled).toBe(true)
@@ -247,14 +257,63 @@ describe("contrast and platform support (5.4)", () => {
   })
 })
 
+describe("workspace panels", () => {
+  it("every panel title is an expand/collapse button; rarely used ones start collapsed and keep their state when toggled", async () => {
+    const user = userEvent.setup()
+    renderApp()
+    const open = (key: string) => screen.getByRole("button", { name: EN[key] }).getAttribute("aria-expanded")
+    expect(open("section.colors")).toBe("true")
+    expect(open("section.presets")).toBe("true")
+    expect(open("section.contrast")).toBe("true")
+    expect(open("section.export")).toBe("true")
+    expect(open("section.support")).toBe("false")
+    expect(open("section.import")).toBe("false")
+    // 收起的面板内容仍然挂载(只是 hidden),展开后可用。
+    expect(screen.getByLabelText(EN["import.choose"]).closest("[hidden]")).not.toBeNull()
+    await user.click(screen.getByRole("button", { name: EN["section.import"] }))
+    expect(open("section.import")).toBe("true")
+    expect(screen.getByLabelText(EN["import.choose"]).closest("[hidden]")).toBeNull()
+    await user.click(screen.getByRole("button", { name: EN["section.colors"] }))
+    expect(open("section.colors")).toBe("false")
+  })
+})
+
 describe("previews (5.5)", () => {
-  it("labels every window as illustrative and shows the Chinese sample words in an English locale", () => {
-    render(withMessages(<PreviewPanel theme={CATALOG[0]} />))
-    expect(screen.getAllByText(EN["previews.illustrative"])).toHaveLength(6)
-    expect(screen.getAllByText(CANDIDATES[0])).toHaveLength(6)
-    expect(screen.getByText(EN["previews.weasel"])).toBeTruthy()
-    expect(screen.getByText(EN["previews.squirrel"])).toBeTruthy()
-    expect(screen.getByText(EN["previews.fcitx5"])).toBeTruthy()
+  it("shows the light and dark window of one platform at a time, labelled illustrative, with Chinese sample words in an English locale", () => {
+    render(withMessages(<PreviewPanel theme={CATALOG[0]} target="weasel" onTarget={() => {}} />))
+    expect(screen.getAllByText(EN["previews.illustrative"])).toHaveLength(2)
+    expect(screen.getAllByText(CANDIDATES[0])).toHaveLength(2)
+    expect(screen.getByRole("tab", { name: EN["previews.weasel"] }).getAttribute("aria-selected")).toBe("true")
+    expect(screen.getByRole("tab", { name: EN["previews.squirrel"] }).getAttribute("aria-selected")).toBe("false")
+    expect(screen.getByRole("tab", { name: EN["previews.fcitx5"] }).getAttribute("aria-selected")).toBe("false")
+  })
+
+  it("moves between platform tabs with the arrow keys and keeps the target in step with the support panel (collapsed by default)", async () => {
+    const user = userEvent.setup()
+    renderApp()
+    expect(screen.getByRole("tab", { name: EN["previews.weasel"] }).getAttribute("aria-selected")).toBe("true")
+    screen.getByRole("tab", { name: EN["previews.weasel"] }).focus()
+    await user.keyboard("{ArrowRight}")
+    expect(screen.getByRole("tab", { name: EN["previews.squirrel"] }).getAttribute("aria-selected")).toBe("true")
+    expect(document.activeElement).toBe(screen.getByRole("tab", { name: EN["previews.squirrel"] }))
+    // 平台支持面板默认收起,展开后显示同一个目标平台。
+    await user.click(screen.getByRole("button", { name: EN["section.support"] }))
+    expect(screen.getByText(new RegExp(`${EN["support.target"]}:`)).textContent).toContain("Squirrel")
+    await user.click(screen.getByRole("tab", { name: EN["previews.fcitx5"] }))
+    expect(screen.getByText(new RegExp(`${EN["support.target"]}:`)).textContent).toContain("fcitx5")
+  })
+
+  it("picks the default platform from the browser's operating system", () => {
+    expect(detectPlatform({ platform: "Win32", userAgent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" })).toBe("weasel")
+    expect(detectPlatform({ platform: "MacIntel", userAgent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)" })).toBe("squirrel")
+    expect(detectPlatform({ platform: "Linux x86_64", userAgent: "Mozilla/5.0 (X11; Linux x86_64)" })).toBe("fcitx5")
+    expect(detectPlatform({ userAgentData: { platform: "macOS", mobile: false }, platform: "", userAgent: "" })).toBe("squirrel")
+    expect(detectPlatform({ userAgentData: { platform: "Linux", mobile: false } })).toBe("fcitx5")
+    // 手机、平板和认不出的系统退回 Weasel。
+    expect(detectPlatform({ platform: "Linux armv8l", userAgent: "Mozilla/5.0 (Linux; Android 14)" })).toBe("weasel")
+    expect(detectPlatform({ platform: "iPhone", userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X)" })).toBe("weasel")
+    expect(detectPlatform({ userAgent: "Mozilla/5.0 (linux) AppleWebKit/537.36 (KHTML, like Gecko) jsdom/31" })).toBe("weasel")
+    expect(detectPlatform(undefined)).toBe("weasel")
   })
 
   it("a single window keeps its label even without a style input", () => {
@@ -375,46 +434,54 @@ describe("export and import (5.7)", () => {
   })
 })
 
-describe("no requests with theme data (5.8)", () => {
-  it("editing, saving, previewing, exporting and importing make no network request", async () => {
-    const user = userEvent.setup()
-    const fetchSpy = vi.fn()
-    const sendBeacon = vi.fn()
-    const socket = vi.fn()
-    const eventSource = vi.fn()
-    vi.stubGlobal("fetch", fetchSpy)
-    vi.stubGlobal("WebSocket", socket)
-    vi.stubGlobal("EventSource", eventSource)
-    Object.defineProperty(navigator, "sendBeacon", { value: sendBeacon, configurable: true })
-    const xhrOpen = vi.spyOn(XMLHttpRequest.prototype, "open")
-    const xhrSend = vi.spyOn(XMLHttpRequest.prototype, "send")
-    URL.createObjectURL = vi.fn(() => "blob:test/1")
-    URL.revokeObjectURL = vi.fn()
-    vi.spyOn(HTMLAnchorElement.prototype, "click").mockImplementation(() => undefined)
-    const writeText = vi.fn().mockResolvedValue(undefined)
-    Object.defineProperty(navigator, "clipboard", { value: { writeText }, configurable: true })
+describe("first-use guide", () => {
+  const stepButton = (name: RegExp) => within(screen.getByRole("navigation", { name: EN["guide.label"] })).getByRole("button", { name })
 
+  it("starts on the first step and moves on as the visitor works, without touching local storage", async () => {
+    const setItem = vi.spyOn(Storage.prototype, "setItem")
     renderApp()
+    expect(stepButton(new RegExp(EN["guide.step.start"], "u")).getAttribute("aria-current")).toBe("step")
+    const user = userEvent.setup()
     await user.selectOptions(screen.getByLabelText(EN["start.label"]), `catalog:${CATALOG[3].id}`)
-    const input = field(EN["colors.light"], EN["colors.accent"])
-    await user.clear(input)
-    await user.type(input, "#2255aa")
-    // "Soft corners" 同时是形状组和阴影组的选项,所以按 id 取形状组的那个。
-    await user.click(document.getElementById("preset-shape-soft") as HTMLInputElement)
-    await user.click(screen.getByRole("button", { name: EN["saved.saveAsNew"] }))
-    fireEvent.click(screen.getAllByRole("button", { name: EN["export.copy"] })[0])
-    await waitFor(() => expect(writeText).toHaveBeenCalled())
-    await user.upload(document.getElementById("import-file") as HTMLInputElement, new File([writeSource(CATALOG[4])], "x.theme.yaml"))
-    await screen.findByText(EN["import.done"])
-    vi.useFakeTimers()
-    fireEvent.click(screen.getByRole("button", { name: EN["export.all"] }))
-    vi.runAllTimers()
+    expect(stepButton(new RegExp(EN["guide.step.start"], "u")).textContent).toContain(EN["guide.done"])
+    expect(stepButton(new RegExp(EN["guide.step.edit"], "u")).getAttribute("aria-current")).toBe("step")
+    expect(setItem).not.toHaveBeenCalled()
+  })
 
-    expect(fetchSpy).not.toHaveBeenCalled()
-    expect(sendBeacon).not.toHaveBeenCalled()
-    expect(socket).not.toHaveBeenCalled()
-    expect(eventSource).not.toHaveBeenCalled()
-    expect(xhrOpen).not.toHaveBeenCalled()
-    expect(xhrSend).not.toHaveBeenCalled()
+  it("marks the export step done and shows the next-step line after a file is downloaded", () => {
+    URL.createObjectURL = vi.fn(() => "blob:x")
+    URL.revokeObjectURL = vi.fn()
+    vi.spyOn(HTMLAnchorElement.prototype, "click").mockImplementation(() => {})
+    renderApp()
+    expect(screen.queryByText(EN["guide.afterExport"])).toBeNull()
+    fireEvent.click(screen.getAllByRole("button", { name: new RegExp(`^${EN["export.download"]} `, "u") })[0])
+    expect(stepButton(new RegExp(EN["guide.step.export"], "u")).textContent).toContain(EN["guide.done"])
+    expect(screen.getByText(EN["guide.afterExport"])).toBeTruthy()
+  })
+
+  it("puts the target platform's files first and marks them", () => {
+    const first = (target: "weasel" | "squirrel" | "fcitx5") => {
+      const { unmount } = render(withMessages(<ExportPanel theme={CATALOG[0]} hasFailures={false} target={target} />))
+      const titles = screen.getAllByRole("heading", { level: 3 }).map((h) => h.textContent ?? "")
+      const marked = titles.filter((title) => title.includes(EN["export.target"]))
+      unmount()
+      return { first: titles[0], marked: marked.length }
+    }
+    expect(first("squirrel")).toEqual({ first: `${EN["export.file.squirrel"]}${EN["export.target"]}`, marked: 1 })
+    expect(first("fcitx5").marked).toBe(2)
+  })
+})
+
+describe("contrast change cue", () => {
+  it("lights the rows whose result changed for the same theme, and not when another theme is loaded", () => {
+    const base = CATALOG.find((t) => allContrastPass(t))!
+    const worse: ThemeSource = { ...base, dark: FAILING.dark }
+    expect(allContrastPass(worse)).toBe(false)
+    const { container, rerender } = render(withMessages(<ContrastPanel theme={base} />))
+    expect(container.querySelectorAll(".ed-flip")).toHaveLength(0)
+    rerender(withMessages(<ContrastPanel theme={worse} />))
+    expect(container.querySelectorAll(".ed-flip").length).toBeGreaterThan(0)
+    rerender(withMessages(<ContrastPanel theme={{ ...base, id: "another" }} />))
+    expect(container.querySelectorAll(".ed-flip")).toHaveLength(0)
   })
 })

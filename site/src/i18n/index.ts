@@ -35,6 +35,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
 
 // Every locale has its own route, `/<locale>/`, as on the other Hagilight sites. The root `/` is the transit page.
 export const homePath = (locale: Locale) => `/${locale}/`
+export const editorPath = (locale: Locale) => `/editor/${locale}/`
 
 export const isLocale = (value: string): value is Locale => (LOCALES as readonly string[]).includes(value)
 
@@ -61,8 +62,9 @@ export interface Messages {
     emptyTitle: string
     emptyHint: string
     reset: string
+    guide: { try: string; next: string }
   }
-  wall: { label: string; add: string; open: string; contrast: string; contrastShort: string; downloads: string }
+  wall: { label: string; add: string; open: string; contrast: string; contrastShort: string; downloads: string; edit: string; editShort: string }
   detail: {
     close: string
     prev: string
@@ -82,7 +84,9 @@ export interface Messages {
     linuxLight: string
     linuxDark: string
     installTitle: string
+    openInEditor: string
     shareLink: string
+    yours: string
   }
   install: {
     title: string

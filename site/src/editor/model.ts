@@ -12,6 +12,21 @@ export type { GroupName, Variant, ThemeSource, SavedTheme, Notice, Problem }
 
 export const PLATFORMS = ["weasel", "squirrel", "fcitx5"] as const
 export type Platform = (typeof PLATFORMS)[number]
+
+// 按浏览器所在的操作系统挑默认平台:Windows → Weasel,macOS → Squirrel,Linux → fcitx5。
+// 手机、平板和认不出的系统退回 Weasel(Rime 在手机上不用这三个前端,选哪个都不对,取第一个)。
+// 只读 navigator 的系统字段,不发请求;Linux 的判断大小写敏感,所以 jsdom 的小写 "(linux)" 不会被当成 Linux;"macOS" 这类写法则忽略大小写。
+export type NavigatorLike = { userAgent?: string; platform?: string; userAgentData?: { platform?: string; mobile?: boolean } }
+export function detectPlatform(nav: NavigatorLike | undefined = typeof navigator === "undefined" ? undefined : (navigator as NavigatorLike)): Platform {
+  if (!nav) return "weasel"
+  const ua = nav.userAgent ?? ""
+  if (nav.userAgentData?.mobile || /Android|iPhone|iPad|iPod/.test(ua)) return "weasel"
+  const os = nav.userAgentData?.platform || nav.platform || ua
+  if (/win/i.test(os)) return "weasel"
+  if (/mac/i.test(os)) return "squirrel"
+  if (/Linux|X11|CrOS/.test(os)) return "fcitx5"
+  return "weasel"
+}
 export type Support = "supported" | "unsupported" | "unverified"
 export type Base = "surface" | "text" | "accent"
 export const BASES: readonly Base[] = ["surface", "text", "accent"]
@@ -180,9 +195,10 @@ export const isSavedTheme = (t: unknown): boolean => {
   return typeof savedAt === "string" && isValidSource(source, RULES)
 }
 
-export function initialState(store: KeyValueStore | null, catalog: ThemeSource[] = CATALOG): EditorState {
+// startId:从首页带来的目录主题 id(`?from=<id>`)。找不到就用目录第一套,不报错。
+export function initialState(store: KeyValueStore | null, catalog: ThemeSource[] = CATALOG, startId?: string | null): EditorState {
   const loaded = loadSaved(store, isSavedTheme)
-  const start = catalog[0]
+  const start = (startId ? catalog.find((t) => t.id === startId) : undefined) ?? catalog[0]
   return {
     theme: structuredCopy(start),
     origin: { kind: "catalog", id: start.id },
@@ -193,6 +209,11 @@ export function initialState(store: KeyValueStore | null, catalog: ThemeSource[]
 
 function structuredCopy(t: ThemeSource): ThemeSource {
   return JSON.parse(JSON.stringify(t)) as ThemeSource
+}
+
+// 从地址的查询串里取 `from`。只读 location.search,不发请求。
+export function startIdFromSearch(search: string): string | null {
+  return new URLSearchParams(search).get("from")
 }
 
 export function startFrom(state: EditorState, theme: ThemeSource, origin: Origin): EditorState {

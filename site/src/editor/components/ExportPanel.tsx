@@ -4,7 +4,7 @@ import { useState } from "react"
 
 import { Alert } from "@/components/ui/alert"
 import { Button } from "@/components/ui/button"
-import { exportFiles, type ExportFile, type ThemeSource } from "../model.ts"
+import { exportFiles, type ExportFile, type Platform, type ThemeSource } from "../model.ts"
 import { useT } from "../i18n.tsx"
 
 export function downloadText(fileName: string, text: string) {
@@ -31,22 +31,36 @@ export async function copyText(text: string): Promise<boolean> {
   }
 }
 
-export function ExportPanel({ theme, hasFailures }: { theme: ThemeSource; hasFailures: boolean }) {
+// target:预览与导出的目标平台。它对应的文件排在最前并标出来;onExported:下载或复制过一次文件时通知引导带。
+export function ExportPanel({ theme, hasFailures, target, onExported }: { theme: ThemeSource; hasFailures: boolean; target?: Platform; onExported?: () => void }) {
   const t = useT()
-  const files = exportFiles(theme)
+  const all = exportFiles(theme)
+  // 目标平台的文件排最前(稳定排序,其余保持原来的顺序)。
+  const files = target ? [...all.filter((f) => f.platform === target), ...all.filter((f) => f.platform !== target)] : all
   const [copied, setCopied] = useState<string | null>(null)
   const [fallback, setFallback] = useState<string | null>(null)
+  // 下载或复制后,把"放哪儿、怎么生效"那一行点亮一次,指向下一步;n 每次加一,让同一个文件再来一次也能重播。
+  const [nudge, setNudge] = useState<{ id: string; n: number } | null>(null)
+  const point = (id: string) => {
+    setNudge((cur) => ({ id, n: (cur?.n ?? 0) + 1 }))
+    onExported?.()
+  }
 
-  const download = (file: ExportFile) => downloadText(file.fileName, file.text)
+  const download = (file: ExportFile) => {
+    downloadText(file.fileName, file.text)
+    point(file.id)
+  }
   const downloadAll = () => {
     // 依次触发,浏览器可能要求允许多次下载。
-    files.forEach((file, i) => setTimeout(() => download(file), i * 300))
+    files.forEach((file, i) => setTimeout(() => downloadText(file.fileName, file.text), i * 300))
+    point(files[0].id)
   }
   const copy = async (file: ExportFile) => {
     const ok = await copyText(file.text)
     if (ok) {
       setFallback(null)
       setCopied(file.id)
+      point(file.id)
     } else {
       setCopied(null)
       setFallback(file.id)
@@ -59,7 +73,7 @@ export function ExportPanel({ theme, hasFailures }: { theme: ThemeSource; hasFai
   }
 
   return (
-    <div className="grid gap-4">
+    <div className="grid gap-3">
       {hasFailures ? <Alert>{t("export.warning")}</Alert> : null}
       <div className="flex flex-wrap items-center gap-3">
         <Button variant="default" onClick={downloadAll} aria-describedby="download-all-note">
@@ -69,25 +83,34 @@ export function ExportPanel({ theme, hasFailures }: { theme: ThemeSource; hasFai
           {t("export.allNote")}
         </span>
       </div>
-      <ul className="grid gap-3">
+      <ul className="m-0 grid list-none gap-2 p-0">
         {files.map((file) => (
-          <li key={file.id} className="grid gap-2 rounded-[6px] border border-line p-3">
-            <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h3 className="font-display text-sm font-semibold text-ink">{t(`export.file.${file.id}`)}</h3>
-              <span className="break-all font-mono text-xs text-mute">
-                {file.fileName} → {file.path}
-              </span>
+          <li key={file.id} className="ed-file grid gap-1.5 rounded-[6px] border border-line p-2.5" data-target={target && file.platform === target ? "" : undefined}>
+            <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+              <h3 className="font-display text-sm font-semibold text-ink">
+                {t(`export.file.${file.id}`)}
+                {target && file.platform === target ? <small className="ed-target">{t("export.target")}</small> : null}
+              </h3>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <Button size="sm" onClick={() => download(file)}>
+                  {t("export.download")} {file.fileName}
+                </Button>
+                <Button size="sm" variant="outline" onClick={() => copy(file)}>
+                  {t("export.copy")}
+                </Button>
+                {copied === file.id ? (
+                  <span key={nudge?.n} role="status" className="ed-rise self-center text-xs text-ink">
+                    {t("export.copied")}
+                  </span>
+                ) : null}
+              </div>
             </div>
-            <p className="text-xs text-mute">{where(file)}</p>
-            <div className="flex flex-wrap gap-2">
-              <Button size="sm" onClick={() => download(file)}>
-                {t("export.download")} {file.fileName}
-              </Button>
-              <Button size="sm" variant="outline" onClick={() => copy(file)}>
-                {t("export.copy")}
-              </Button>
-              {copied === file.id ? <span role="status" className="self-center text-xs text-ink">{t("export.copied")}</span> : null}
-            </div>
+            <p className="break-all font-mono text-[0.7rem] text-mute">
+              {file.fileName} → {file.path}
+            </p>
+            <p key={nudge?.id === file.id ? nudge.n : 0} className={`text-xs text-mute${nudge?.id === file.id ? " ed-nudge" : ""}`}>
+              {where(file)}
+            </p>
             {fallback === file.id ? (
               <div className="grid gap-1">
                 <p role="status" className="text-xs text-ink">

@@ -7,12 +7,14 @@ import { useT } from "../i18n.tsx"
 export function SavedPanel({
   notices,
   message,
+  messageKey = 0,
   canSaveInPlace,
   onSave,
   onSaveAsNew,
 }: {
   notices: Notice[]
   message: string | null
+  messageKey?: number
   canSaveInPlace: boolean
   onSave: () => void
   onSaveAsNew: () => void
@@ -31,7 +33,7 @@ export function SavedPanel({
           {t("saved.saveAsNew")}
         </Button>
       </div>
-      {message ? <p role="status" className="text-sm text-ink">{message}</p> : null}
+      {message ? <p key={messageKey} role="status" className="ed-rise text-sm text-ink">{message}</p> : null}
     </div>
   )
 }

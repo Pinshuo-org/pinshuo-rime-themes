@@ -50,6 +50,7 @@ function expandedKeys(): string[] {
   for (const p of PLATFORMS) out.push(`previews.${p}`, `export.where.${p}`)
   out.push("export.where.source")
   for (const id of ["weasel", "squirrel", "fcitx5Light", "fcitx5Dark", "source"]) out.push(`export.file.${id}`)
+  for (const id of ["start", "edit", "check", "export"]) out.push(`guide.step.${id}`)
   for (const k of engineKeys("source.ts")) out.push(`error.${k}`)
   // writeFailed 是保存失败的原因(显示为 saved.reasonWriteFailed),不是存储通知,所以不展开为 storage.*。
   for (const k of engineKeys("storage.ts").filter((k) => k !== "writeFailed")) out.push(`storage.${k}`)

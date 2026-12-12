@@ -7,7 +7,7 @@ import type { Roles } from "@/lib/theme-engine/color.ts"
 import type { PreviewStyle } from "../model.ts"
 import { useT } from "../i18n.tsx"
 
-export function CandidateWindow({ roles, style, layout, title, face }: { roles: Roles; style: PreviewStyle; layout: "horizontal" | "vertical" | "stacked" | "linear"; title: string; face: "light" | "dark" }) {
+export function CandidateWindow({ roles, style, layout, title, face, transitionName }: { roles: Roles; style: PreviewStyle; layout: "horizontal" | "vertical" | "stacked" | "linear"; title: string; face: "light" | "dark"; transitionName?: string }) {
   const t = useT()
   const vars = {
     "--pv-surface": roles.surface,
@@ -23,6 +23,7 @@ export function CandidateWindow({ roles, style, layout, title, face }: { roles: 
     "--pv-gap": `${style.spacing}px`,
     "--pv-shadow": `${style.shadow}px`,
     "--pv-scale": String(style.fontScale),
+    viewTransitionName: transitionName,
   } as CSSProperties
   return (
     <figure className="grid gap-1" data-face={face}>

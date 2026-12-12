@@ -1,5 +1,5 @@
 /* 编辑器专用样式(任务 5.1)。只由 /editor/<locale>/ 导入,不进任何 /<locale>/ 页面(tests/built-checks 检查)。
-   颜色和字体取自 DESIGN.md 的令牌;用 light-dark(),跟随系统的明暗(编辑器页没有 mode.js)。
+   颜色和字体取自 DESIGN.md 的令牌;用 light-dark(),明暗跟随系统,或跟随语言页存下的选择(同一个 /mode.js 写 data-mode,和语言页一样)。
    没有 Tailwind 的 preflight:只导入 theme 和 utilities。 */
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
@@ -41,6 +41,12 @@
 
 :root {
   color-scheme: light dark;
+}
+:root[data-mode="light"] {
+  color-scheme: light;
+}
+:root[data-mode="dark"] {
+  color-scheme: dark;
 }
 
 /* 没有 preflight,这里只补 box-sizing:w-full 加 px-4 时,内边距要算进宽度里,否则页面会比视口宽。 */
@@ -131,4 +137,407 @@ body {
 }
 .pv-win li.on {
   border-radius: var(--pv-hi-radius);
+}
+
+/* ── 工作台布局(预览优先) ────────────────────────────────────────────────
+   顶部是一条预览横带(平台标签 + 浅色、深色两个候选窗),下面是工作区:四列面板,每个面板可展开/收起。
+   ≥80rem:页面撑满视口,工作区的四列各自滚动,所有控件都在一屏里。
+   窄屏:单列,顺序是 选主题 → 预览 → 颜色 → 预设 → 对比度 → 导出 → 平台支持 → 保存 → 导入。 */
+.ed-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1rem;
+  width: 100%;
+  min-height: 100dvh;
+  padding: 1rem;
+}
+/* 没有 preflight:浏览器给标题、段落、列表、fieldset 的默认外边距和缩进会把一屏的布局撑开。用 :where() 把它们归零(零优先级,Tailwind 工具类仍然能覆盖)。 */
+:where(h1, h2, h3, p, ul, ol, figure, fieldset, legend) {
+  margin: 0;
+}
+:where(ul, ol) {
+  padding: 0;
+  list-style: none;
+}
+:where(fieldset) {
+  min-width: 0;
+}
+.ed-head {
+  display: grid;
+  gap: 0.25rem;
+}
+.ed-work,
+.ed-col {
+  display: contents;
+}
+.ed-start { order: 1; }
+.ed-stage { order: 2; }
+.ed-colors { order: 3; }
+.ed-presets { order: 4; }
+.ed-contrast { order: 5; }
+.ed-export { order: 6; }
+.ed-support { order: 7; }
+.ed-saved { order: 8; }
+.ed-import { order: 9; }
+.ed-stage,
+.ed-col > * {
+  min-width: 0;
+}
+
+/* 预览横带。样式只由舞台自己的宽度决定(容器查询):≥56rem 时左边是标题和竖排的平台标签,右边两个窗并排;
+   36–56rem 时标签横排在上、两个窗并排;更窄时全部竖排。 */
+.ed-stage {
+  container-type: inline-size;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: var(--color-drawer);
+  padding: 0.75rem 1rem 1rem;
+}
+.pv-tabs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem 1.25rem;
+}
+.pv-side {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+}
+.pv-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.pv-tablist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.pv-tablist [role="tab"] {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--color-line);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-mute);
+  font: inherit;
+  font-size: 0.875rem;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    color 0.15s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.pv-tablist [role="tab"]:hover {
+  color: var(--color-ink);
+}
+.pv-tablist [role="tab"][aria-selected="true"] {
+  border-color: var(--color-brass);
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.pv-tablist [role="tab"]:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+}
+.pv-grid {
+  display: grid;
+  gap: 0.75rem 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+}
+@container (min-width: 36rem) {
+  .pv-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (min-width: 56rem) {
+  .pv-tabs {
+    grid-template-columns: 11rem minmax(0, 1fr);
+  }
+  .pv-tablist {
+    flex-direction: column;
+    flex-wrap: nowrap;
+  }
+}
+/* 没有 preflight,figure 带浏览器默认外边距,会把样张推歪。 */
+.pv-grid figure {
+  margin: 0;
+}
+.ed-stage .pv-win {
+  font-size: calc(clamp(0.95rem, 1.45cqi, 1.3rem) * var(--pv-scale));
+  padding: 0.4em;
+}
+.ed-stage .pv-win li {
+  padding: 3px 8px;
+}
+.ed-stage .pv-win li b,
+.ed-stage .pv-win li em,
+.ed-stage .pv-top {
+  font-size: 0.75rem;
+}
+
+/* 可展开的面板:标题是按钮,箭头用 CSS 画(不用图标字符)。 */
+.ed-fold-title {
+  margin: 0;
+}
+.ed-fold {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  /* 右边留 0.25rem:旋转 45° 的箭头对角线会比 0.5rem 的盒子多伸出约 2px,没有这点余量就会被判为溢出。 */
+  padding: 0 0.25rem 0 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.ed-fold::after {
+  content: "";
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-right: 2px solid var(--color-mute);
+  border-bottom: 2px solid var(--color-mute);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ed-fold[aria-expanded="false"]::after {
+  transform: translateX(-2px) rotate(-45deg);
+}
+.ed-fold:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.ed-fold-body {
+  margin-top: 0.75rem;
+}
+.ed-fold-body[hidden] {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ed-fold::after {
+    transition: none;
+  }
+}
+
+@media (min-width: 80rem) {
+  .ed-shell {
+    grid-template-rows: auto auto minmax(0, 1fr);
+    gap: 0.75rem;
+    height: 100dvh;
+    min-height: 0;
+    padding: 0.75rem 1rem 1rem;
+    overflow: hidden;
+  }
+  .ed-head {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 1.25rem;
+  }
+  .ed-work {
+    display: grid;
+    grid-template-columns: minmax(13rem, 15rem) minmax(24rem, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);
+    gap: 1rem;
+    min-height: 0;
+  }
+  .ed-col {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 0.25rem;
+  }
+  .ed-stage {
+    order: 0;
+  }
+  .ed-col > * {
+    order: 0;
+  }
+}
+
+/* 浏览器自带的部分也取自调色板:选中文字、滚动条。 */
+::selection {
+  background: var(--color-brass);
+  color: var(--color-on-brass);
+}
+.ed-col {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line) transparent;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* 换主题或换预设时,六个候选窗从旧位置移到新位置(各自有 view-transition-name)。
+   根快照不做动画,免得整页跟着淡入淡出;时长 0.22s,取 DESIGN.md 的 --ease。 */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+    mix-blend-mode: normal;
+  }
+  ::view-transition-group(*) {
+    animation-duration: 0.22s;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* ---------- 首次引导与反馈(只用 background-color、opacity、transform;减少动态效果时去掉位移和渐变) ---------- */
+
+/* 引导带:四步一行,当前步用黄铜标出;窄屏换行。 */
+.ed-guide {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  font-size: 0.85rem;
+}
+.ed-guide ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+}
+.ed-guide button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2rem;
+  padding: 0 0.7rem 0 0.35rem;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-mute);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ed-guide button:hover {
+  border-color: var(--color-brass);
+  color: var(--color-ink);
+}
+.ed-guide button:focus-visible {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 2px;
+}
+.ed-guide li[data-state="current"] button {
+  border-color: var(--color-brass);
+  background: var(--color-brass);
+  color: var(--color-on-brass);
+  font-weight: 600;
+}
+.ed-guide li[data-state="done"] button {
+  color: var(--color-ink);
+}
+.ed-guide-mark {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1.3rem;
+  height: 1.3rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1;
+}
+/* 完成的标记是 CSS 画的对勾,不用图标字符。 */
+.ed-guide li[data-state="done"] .ed-guide-mark {
+  border-color: var(--color-brass);
+}
+.ed-guide li[data-state="done"] .ed-guide-mark::after {
+  content: "";
+  width: 0.28rem;
+  height: 0.55rem;
+  margin-top: -0.12rem;
+  border-right: 2px solid var(--color-brass);
+  border-bottom: 2px solid var(--color-brass);
+  transform: rotate(45deg);
+}
+.ed-guide-next {
+  flex: 1 1 22rem;
+  max-width: 60ch;
+  color: var(--color-mute);
+  font-size: 0.8rem;
+}
+
+/* 导出:目标平台的文件有一个小标记和一层很淡的黄铜底色。 */
+.ed-target {
+  margin-left: 0.5rem;
+  color: var(--color-brass);
+  font-size: 0.72rem;
+  font-weight: 400;
+}
+.ed-file[data-target] {
+  border-color: var(--color-brass);
+  background: color-mix(in srgb, var(--color-brass) 7%, transparent);
+}
+
+/* "放哪儿、怎么生效"那一行:下载或复制后淡出一层黄铜底色;减少动态效果时底色保持不动。 */
+.ed-nudge {
+  border-radius: 4px;
+  animation: ed-nudge 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes ed-nudge {
+  from {
+    background: color-mix(in srgb, var(--color-brass) 26%, transparent);
+  }
+}
+/* 对比度:通过与否变了的那一行,同样淡出一次。 */
+.ed-flip {
+  animation: ed-nudge 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+/* "已复制""已保存":落下 4px 并淡入。 */
+.ed-rise {
+  animation: ed-rise 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes ed-rise {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+/* 改基色时候选窗的颜色渐变过去,不逐键硬切。 */
+@media (prefers-reduced-motion: no-preference) {
+  .pv-win,
+  .pv-win li,
+  .pv-win li b,
+  .pv-win li em,
+  .pv-top {
+    transition:
+      background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+      color 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ed-guide button {
+    transition: none;
+  }
+  .ed-rise,
+  .ed-flip {
+    animation: none;
+  }
+  .ed-nudge {
+    animation: none;
+    background: color-mix(in srgb, var(--color-brass) 14%, transparent);
+  }
 }

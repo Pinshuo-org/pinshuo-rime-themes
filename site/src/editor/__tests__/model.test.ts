@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest"
 
 import { CATALOG } from "../catalog.ts"
 import { RULES } from "../../lib/theme-engine/rules.ts"
-import { contrastRows, exportFiles, groupOptions, hasFailures, importText, initialState, isSquirrelOnly, normalizeColor, previewStyle, saveCurrent, setBase, setPreset, startFrom, supportOf } from "../model.ts"
+import { contrastRows, exportFiles, groupOptions, hasFailures, importText, initialState, startIdFromSearch, isSquirrelOnly, normalizeColor, previewStyle, saveCurrent, setBase, setPreset, startFrom, supportOf } from "../model.ts"
 import { contrastHex } from "../../lib/theme-engine/color.ts"
 import { exportAll } from "../../lib/theme-engine/export.ts"
 import { writeSource } from "../../lib/theme-engine/source.ts"
@@ -23,6 +23,20 @@ describe("colour input", () => {
     expect(normalizeColor("#1E66F5")).toBe("#1e66f5")
     expect(normalizeColor(" #abcdef ")).toBe("#abcdef")
     for (const bad of ["", "abc", "#abc", "#gggggg", "rgb(1,2,3)", "#1234567"]) expect(normalizeColor(bad)).toBeNull()
+  })
+})
+
+describe("starting from a homepage theme (?from=)", () => {
+  it("starts from the named catalog theme", () => {
+    const id = CATALOG[5].id
+    const s = initialState(memory(null), CATALOG, startIdFromSearch(`?from=${id}`))
+    expect(s.theme).toEqual(CATALOG[5])
+    expect(s.origin).toEqual({ kind: "catalog", id })
+  })
+  it("falls back to the first catalog theme for a missing or unknown id", () => {
+    for (const search of ["", "?from=", "?from=no-such-theme", "?other=1"]) {
+      expect(initialState(memory(null), CATALOG, startIdFromSearch(search)).theme).toEqual(CATALOG[0])
+    }
   })
 })
 

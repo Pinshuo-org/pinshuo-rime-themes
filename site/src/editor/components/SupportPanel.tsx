@@ -1,22 +1,16 @@
 // 平台支持表:每个选项对三个平台的支持情况,以及当前目标平台(决定预览和导出的是哪一套)。
-import { Button } from "@/components/ui/button"
 import { GROUP_ORDER, groupOptions, PLATFORMS, supportOf, type Platform } from "../model.ts"
 import { useT } from "../i18n.tsx"
 
 const NAME: Record<Platform, string> = { weasel: "Weasel", squirrel: "Squirrel", fcitx5: "fcitx5" }
 
-export function SupportPanel({ target, onTarget }: { target: Platform; onTarget: (p: Platform) => void }) {
+export function SupportPanel({ target }: { target: Platform }) {
   const t = useT()
   return (
     <div className="grid gap-4">
-      <div className="flex flex-wrap items-center gap-2" role="group" aria-label={t("support.target")}>
-        <span className="text-sm text-ink">{t("support.target")}:</span>
-        {PLATFORMS.map((p) => (
-          <Button key={p} size="sm" variant={p === target ? "default" : "outline"} aria-pressed={p === target} onClick={() => onTarget(p)}>
-            {NAME[p]}
-          </Button>
-        ))}
-      </div>
+      <p className="text-sm text-ink">
+        {t("support.target")}: <strong className="font-semibold">{NAME[target]}</strong>
+      </p>
       {target === "fcitx5" ? (
         <div className="grid gap-1 rounded-[6px] border border-line p-3 text-sm text-ink">
           <p>{t("support.explain")}</p>
