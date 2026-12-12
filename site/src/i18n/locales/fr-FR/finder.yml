@@ -27,3 +27,6 @@ byColor: "Trié par proximité avec {hex}"
 emptyTitle: "Aucun résultat pour « {q} »"
 emptyHint: "Essayez le nom ou l'identifiant d'un thème, une famille de couleur (sarcelle, bleu, rouge…) ou un code hexadécimal commençant par #."
 reset: "Réinitialiser les filtres"
+guide:
+  try: "Pas sûr de par où commencer ? Essayez"
+  next: "Ouvrez ensuite un tiroir pour le voir en clair et en sombre, puis récupérez le fichier pour votre système."

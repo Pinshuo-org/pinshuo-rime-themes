@@ -5,6 +5,8 @@ wall:
   contrast: "Contraste do texto {r}"
   contrastShort: "Contraste"
   downloads: "Baixar {name}"
+  edit: "Editar {name} no editor"
+  editShort: "Editar"
 detail:
   close: "Fechar a gaveta"
   prev: "Tema anterior"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux claro"
   linuxDark: "Linux escuro"
   installTitle: "Como instalar"
+  openInEditor: "Abrir no editor"
   shareLink: "Copiar link deste tema"
+  yours: "Seu sistema"

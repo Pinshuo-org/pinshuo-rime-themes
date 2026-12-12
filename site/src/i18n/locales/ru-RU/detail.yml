@@ -5,6 +5,8 @@ wall:
   contrast: "Контраст текста {r}"
   contrastShort: "Контраст"
   downloads: "Скачать {name}"
+  edit: "Изменить {name} в редакторе"
+  editShort: "Изменить"
 detail:
   close: "Закрыть панель"
   prev: "Предыдущая тема"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux, светлая"
   linuxDark: "Linux, тёмная"
   installTitle: "Как установить"
+  openInEditor: "Открыть в редакторе"
   shareLink: "Копировать ссылку на эту тему"
+  yours: "Ваша система"

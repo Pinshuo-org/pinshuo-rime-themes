@@ -459,6 +459,58 @@ main,
   font-size: 0.85rem;
 }
 
+/* ---------- start-here guide ---------- */
+
+.guide {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin: 12px 0 0;
+  view-transition-name: guide;
+}
+.guide[hidden] {
+  display: none;
+}
+.guide p,
+.empty .guide-try {
+  margin: 0;
+}
+.guide-try {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+.guide-next {
+  flex: 1 1 24ch;
+  max-width: 70ch;
+  color: var(--mute);
+  font-size: 0.85rem;
+}
+.try,
+.empty button.try {
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: border-color 0.15s var(--ease), background-color 0.15s var(--ease);
+}
+.try:hover {
+  border-color: var(--brass);
+}
+.try:active {
+  background: var(--brass);
+  color: var(--on-brass);
+}
+
 /* ---------- the wall of drawers ---------- */
 
 .wall {
@@ -611,8 +663,10 @@ main,
   border-radius: 8px;
   transition: transform 0.2s var(--ease), border-color 0.2s var(--ease);
 }
-.drawer:hover .face {
-  transform: translateY(-1px);
+/* The drawer stays put under the pointer; its window leans out of it, as if the drawer were about to open. */
+.drawer:hover .face,
+.drawer:has(.open:focus-visible) .face {
+  transform: translateY(-3px);
 }
 
 /* Highlight whichever variant matches the active page appearance without hiding its sibling. */
@@ -822,6 +876,23 @@ main,
 .open:focus-visible {
   outline: 0;
 }
+/* A small link on the drawer face; it sits above the full-face .open button so it stays clickable. */
+.edit {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  padding: 3px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--mute);
+  font-size: 0.74rem;
+  text-decoration: none;
+}
+.edit:hover,
+.edit:focus-visible {
+  border-color: var(--brass);
+  color: var(--ink);
+}
 
 .drawer.add {
   background: transparent;
@@ -870,6 +941,22 @@ main,
 .empty button:hover,
 .tray button:hover {
   border-color: var(--brass);
+}
+.tray-actions a {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 14px;
+  border: 1px solid var(--brass);
+  border-radius: 8px;
+  color: var(--brass);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tray-actions a:hover {
+  background: var(--brass);
+  color: var(--on-brass);
 }
 .tray button.solid {
   background: var(--brass);
@@ -1062,6 +1149,7 @@ main,
 .take-links a {
   display: grid;
   place-items: center;
+  gap: 2px;
   min-height: 42px;
   padding: 6px 10px;
   border: 1px solid var(--brass);
@@ -1098,6 +1186,52 @@ main,
 .how code {
   color: var(--ink);
   font-size: 0.78rem;
+}
+
+/* The visitor's own system: its downloads come first and carry a small mark; its install step is marked the same way. */
+.yours {
+  display: none;
+  font-size: 0.72rem;
+  font-weight: 400;
+}
+[data-yours] .yours {
+  display: inline;
+}
+.take-links a[data-yours] {
+  order: -1;
+  background: color-mix(in srgb, var(--brass) 10%, transparent);
+}
+.take-links a[data-yours]:hover {
+  background: var(--brass);
+}
+.how li[data-yours] .yours {
+  grid-column: 2;
+  color: var(--brass);
+}
+.how li {
+  padding-block: 3px;
+  border-radius: 6px;
+}
+.how li.nudge {
+  animation: nudge 0.6s var(--ease);
+}
+@keyframes nudge {
+  from {
+    background: color-mix(in srgb, var(--brass) 26%, transparent);
+  }
+}
+
+/* Copy feedback: the swatch pops once, the share button takes the brass border for the moment the label says "copied". */
+.hex.copied i {
+  animation: swatch-pop 0.22s var(--ease);
+}
+@keyframes swatch-pop {
+  40% {
+    transform: scale(1.35);
+  }
+}
+.tray button.copied {
+  border-color: var(--brass);
 }
 
 /* ---------- install ---------- */
@@ -1166,6 +1300,51 @@ main,
 ::view-transition-group(specimen) {
   animation-duration: 0.36s;
 }
+::view-transition-group(guide) {
+  animation-duration: 0.2s;
+}
+
+/* Light/dark swap: the new colourway fades in over the old one, so the wall does not flash. */
+:root[data-vt="mode"]::view-transition-group(root) {
+  animation-duration: 0.22s;
+}
+:root[data-vt="mode"]::view-transition-new(root) {
+  animation: vt-in 0.22s var(--ease) both;
+}
+@keyframes vt-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* The tray's candidate drop: the pre-edit text appears, then the candidates fall into place one after another and the
+   highlight lands on the first. It starts once the drawer's window has grown (--drop-base) and plays once per opening. */
+.tray.drop .spec-win .pre {
+  animation: spec-pre 0.24s var(--ease) var(--drop-base, 0ms) both;
+}
+.tray.drop .spec-win li {
+  animation: spec-drop 0.28s var(--ease) calc(var(--drop-base, 0ms) + 90ms + var(--i, 0) * 40ms) both;
+}
+.spec-win li:nth-child(2) {
+  --i: 1;
+}
+.spec-win li:nth-child(3) {
+  --i: 2;
+}
+.spec-win li:nth-child(n + 4) {
+  --i: 3;
+}
+@keyframes spec-pre {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+@keyframes spec-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
 
 @supports not (view-transition-name: x) {
   .tray[open] {
@@ -1180,6 +1359,16 @@ main,
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .tray.drop .spec-win .pre,
+  .tray.drop .spec-win li,
+  .hex.copied i {
+    animation: none;
+  }
+  /* The install step is still pointed at, but statically: a tint that stays until the next download or close. */
+  .how li.nudge {
+    animation: none;
+    background: color-mix(in srgb, var(--brass) 14%, transparent);
+  }
   *,
   *::before,
   *::after {

@@ -5,6 +5,8 @@ wall:
   contrast: "Textkontrast {r}"
   contrastShort: "Kontrast"
   downloads: "{name} herunterladen"
+  edit: "{name} im Editor bearbeiten"
+  editShort: "Bearbeiten"
 detail:
   close: "Schublade schließen"
   prev: "Vorheriges Design"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux hell"
   linuxDark: "Linux dunkel"
   installTitle: "So wird installiert"
+  openInEditor: "Im Editor öffnen"
   shareLink: "Link zu diesem Design kopieren"
+  yours: "Dein System"

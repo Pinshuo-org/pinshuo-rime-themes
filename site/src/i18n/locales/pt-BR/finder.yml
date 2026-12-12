@@ -27,3 +27,6 @@ byColor: "Ordenado pela proximidade de {hex}"
 emptyTitle: "Nada corresponde a “{q}”"
 emptyHint: "Tente o nome ou o id de um tema, uma família de cor (turquesa, azul, vermelho…) ou um hex que comece com #."
 reset: "Limpar filtros"
+guide:
+  try: "Sem saber por onde começar? Experimente"
+  next: "Depois abra uma gaveta para ver o tema no claro e no escuro e baixe o arquivo do seu sistema."

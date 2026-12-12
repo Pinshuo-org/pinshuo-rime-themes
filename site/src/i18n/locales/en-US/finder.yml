@@ -27,3 +27,6 @@ byColor: "Sorted by closeness to {hex}"
 emptyTitle: "Nothing matches “{q}”"
 emptyHint: "Try a theme's name or id, a colour family (teal, blue, red…), or a hex colour that starts with #."
 reset: "Clear filters"
+guide:
+  try: "Not sure where to start? Try"
+  next: "Then pull a drawer open to see it in light and dark, and take the file for your system."

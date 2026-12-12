@@ -5,6 +5,8 @@ wall:
   contrast: "Text contrast {r}"
   contrastShort: "Contrast"
   downloads: "Download {name}"
+  edit: "Edit {name} in the editor"
+  editShort: "Edit"
 detail:
   close: "Close the drawer"
   prev: "Previous theme"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux light"
   linuxDark: "Linux dark"
   installTitle: "How to install"
+  openInEditor: "Open in editor"
   shareLink: "Copy link to this theme"
+  yours: "Your system"

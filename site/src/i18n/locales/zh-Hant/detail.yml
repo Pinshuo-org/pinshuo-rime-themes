@@ -5,6 +5,8 @@ wall:
   contrast: "文字對比度 {r}"
   contrastShort: "對比度"
   downloads: "下載 {name}"
+  edit: "在編輯器中修改 {name}"
+  editShort: "編輯"
 detail:
   close: "關上抽屜"
   prev: "上一套"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux 淺色"
   linuxDark: "Linux 深色"
   installTitle: "安裝方法"
+  openInEditor: "在編輯器中開啟"
   shareLink: "複製這一套的連結"
+  yours: "你的系統"

@@ -5,6 +5,8 @@ wall:
   contrast: "文字のコントラスト {r}"
   contrastShort: "コントラスト"
   downloads: "{name} をダウンロード"
+  edit: "{name} をエディターで編集"
+  editShort: "編集"
 detail:
   close: "パネルを閉じる"
   prev: "前のテーマ"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux ライト"
   linuxDark: "Linux ダーク"
   installTitle: "インストール方法"
+  openInEditor: "エディターで開く"
   shareLink: "このテーマへのリンクをコピー"
+  yours: "お使いの環境"

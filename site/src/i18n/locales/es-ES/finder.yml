@@ -27,3 +27,6 @@ byColor: "Ordenado por cercanía a {hex}"
 emptyTitle: "Ningún resultado para «{q}»"
 emptyHint: "Prueba con el nombre o el id de un tema, una familia de color (verde azulado, azul, rojo…) o un código hex que empiece por #."
 reset: "Quitar filtros"
+guide:
+  try: "¿No sabes por dónde empezar? Prueba"
+  next: "Luego abre un cajón para verlo en claro y en oscuro, y llévate el archivo para tu sistema."

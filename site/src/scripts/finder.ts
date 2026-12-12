@@ -49,6 +49,7 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
   const status = form.querySelector<HTMLElement>("#status")!
   const chips = [...form.querySelectorAll<HTMLButtonElement>(".chip")]
   const modeButtons = [...form.querySelectorAll<HTMLButtonElement>(".swap button")]
+  const guide = document.querySelector<HTMLElement>("[data-guide]")
   const empty = document.querySelector<HTMLElement>("[data-empty]")!
   const emptyTitle = empty.querySelector<HTMLElement>("[data-empty-title]")!
   const items = [...wall.querySelectorAll<HTMLLIElement>("li.drawer[data-id]")]
@@ -58,7 +59,7 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)")
   const dark = matchMedia("(prefers-color-scheme: dark)")
 
-  const state = { q: "", hues: new Set<string>(), sort: "mixed" as SortKey }
+  const state = { q: "", hues: new Set<string>(), sort: "mixed" as SortKey, learned: false }
   const labOf = new Map<HTMLLIElement, { l: [number, number, number]; d: [number, number, number] }>()
   for (const li of items) labOf.set(li, { l: hexToOklab(li.dataset.accentL!), d: hexToOklab(li.dataset.accentD!) })
   const byId = new Map(items.map((li) => [li.dataset.id!, li]))
@@ -82,7 +83,13 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
       syncModeButtons()
       if (state.sort === "contrast" || colorQuery()) refresh(false)
     }
-    apply()
+    // The wall fades to the other colourway instead of flipping; without View Transitions, or with reduced motion, it flips.
+    if (mode !== currentMode() && "startViewTransition" in document && !reduceMotion.matches) {
+      root.dataset.vt = "mode"
+      const transition = (document as Document & { startViewTransition: (cb: () => void) => { finished: Promise<void> } }).startViewTransition(apply)
+      const done = () => delete root.dataset.vt
+      transition.finished.then(done, done)
+    } else apply()
   }
   for (const b of modeButtons) b.addEventListener("click", () => setMode(b.dataset.mode as Mode))
   dark.addEventListener("change", () => {
@@ -141,6 +148,8 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
     wall.append(frag)
     const filtering = state.q.trim() !== "" || state.hues.size > 0
     if (addSlot) addSlot.hidden = filtering
+    // The start-here guide steps aside once the visitor is searching or has opened a drawer, and returns when the wall is whole again.
+    if (guide) guide.hidden = filtering || state.learned
     empty.hidden = hits.size > 0
     emptyTitle.textContent = fmt(t.tEmpty!, { q: state.q.trim() })
     status.textContent = result.color
@@ -238,6 +247,17 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
     }
     refresh()
   })
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-try]")) {
+    button.addEventListener("click", () => {
+      const value = button.dataset.try!
+      q.value = value
+      state.q = value
+      state.hues.clear()
+      const c = parseColor(value)
+      if (c) pick.value = c
+      refresh()
+    })
+  }
   empty.querySelector("[data-reset]")!.addEventListener("click", () => {
     q.value = ""
     state.q = ""
@@ -271,7 +291,10 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
   }
   if (state.q || state.hues.size || state.sort !== "hue") render(compute())
 
-  initTray(items, byId, t, () => items.filter((li) => !li.hidden), currentMode)
+  initTray(items, byId, t, () => items.filter((li) => !li.hidden), currentMode, () => {
+    state.learned = true
+    if (guide) guide.hidden = true
+  })
 }
 
 // ---------- the detail tray ("the drawer pulled open") ----------
@@ -279,7 +302,21 @@ function init(form: HTMLFormElement, wall: HTMLUListElement) {
 const ROLE_ORDER = ["surface", "text", "mute", "accent", "label", "hl", "hlText", "hlMute", "border"] as const
 const VAR_OF = ["s", "t", "m", "a", "l", "h", "ht", "hm", "b"] as const
 
-function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: DOMStringMap, visible: () => HTMLLIElement[], currentMode: () => Mode) {
+type Platform = "weasel" | "squirrel" | "fcitx5"
+
+// The visitor's own system, so the matching download and install step can be marked. Phones and unknown systems get no mark.
+function detectPlatform(): Platform | null {
+  const nav = navigator as Navigator & { userAgentData?: { platform?: string; mobile?: boolean } }
+  const ua = nav.userAgent ?? ""
+  if (nav.userAgentData?.mobile || /Android|iPhone|iPad|iPod/u.test(ua)) return null
+  const os = nav.userAgentData?.platform || nav.platform || ua
+  if (/win/iu.test(os)) return "weasel"
+  if (/mac/iu.test(os)) return "squirrel"
+  if (/Linux|X11|CrOS/u.test(os)) return "fcitx5"
+  return null
+}
+
+function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: DOMStringMap, visible: () => HTMLLIElement[], currentMode: () => Mode, onOpen: () => void) {
   const found = document.querySelector<HTMLDialogElement>("[data-tray]")
   if (!found) return
   const tray: HTMLDialogElement = found
@@ -287,6 +324,11 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
   const $ = <T extends HTMLElement>(sel: string) => tray.querySelector<T>(sel)!
   let current: HTMLLIElement | null = null
   let opener: HTMLElement | null = null
+
+  // The visitor's own platform: its download links and install row are marked "your system" and the links come first.
+  const mine = detectPlatform()
+  if (mine) tray.querySelectorAll<HTMLElement>(`[data-platform="${mine}"]`).forEach((el) => el.setAttribute("data-yours", ""))
+  const live = $("[data-tray-live]")
 
   function fill(li: HTMLLIElement) {
     current = li
@@ -313,6 +355,8 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     $<HTMLAnchorElement>("[data-dl=squirrel]").href = li.dataset.dlSquirrel!
     $<HTMLAnchorElement>("[data-dl=linux-light]").href = li.dataset.dlLinuxLight!
     $<HTMLAnchorElement>("[data-dl=linux-dark]").href = li.dataset.linuxDark!
+    const editor = $<HTMLAnchorElement>("[data-editor]")
+    editor.href = `${editor.dataset.editorBase}?from=${encodeURIComponent(li.dataset.id!)}`
     tray.querySelectorAll(".idslot").forEach((el) => (el.textContent = li.dataset.id!))
   }
 
@@ -322,9 +366,16 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     const mode = currentMode()
     const face = li.querySelector<HTMLElement>(`.face[data-face="${mode}"]`) ?? li.querySelector<HTMLElement>(".face")
     const target = $<HTMLElement>(`[data-spec-win="${mode}"]`)
+    const animate = !reduceMotion.matches && !tray.open
     const openNow = () => {
       if (!tray.open) tray.showModal()
+      // The candidates drop in once per opening, after the drawer's window has grown into place. Next/previous theme does not replay it.
+      if (animate) {
+        tray.style.setProperty("--drop-base", "startViewTransition" in document && face ? "260ms" : "0ms")
+        tray.classList.add("drop")
+      }
     }
+    onOpen()
     if ("startViewTransition" in document && !reduceMotion.matches && face && !tray.open) {
       // The drawer's window and the tray's big window share one transition name, so the window grows out of its drawer.
       face.style.viewTransitionName = "specimen"
@@ -362,6 +413,7 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     else if (e.key === "ArrowRight") step(1)
   })
   tray.addEventListener("close", () => {
+    tray.classList.remove("drop")
     history.replaceState(null, "", location.pathname + location.search)
     opener?.focus()
   })
@@ -375,9 +427,29 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     const label = button.querySelector("code") ?? button
     const before = label.textContent
     label.textContent = doneLabel
-    setTimeout(() => (label.textContent = button.querySelector("code") ? before : idleLabel()), 1200)
+    live.textContent = doneLabel
+    button.classList.remove("copied")
+    void button.offsetWidth // restart the swatch pop when copied again
+    button.classList.add("copied")
+    setTimeout(() => {
+      label.textContent = button.querySelector("code") ? before : idleLabel()
+      button.classList.remove("copied")
+      live.textContent = ""
+    }, 1200)
   }
   tray.querySelectorAll<HTMLButtonElement>(".hex").forEach((btn) => btn.addEventListener("click", () => void copy(btn.dataset.value!, btn, () => "", t.tCopied!)))
+  // After a download starts, point at the install step for that platform: a brass tint that fades once (static with reduced motion).
+  tray.querySelectorAll<HTMLAnchorElement>("[data-dl]").forEach((link) =>
+    link.addEventListener("click", () => {
+      const row = tray.querySelector<HTMLElement>(`.how li[data-platform="${link.dataset.platform}"]`)
+      if (!row) return
+      row.classList.remove("nudge")
+      void row.offsetWidth
+      row.classList.add("nudge")
+      row.scrollIntoView({ block: "nearest", behavior: reduceMotion.matches ? "auto" : "smooth" })
+    })
+  )
+  tray.addEventListener("close", () => tray.querySelectorAll(".how .nudge").forEach((el) => el.classList.remove("nudge")))
   const share = $<HTMLButtonElement>("[data-share]")
   const shareLabel = share.textContent!
   share.addEventListener("click", () => void copy(location.href, share, () => shareLabel, t.tCopied!))
@@ -385,6 +457,7 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
   const hash = decodeURIComponent(location.hash.slice(1))
   const fromHash = byId.get(hash)
   if (fromHash) {
+    onOpen()
     fill(fromHash)
     tray.showModal()
   }

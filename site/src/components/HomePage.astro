@@ -49,6 +49,8 @@ const haystack = (theme: Theme) =>
     .join(" ")
     .toLowerCase()
 
+// Examples that always match: a colour family word, an exact colour, and a theme id.
+const guideExamples = ["teal", "#0e7d73", "github"]
 const previewWords = t.detail.candidates.slice(0, 4)
 const previewComments = t.detail.comments
 const idSlot = (text: string) =>
@@ -135,6 +137,16 @@ const idSlot = (text: string) =>
         </div>
         <p class="status" id="status" role="status" aria-live="polite">{fmt(t.finder.shownAll, { b: total })}</p>
       </form>
+
+      <div class="guide js-only" data-guide>
+        <p class="guide-try">
+          <span>{t.finder.guide.try}</span>
+          {guideExamples.map((example) => (
+            <button type="button" class="try" data-try={example}>{example}</button>
+          ))}
+        </p>
+        <p class="guide-next">{t.finder.guide.next}</p>
+      </div>
 
       <p class="note">{t.detail.previewNote}</p>
 
@@ -227,6 +239,7 @@ const idSlot = (text: string) =>
                   <span class="ratio-l">{theme.light.textContrast.toFixed(1)}</span>
                   <span class="ratio-d">{theme.dark.textContrast.toFixed(1)}</span>
                 </span>
+                <a class="edit js-only" href={`/editor/${locale}/?from=${encodeURIComponent(theme.id)}`} aria-label={fmt(t.wall.edit, { name })}>{t.wall.editShort}</a>
               </div>
               <button type="button" class="open js-only" data-open={theme.id} aria-haspopup="dialog">
                 <span class="vh">{fmt(t.wall.open, { name })}</span>
@@ -244,6 +257,12 @@ const idSlot = (text: string) =>
       <div class="empty js-only" data-empty hidden>
         <p class="empty-title" data-empty-title></p>
         <p>{t.finder.emptyHint}</p>
+        <p class="guide-try">
+          <span>{t.finder.guide.try}</span>
+          {guideExamples.map((example) => (
+            <button type="button" class="try" data-try={example}>{example}</button>
+          ))}
+        </p>
         <button type="button" data-reset>{t.finder.reset}</button>
       </div>
     </section>
@@ -265,6 +284,7 @@ const idSlot = (text: string) =>
 
   <dialog class="tray js-only" id="tray" aria-labelledby="tray-title" data-tray>
     <div class="tray-inner">
+      <p class="vh" role="status" data-tray-live></p>
       <header class="tray-head">
         <div class="tray-title">
           <h2 id="tray-title" data-tray-name></h2>
@@ -274,6 +294,7 @@ const idSlot = (text: string) =>
         <div class="tray-actions">
           <button type="button" data-prev>{t.detail.prev}</button>
           <button type="button" data-next>{t.detail.next}</button>
+          <a data-editor href={`/editor/${locale}/`} data-editor-base={`/editor/${locale}/`}>{t.detail.openInEditor}</a>
           <button type="button" data-share>{t.detail.shareLink}</button>
           <button type="button" data-close class="solid">{t.detail.close}</button>
         </div>
@@ -327,19 +348,20 @@ const idSlot = (text: string) =>
         <section class="take" aria-labelledby="take-title">
           <h3 id="take-title">{t.detail.download}</h3>
           <div class="take-links">
-            <a data-dl="weasel" href="#">{t.detail.windows}</a>
-            <a data-dl="squirrel" href="#">{t.detail.macos}</a>
-            <a data-dl="linux-light" href="#">{t.detail.linuxLight}</a>
-            <a data-dl="linux-dark" href="#">{t.detail.linuxDark}</a>
+            <a data-dl="weasel" data-platform="weasel" href="#" target="_blank" rel="noopener noreferrer">{t.detail.windows}<small class="yours">{t.detail.yours}</small></a>
+            <a data-dl="squirrel" data-platform="squirrel" href="#" target="_blank" rel="noopener noreferrer">{t.detail.macos}<small class="yours">{t.detail.yours}</small></a>
+            <a data-dl="linux-light" data-platform="fcitx5" href="#" target="_blank" rel="noopener noreferrer">{t.detail.linuxLight}<small class="yours">{t.detail.yours}</small></a>
+            <a data-dl="linux-dark" data-platform="fcitx5" href="#" target="_blank" rel="noopener noreferrer">{t.detail.linuxDark}<small class="yours">{t.detail.yours}</small></a>
           </div>
           <h3>{t.detail.installTitle}</h3>
           <ul class="how">
-            {t.install.steps.map((s) => (
-              <li>
+            {t.install.steps.map((s, i) => (
+              <li data-platform={["weasel", "squirrel", "fcitx5"][i]}>
                 <strong>{s.platform}</strong>
                 <span>
                   {idSlot(s.items[0]).map((part) => (part === "\u0000" ? <code class="idslot">&lt;id&gt;</code> : part))}
                 </span>
+                <small class="yours">{t.detail.yours}</small>
               </li>
             ))}
           </ul>

@@ -5,6 +5,8 @@ wall:
   contrast: "文字对比度 {r}"
   contrastShort: "对比度"
   downloads: "下载 {name}"
+  edit: "在编辑器中修改 {name}"
+  editShort: "编辑"
 detail:
   close: "关上抽屉"
   prev: "上一套"
@@ -31,4 +33,6 @@ detail:
   linuxLight: "Linux 浅色"
   linuxDark: "Linux 深色"
   installTitle: "怎么装"
+  openInEditor: "在编辑器中打开"
   shareLink: "复制这一套的链接"
+  yours: "你的系统"

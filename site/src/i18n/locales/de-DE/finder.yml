@@ -27,3 +27,6 @@ byColor: "Sortiert nach Nähe zu {hex}"
 emptyTitle: "Nichts passt zu „{q}“"
 emptyHint: "Name oder ID eines Designs, eine Farbfamilie (Blaugrün, Blau, Rot …) oder einen Hex-Wert mit # am Anfang eingeben."
 reset: "Filter zurücksetzen"
+guide:
+  try: "Unsicher, wo du anfangen sollst? Probiere"
+  next: "Zieh dann eine Schublade auf, sieh sie dir hell und dunkel an und nimm die Datei für dein System mit."
