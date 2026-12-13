@@ -20,8 +20,8 @@
   },
   "dependencies": {
     "@astrojs/react": "7.1.10",
-    "@hagicode/hagilight": "0.26.0",
-    "@hagicode/hagilight-core": "0.26.0",
+    "@hagicode/hagilight": "0.28.0",
+    "@hagicode/hagilight-core": "0.28.0",
     "astro": "^7.3.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
