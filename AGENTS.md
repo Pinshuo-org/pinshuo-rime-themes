@@ -67,7 +67,7 @@
 
 ### 部署
 
-1. 推送 `main`:`site-deploy-gh-pages.yml` 跑 `scripts/check.py`、`check:registry`、`pnpm test`、`pnpm run verify`,再把 `site/dist/` 加 `.github/gh-pages/wrangler.jsonc` 作为孤儿提交强制发布到 `gh-pages`,最后预热 workers.dev 地址和站点域名。工作流不调用 Cloudflare。
+1. 推送 `main`:`site-deploy-gh-pages.yml` 的 build 作业跑 `scripts/check.py`、`check:registry`、`pnpm test`、`pnpm run verify`,再用 `deploy:payload` 把 `.github/gh-pages/wrangler.jsonc` 和 `site/dist/` 装进一个已校验的 artifact;deploy 作业(环境 `site-production`)下载它,用 `peaceiris/actions-gh-pages` 以孤儿提交强制发布到 `gh-pages`,最后预热 workers.dev 地址和站点域名。工作流不调用 Cloudflare。
 2. Cloudflare Worker `pinshuo-rime-themes` 通过 Workers Builds 连接本仓库,监听 `gh-pages`,部署命令 `npx wrangler deploy`;`workers_dev` 保持开启(预热要用)。自定义域名 `rime-themes.hagicode.com` 挂在 Worker 上,不写在 `wrangler.jsonc` 里。
 3. `site-ci.yml` 在 PR 上跑同样的检查(不发布)。
 
