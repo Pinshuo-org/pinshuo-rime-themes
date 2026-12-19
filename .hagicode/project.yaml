@@ -1,2 +1,4 @@
 skillKits:
   - hagicode-extend: { workflow: local-hub-source }
+  - design-languages
+  - localization
