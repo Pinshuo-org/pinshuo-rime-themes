@@ -24,6 +24,7 @@ auditIdenticalAllowlist:
   detail.yml:
     - detail.windows # 平台名加前端名 Windows Weasel
     - detail.macos # 平台名加前端名 macOS Squirrel
+    - detail.pinshuo # 产品名 Pinshuo(只有中文界面写拼说)
     - detail.roleNames.text # de 通用借词 Text
     - detail.roleNames.label # de/fr 通用借词 Index
     - detail.roleNames.surface # fr 同形 Surface
@@ -52,6 +53,7 @@ auditIdenticalAllowlist:
     - steps.1.frontend # Squirrel(de/pt/ru 保留拉丁名)
     - steps.2.platform # Linux
     - steps.2.frontend # fcitx5-rime
+    - steps.3.platform # 产品名 Pinshuo(只有中文界面写拼说)
 doctor:
   excludedDirectories:
     - .astro
