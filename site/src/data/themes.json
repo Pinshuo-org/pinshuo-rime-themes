@@ -53,7 +53,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-airbnb-light",
           "dark": "fcitx5/pinshuo-airbnb-dark"
-        }
+        },
+        "pinshuo": "pinshuo/airbnb.json"
       }
     },
     {
@@ -108,7 +109,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-alipay-light",
           "dark": "fcitx5/pinshuo-alipay-dark"
-        }
+        },
+        "pinshuo": "pinshuo/alipay.json"
       }
     },
     {
@@ -163,7 +165,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-amazon-light",
           "dark": "fcitx5/pinshuo-amazon-dark"
-        }
+        },
+        "pinshuo": "pinshuo/amazon.json"
       }
     },
     {
@@ -218,7 +221,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-amd-light",
           "dark": "fcitx5/pinshuo-amd-dark"
-        }
+        },
+        "pinshuo": "pinshuo/amd.json"
       }
     },
     {
@@ -273,7 +277,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-android-light",
           "dark": "fcitx5/pinshuo-android-dark"
-        }
+        },
+        "pinshuo": "pinshuo/android.json"
       }
     },
     {
@@ -328,7 +333,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-apple-light",
           "dark": "fcitx5/pinshuo-apple-dark"
-        }
+        },
+        "pinshuo": "pinshuo/apple.json"
       }
     },
     {
@@ -383,7 +389,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-arc-light",
           "dark": "fcitx5/pinshuo-arc-dark"
-        }
+        },
+        "pinshuo": "pinshuo/arc.json"
       }
     },
     {
@@ -438,7 +445,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-arch-linux-light",
           "dark": "fcitx5/pinshuo-arch-linux-dark"
-        }
+        },
+        "pinshuo": "pinshuo/arch-linux.json"
       }
     },
     {
@@ -493,7 +501,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-bilibili-light",
           "dark": "fcitx5/pinshuo-bilibili-dark"
-        }
+        },
+        "pinshuo": "pinshuo/bilibili.json"
       }
     },
     {
@@ -548,7 +557,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-byd-light",
           "dark": "fcitx5/pinshuo-byd-dark"
-        }
+        },
+        "pinshuo": "pinshuo/byd.json"
       }
     },
     {
@@ -603,7 +613,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-chrome-light",
           "dark": "fcitx5/pinshuo-chrome-dark"
-        }
+        },
+        "pinshuo": "pinshuo/chrome.json"
       }
     },
     {
@@ -658,7 +669,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-claude-light",
           "dark": "fcitx5/pinshuo-claude-dark"
-        }
+        },
+        "pinshuo": "pinshuo/claude.json"
       }
     },
     {
@@ -713,7 +725,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-cloudflare-light",
           "dark": "fcitx5/pinshuo-cloudflare-dark"
-        }
+        },
+        "pinshuo": "pinshuo/cloudflare.json"
       }
     },
     {
@@ -768,7 +781,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-coca-cola-light",
           "dark": "fcitx5/pinshuo-coca-cola-dark"
-        }
+        },
+        "pinshuo": "pinshuo/coca-cola.json"
       }
     },
     {
@@ -823,7 +837,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-cursor-light",
           "dark": "fcitx5/pinshuo-cursor-dark"
-        }
+        },
+        "pinshuo": "pinshuo/cursor.json"
       }
     },
     {
@@ -878,7 +893,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-deepseek-light",
           "dark": "fcitx5/pinshuo-deepseek-dark"
-        }
+        },
+        "pinshuo": "pinshuo/deepseek.json"
       }
     },
     {
@@ -933,7 +949,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-dingtalk-light",
           "dark": "fcitx5/pinshuo-dingtalk-dark"
-        }
+        },
+        "pinshuo": "pinshuo/dingtalk.json"
       }
     },
     {
@@ -988,7 +1005,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-discord-light",
           "dark": "fcitx5/pinshuo-discord-dark"
-        }
+        },
+        "pinshuo": "pinshuo/discord.json"
       }
     },
     {
@@ -1043,7 +1061,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-dji-light",
           "dark": "fcitx5/pinshuo-dji-dark"
-        }
+        },
+        "pinshuo": "pinshuo/dji.json"
       }
     },
     {
@@ -1098,7 +1117,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-docker-light",
           "dark": "fcitx5/pinshuo-docker-dark"
-        }
+        },
+        "pinshuo": "pinshuo/docker.json"
       }
     },
     {
@@ -1153,7 +1173,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-douban-light",
           "dark": "fcitx5/pinshuo-douban-dark"
-        }
+        },
+        "pinshuo": "pinshuo/douban.json"
       }
     },
     {
@@ -1208,7 +1229,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-doubao-light",
           "dark": "fcitx5/pinshuo-doubao-dark"
-        }
+        },
+        "pinshuo": "pinshuo/doubao.json"
       }
     },
     {
@@ -1263,7 +1285,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-douyin-light",
           "dark": "fcitx5/pinshuo-douyin-dark"
-        }
+        },
+        "pinshuo": "pinshuo/douyin.json"
       }
     },
     {
@@ -1318,7 +1341,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-eleme-light",
           "dark": "fcitx5/pinshuo-eleme-dark"
-        }
+        },
+        "pinshuo": "pinshuo/eleme.json"
       }
     },
     {
@@ -1373,7 +1397,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-facebook-light",
           "dark": "fcitx5/pinshuo-facebook-dark"
-        }
+        },
+        "pinshuo": "pinshuo/facebook.json"
       }
     },
     {
@@ -1428,7 +1453,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-fedora-light",
           "dark": "fcitx5/pinshuo-fedora-dark"
-        }
+        },
+        "pinshuo": "pinshuo/fedora.json"
       }
     },
     {
@@ -1483,7 +1509,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-feishu-light",
           "dark": "fcitx5/pinshuo-feishu-dark"
-        }
+        },
+        "pinshuo": "pinshuo/feishu.json"
       }
     },
     {
@@ -1538,7 +1565,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-ferrari-light",
           "dark": "fcitx5/pinshuo-ferrari-dark"
-        }
+        },
+        "pinshuo": "pinshuo/ferrari.json"
       }
     },
     {
@@ -1593,7 +1621,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-figma-light",
           "dark": "fcitx5/pinshuo-figma-dark"
-        }
+        },
+        "pinshuo": "pinshuo/figma.json"
       }
     },
     {
@@ -1648,7 +1677,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-firefox-light",
           "dark": "fcitx5/pinshuo-firefox-dark"
-        }
+        },
+        "pinshuo": "pinshuo/firefox.json"
       }
     },
     {
@@ -1703,7 +1733,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-gemini-light",
           "dark": "fcitx5/pinshuo-gemini-dark"
-        }
+        },
+        "pinshuo": "pinshuo/gemini.json"
       }
     },
     {
@@ -1758,7 +1789,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-genshin-light",
           "dark": "fcitx5/pinshuo-genshin-dark"
-        }
+        },
+        "pinshuo": "pinshuo/genshin.json"
       }
     },
     {
@@ -1813,7 +1845,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-git-light",
           "dark": "fcitx5/pinshuo-git-dark"
-        }
+        },
+        "pinshuo": "pinshuo/git.json"
       }
     },
     {
@@ -1868,7 +1901,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-github-light",
           "dark": "fcitx5/pinshuo-github-dark"
-        }
+        },
+        "pinshuo": "pinshuo/github.json"
       }
     },
     {
@@ -1923,7 +1957,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-google-light",
           "dark": "fcitx5/pinshuo-google-dark"
-        }
+        },
+        "pinshuo": "pinshuo/google.json"
       }
     },
     {
@@ -1978,7 +2013,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-hermes-light",
           "dark": "fcitx5/pinshuo-hermes-dark"
-        }
+        },
+        "pinshuo": "pinshuo/hermes.json"
       }
     },
     {
@@ -2033,7 +2069,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-huawei-light",
           "dark": "fcitx5/pinshuo-huawei-dark"
-        }
+        },
+        "pinshuo": "pinshuo/huawei.json"
       }
     },
     {
@@ -2088,7 +2125,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-huggingface-light",
           "dark": "fcitx5/pinshuo-huggingface-dark"
-        }
+        },
+        "pinshuo": "pinshuo/huggingface.json"
       }
     },
     {
@@ -2143,7 +2181,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-instagram-light",
           "dark": "fcitx5/pinshuo-instagram-dark"
-        }
+        },
+        "pinshuo": "pinshuo/instagram.json"
       }
     },
     {
@@ -2198,7 +2237,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-iqiyi-light",
           "dark": "fcitx5/pinshuo-iqiyi-dark"
-        }
+        },
+        "pinshuo": "pinshuo/iqiyi.json"
       }
     },
     {
@@ -2253,7 +2293,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-jd-light",
           "dark": "fcitx5/pinshuo-jd-dark"
-        }
+        },
+        "pinshuo": "pinshuo/jd.json"
       }
     },
     {
@@ -2308,7 +2349,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-jetbrains-light",
           "dark": "fcitx5/pinshuo-jetbrains-dark"
-        }
+        },
+        "pinshuo": "pinshuo/jetbrains.json"
       }
     },
     {
@@ -2363,7 +2405,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-kimi-light",
           "dark": "fcitx5/pinshuo-kimi-dark"
-        }
+        },
+        "pinshuo": "pinshuo/kimi.json"
       }
     },
     {
@@ -2418,7 +2461,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-kuaishou-light",
           "dark": "fcitx5/pinshuo-kuaishou-dark"
-        }
+        },
+        "pinshuo": "pinshuo/kuaishou.json"
       }
     },
     {
@@ -2473,7 +2517,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-kubernetes-light",
           "dark": "fcitx5/pinshuo-kubernetes-dark"
-        }
+        },
+        "pinshuo": "pinshuo/kubernetes.json"
       }
     },
     {
@@ -2528,7 +2573,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-lamborghini-light",
           "dark": "fcitx5/pinshuo-lamborghini-dark"
-        }
+        },
+        "pinshuo": "pinshuo/lamborghini.json"
       }
     },
     {
@@ -2583,7 +2629,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-linear-light",
           "dark": "fcitx5/pinshuo-linear-dark"
-        }
+        },
+        "pinshuo": "pinshuo/linear.json"
       }
     },
     {
@@ -2638,7 +2685,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-linkedin-light",
           "dark": "fcitx5/pinshuo-linkedin-dark"
-        }
+        },
+        "pinshuo": "pinshuo/linkedin.json"
       }
     },
     {
@@ -2693,7 +2741,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-meituan-light",
           "dark": "fcitx5/pinshuo-meituan-dark"
-        }
+        },
+        "pinshuo": "pinshuo/meituan.json"
       }
     },
     {
@@ -2748,7 +2797,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-microsoft-light",
           "dark": "fcitx5/pinshuo-microsoft-dark"
-        }
+        },
+        "pinshuo": "pinshuo/microsoft.json"
       }
     },
     {
@@ -2803,7 +2853,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-midjourney-light",
           "dark": "fcitx5/pinshuo-midjourney-dark"
-        }
+        },
+        "pinshuo": "pinshuo/midjourney.json"
       }
     },
     {
@@ -2858,7 +2909,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-minecraft-light",
           "dark": "fcitx5/pinshuo-minecraft-dark"
-        }
+        },
+        "pinshuo": "pinshuo/minecraft.json"
       }
     },
     {
@@ -2913,7 +2965,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-neovim-light",
           "dark": "fcitx5/pinshuo-neovim-dark"
-        }
+        },
+        "pinshuo": "pinshuo/neovim.json"
       }
     },
     {
@@ -2968,7 +3021,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-netease-music-light",
           "dark": "fcitx5/pinshuo-netease-music-dark"
-        }
+        },
+        "pinshuo": "pinshuo/netease-music.json"
       }
     },
     {
@@ -3023,7 +3077,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-netflix-light",
           "dark": "fcitx5/pinshuo-netflix-dark"
-        }
+        },
+        "pinshuo": "pinshuo/netflix.json"
       }
     },
     {
@@ -3078,7 +3133,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-nintendo-light",
           "dark": "fcitx5/pinshuo-nintendo-dark"
-        }
+        },
+        "pinshuo": "pinshuo/nintendo.json"
       }
     },
     {
@@ -3133,7 +3189,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-nio-light",
           "dark": "fcitx5/pinshuo-nio-dark"
-        }
+        },
+        "pinshuo": "pinshuo/nio.json"
       }
     },
     {
@@ -3188,7 +3245,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-notion-light",
           "dark": "fcitx5/pinshuo-notion-dark"
-        }
+        },
+        "pinshuo": "pinshuo/notion.json"
       }
     },
     {
@@ -3243,7 +3301,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-nvidia-light",
           "dark": "fcitx5/pinshuo-nvidia-dark"
-        }
+        },
+        "pinshuo": "pinshuo/nvidia.json"
       }
     },
     {
@@ -3298,7 +3357,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-obsidian-light",
           "dark": "fcitx5/pinshuo-obsidian-dark"
-        }
+        },
+        "pinshuo": "pinshuo/obsidian.json"
       }
     },
     {
@@ -3353,7 +3413,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-openai-light",
           "dark": "fcitx5/pinshuo-openai-dark"
-        }
+        },
+        "pinshuo": "pinshuo/openai.json"
       }
     },
     {
@@ -3408,7 +3469,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-paypal-light",
           "dark": "fcitx5/pinshuo-paypal-dark"
-        }
+        },
+        "pinshuo": "pinshuo/paypal.json"
       }
     },
     {
@@ -3463,7 +3525,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-perplexity-light",
           "dark": "fcitx5/pinshuo-perplexity-dark"
-        }
+        },
+        "pinshuo": "pinshuo/perplexity.json"
       }
     },
     {
@@ -3518,7 +3581,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-pinduoduo-light",
           "dark": "fcitx5/pinshuo-pinduoduo-dark"
-        }
+        },
+        "pinshuo": "pinshuo/pinduoduo.json"
       }
     },
     {
@@ -3573,7 +3637,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-playstation-light",
           "dark": "fcitx5/pinshuo-playstation-dark"
-        }
+        },
+        "pinshuo": "pinshuo/playstation.json"
       }
     },
     {
@@ -3628,7 +3693,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-porsche-light",
           "dark": "fcitx5/pinshuo-porsche-dark"
-        }
+        },
+        "pinshuo": "pinshuo/porsche.json"
       }
     },
     {
@@ -3683,7 +3749,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-qq-light",
           "dark": "fcitx5/pinshuo-qq-dark"
-        }
+        },
+        "pinshuo": "pinshuo/qq.json"
       }
     },
     {
@@ -3738,7 +3805,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-qq-music-light",
           "dark": "fcitx5/pinshuo-qq-music-dark"
-        }
+        },
+        "pinshuo": "pinshuo/qq-music.json"
       }
     },
     {
@@ -3793,7 +3861,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-qwen-light",
           "dark": "fcitx5/pinshuo-qwen-dark"
-        }
+        },
+        "pinshuo": "pinshuo/qwen.json"
       }
     },
     {
@@ -3848,7 +3917,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-raycast-light",
           "dark": "fcitx5/pinshuo-raycast-dark"
-        }
+        },
+        "pinshuo": "pinshuo/raycast.json"
       }
     },
     {
@@ -3903,7 +3973,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-reddit-light",
           "dark": "fcitx5/pinshuo-reddit-dark"
-        }
+        },
+        "pinshuo": "pinshuo/reddit.json"
       }
     },
     {
@@ -3958,7 +4029,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-rust-light",
           "dark": "fcitx5/pinshuo-rust-dark"
-        }
+        },
+        "pinshuo": "pinshuo/rust.json"
       }
     },
     {
@@ -4013,7 +4085,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-samsung-light",
           "dark": "fcitx5/pinshuo-samsung-dark"
-        }
+        },
+        "pinshuo": "pinshuo/samsung.json"
       }
     },
     {
@@ -4068,7 +4141,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-slack-light",
           "dark": "fcitx5/pinshuo-slack-dark"
-        }
+        },
+        "pinshuo": "pinshuo/slack.json"
       }
     },
     {
@@ -4123,7 +4197,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-sony-light",
           "dark": "fcitx5/pinshuo-sony-dark"
-        }
+        },
+        "pinshuo": "pinshuo/sony.json"
       }
     },
     {
@@ -4178,7 +4253,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-spotify-light",
           "dark": "fcitx5/pinshuo-spotify-dark"
-        }
+        },
+        "pinshuo": "pinshuo/spotify.json"
       }
     },
     {
@@ -4233,7 +4309,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-starbucks-light",
           "dark": "fcitx5/pinshuo-starbucks-dark"
-        }
+        },
+        "pinshuo": "pinshuo/starbucks.json"
       }
     },
     {
@@ -4288,7 +4365,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-steam-light",
           "dark": "fcitx5/pinshuo-steam-dark"
-        }
+        },
+        "pinshuo": "pinshuo/steam.json"
       }
     },
     {
@@ -4343,7 +4421,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-stripe-light",
           "dark": "fcitx5/pinshuo-stripe-dark"
-        }
+        },
+        "pinshuo": "pinshuo/stripe.json"
       }
     },
     {
@@ -4398,7 +4477,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-taobao-light",
           "dark": "fcitx5/pinshuo-taobao-dark"
-        }
+        },
+        "pinshuo": "pinshuo/taobao.json"
       }
     },
     {
@@ -4453,7 +4533,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-telegram-light",
           "dark": "fcitx5/pinshuo-telegram-dark"
-        }
+        },
+        "pinshuo": "pinshuo/telegram.json"
       }
     },
     {
@@ -4508,7 +4589,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-tesla-light",
           "dark": "fcitx5/pinshuo-tesla-dark"
-        }
+        },
+        "pinshuo": "pinshuo/tesla.json"
       }
     },
     {
@@ -4563,7 +4645,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-tiffany-light",
           "dark": "fcitx5/pinshuo-tiffany-dark"
-        }
+        },
+        "pinshuo": "pinshuo/tiffany.json"
       }
     },
     {
@@ -4618,7 +4701,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-twitch-light",
           "dark": "fcitx5/pinshuo-twitch-dark"
-        }
+        },
+        "pinshuo": "pinshuo/twitch.json"
       }
     },
     {
@@ -4673,7 +4757,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-ubuntu-light",
           "dark": "fcitx5/pinshuo-ubuntu-dark"
-        }
+        },
+        "pinshuo": "pinshuo/ubuntu.json"
       }
     },
     {
@@ -4728,7 +4813,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-vercel-light",
           "dark": "fcitx5/pinshuo-vercel-dark"
-        }
+        },
+        "pinshuo": "pinshuo/vercel.json"
       }
     },
     {
@@ -4783,7 +4869,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-vim-light",
           "dark": "fcitx5/pinshuo-vim-dark"
-        }
+        },
+        "pinshuo": "pinshuo/vim.json"
       }
     },
     {
@@ -4838,7 +4925,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-vscode-light",
           "dark": "fcitx5/pinshuo-vscode-dark"
-        }
+        },
+        "pinshuo": "pinshuo/vscode.json"
       }
     },
     {
@@ -4893,7 +4981,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-wechat-light",
           "dark": "fcitx5/pinshuo-wechat-dark"
-        }
+        },
+        "pinshuo": "pinshuo/wechat.json"
       }
     },
     {
@@ -4948,7 +5037,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-weibo-light",
           "dark": "fcitx5/pinshuo-weibo-dark"
-        }
+        },
+        "pinshuo": "pinshuo/weibo.json"
       }
     },
     {
@@ -5003,7 +5093,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-whatsapp-light",
           "dark": "fcitx5/pinshuo-whatsapp-dark"
-        }
+        },
+        "pinshuo": "pinshuo/whatsapp.json"
       }
     },
     {
@@ -5058,7 +5149,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-wps-light",
           "dark": "fcitx5/pinshuo-wps-dark"
-        }
+        },
+        "pinshuo": "pinshuo/wps.json"
       }
     },
     {
@@ -5113,7 +5205,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-x-twitter-light",
           "dark": "fcitx5/pinshuo-x-twitter-dark"
-        }
+        },
+        "pinshuo": "pinshuo/x-twitter.json"
       }
     },
     {
@@ -5168,7 +5261,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-xbox-light",
           "dark": "fcitx5/pinshuo-xbox-dark"
-        }
+        },
+        "pinshuo": "pinshuo/xbox.json"
       }
     },
     {
@@ -5223,7 +5317,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-xiaohongshu-light",
           "dark": "fcitx5/pinshuo-xiaohongshu-dark"
-        }
+        },
+        "pinshuo": "pinshuo/xiaohongshu.json"
       }
     },
     {
@@ -5278,7 +5373,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-xiaomi-light",
           "dark": "fcitx5/pinshuo-xiaomi-dark"
-        }
+        },
+        "pinshuo": "pinshuo/xiaomi.json"
       }
     },
     {
@@ -5333,7 +5429,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-youku-light",
           "dark": "fcitx5/pinshuo-youku-dark"
-        }
+        },
+        "pinshuo": "pinshuo/youku.json"
       }
     },
     {
@@ -5388,7 +5485,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-youtube-light",
           "dark": "fcitx5/pinshuo-youtube-dark"
-        }
+        },
+        "pinshuo": "pinshuo/youtube.json"
       }
     },
     {
@@ -5443,7 +5541,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-zhihu-light",
           "dark": "fcitx5/pinshuo-zhihu-dark"
-        }
+        },
+        "pinshuo": "pinshuo/zhihu.json"
       }
     },
     {
@@ -5498,7 +5597,8 @@
         "fcitx5": {
           "light": "fcitx5/pinshuo-zoom-light",
           "dark": "fcitx5/pinshuo-zoom-dark"
-        }
+        },
+        "pinshuo": "pinshuo/zoom.json"
       }
     }
   ]

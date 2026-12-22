@@ -1,0 +1,5 @@
+{
+  "name": "PlayStation",
+  "dark": { "surface": "#131824", "text": "#e8eef8", "accent": "#3b96eb" },
+  "light": { "surface": "#f3f7fc", "text": "#141b29", "accent": "#0070d1" }
+}

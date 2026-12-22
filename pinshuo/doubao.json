@@ -1,0 +1,5 @@
+{
+  "name": "豆包",
+  "dark": { "surface": "#141924", "text": "#e8effa", "accent": "#5998ff" },
+  "light": { "surface": "#f3f7fc", "text": "#131c2b", "accent": "#2979ff" }
+}

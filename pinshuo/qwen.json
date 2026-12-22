@@ -1,0 +1,5 @@
+{
+  "name": "通义千问",
+  "dark": { "surface": "#181524", "text": "#eeeaf8", "accent": "#9c78ff" },
+  "light": { "surface": "#f6f4fc", "text": "#1c182b", "accent": "#7c4dff" }
+}

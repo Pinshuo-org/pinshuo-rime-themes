@@ -1,0 +1,5 @@
+{
+  "name": "Git",
+  "dark": { "surface": "#1c1513", "text": "#f3eae7", "accent": "#f56e54" },
+  "light": { "surface": "#fcf6f4", "text": "#261814", "accent": "#f05032" }
+}

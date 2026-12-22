@@ -1,0 +1,5 @@
+{
+  "name": "Facebook",
+  "dark": { "surface": "#18191a", "text": "#e4e6eb", "accent": "#4599ff" },
+  "light": { "surface": "#f0f2f5", "text": "#1c1e21", "accent": "#1877f2" }
+}

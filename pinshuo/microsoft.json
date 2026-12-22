@@ -1,0 +1,5 @@
+{
+  "name": "微软",
+  "dark": { "surface": "#1b1e23", "text": "#eef2f7", "accent": "#4ca6f0" },
+  "light": { "surface": "#f3f6fa", "text": "#1b1f24", "accent": "#0078d4" }
+}

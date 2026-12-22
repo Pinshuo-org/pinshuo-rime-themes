@@ -1,0 +1,5 @@
+{
+  "name": "QQ音乐",
+  "dark": { "surface": "#141d18", "text": "#e8f3ec", "accent": "#3dd68c" },
+  "light": { "surface": "#f3faf6", "text": "#14221a", "accent": "#31c27c" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Firefox",
+  "dark": { "surface": "#1c1614", "text": "#f3ebe7", "accent": "#ff8c5e" },
+  "light": { "surface": "#fcf6f4", "text": "#261914", "accent": "#ff7139" }
+}

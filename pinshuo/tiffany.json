@@ -1,0 +1,5 @@
+{
+  "name": "蒂芙尼",
+  "dark": { "surface": "#131c1c", "text": "#e7f2f2", "accent": "#2ad4cf" },
+  "light": { "surface": "#f2fafa", "text": "#132121", "accent": "#0abab5" }
+}

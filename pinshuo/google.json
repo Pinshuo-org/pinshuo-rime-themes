@@ -1,0 +1,5 @@
+{
+  "name": "谷歌",
+  "dark": { "surface": "#202124", "text": "#e8eaed", "accent": "#8ab4f8" },
+  "light": { "surface": "#f8f9fa", "text": "#202124", "accent": "#4285f4" }
+}

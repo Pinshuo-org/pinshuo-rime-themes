@@ -1,0 +1,5 @@
+{
+  "name": "钉钉",
+  "dark": { "surface": "#151c28", "text": "#e8eff8", "accent": "#4596ff" },
+  "light": { "surface": "#f3f6fc", "text": "#141d2b", "accent": "#006de6" }
+}

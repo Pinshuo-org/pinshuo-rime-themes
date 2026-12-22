@@ -1,0 +1,5 @@
+{
+  "name": "Fedora",
+  "dark": { "surface": "#151a24", "text": "#e9eef7", "accent": "#6294db" },
+  "light": { "surface": "#f4f7fb", "text": "#151d2b", "accent": "#3c6eb4" }
+}

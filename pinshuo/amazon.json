@@ -1,0 +1,5 @@
+{
+  "name": "亚马逊",
+  "dark": { "surface": "#232f3e", "text": "#f2f4f7", "accent": "#ff9f2e" },
+  "light": { "surface": "#f6f7f9", "text": "#1d242c", "accent": "#e47911" }
+}

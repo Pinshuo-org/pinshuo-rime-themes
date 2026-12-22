@@ -1,0 +1,5 @@
+{
+  "name": "Arc",
+  "dark": { "surface": "#1a1518", "text": "#f2e9ed", "accent": "#ff749e" },
+  "light": { "surface": "#fcf4f7", "text": "#24151c", "accent": "#fc5185" }
+}

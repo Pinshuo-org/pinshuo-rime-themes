@@ -1,0 +1,5 @@
+{
+  "name": "OpenAI",
+  "dark": { "surface": "#141d1a", "text": "#e8f2ee", "accent": "#2ac49c" },
+  "light": { "surface": "#f3f9f7", "text": "#12201c", "accent": "#10a37f" }
+}

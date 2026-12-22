@@ -1,0 +1,5 @@
+{
+  "name": "京东",
+  "dark": { "surface": "#1a1414", "text": "#f2e8e8", "accent": "#f24d44" },
+  "light": { "surface": "#fbf5f5", "text": "#241514", "accent": "#e1251b" }
+}

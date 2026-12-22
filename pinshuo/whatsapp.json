@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp",
+  "dark": { "surface": "#111b21", "text": "#e9edef", "accent": "#25d366" },
+  "light": { "surface": "#f3f7f4", "text": "#111b21", "accent": "#25d366" }
+}

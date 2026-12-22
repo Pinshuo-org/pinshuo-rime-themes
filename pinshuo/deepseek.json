@@ -1,0 +1,5 @@
+{
+  "name": "DeepSeek",
+  "dark": { "surface": "#141724", "text": "#e8ecfa", "accent": "#738bff" },
+  "light": { "surface": "#f4f6fc", "text": "#14192b", "accent": "#4d6bfe" }
+}

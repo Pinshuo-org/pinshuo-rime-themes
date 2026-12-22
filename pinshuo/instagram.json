@@ -1,0 +1,5 @@
+{
+  "name": "Instagram",
+  "dark": { "surface": "#161317", "text": "#f3e9ee", "accent": "#f0569c" },
+  "light": { "surface": "#fcf6f8", "text": "#26161d", "accent": "#d62976" }
+}

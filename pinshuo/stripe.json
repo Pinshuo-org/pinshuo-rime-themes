@@ -1,0 +1,5 @@
+{
+  "name": "Stripe",
+  "dark": { "surface": "#151524", "text": "#eaeaf8", "accent": "#857eff" },
+  "light": { "surface": "#f5f5fc", "text": "#171629", "accent": "#635bff" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "法拉利",
+  "dark": { "surface": "#1a1414", "text": "#f2e8e8", "accent": "#f53838" },
+  "light": { "surface": "#fcf5f5", "text": "#241414", "accent": "#dc0000" }
+}

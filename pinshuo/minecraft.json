@@ -1,0 +1,5 @@
+{
+  "name": "我的世界",
+  "dark": { "surface": "#151b16", "text": "#e9f2eb", "accent": "#78cc90" },
+  "light": { "surface": "#f4faf5", "text": "#152118", "accent": "#62b47a" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Cloudflare",
+  "dark": { "surface": "#1c1713", "text": "#f4ece5", "accent": "#f79a4a" },
+  "light": { "surface": "#fcf7f3", "text": "#261b12", "accent": "#f38020" }
+}

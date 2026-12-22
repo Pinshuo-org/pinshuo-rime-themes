@@ -1,0 +1,5 @@
+{
+  "name": "Rust",
+  "dark": { "surface": "#1c1613", "text": "#f2ebe7", "accent": "#dea584" },
+  "light": { "surface": "#faf6f4", "text": "#261a14", "accent": "#b7410e" }
+}

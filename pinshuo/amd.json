@@ -1,0 +1,5 @@
+{
+  "name": "AMD",
+  "dark": { "surface": "#141414", "text": "#f0f0f0", "accent": "#f24444" },
+  "light": { "surface": "#f5f5f5", "text": "#1c1c1c", "accent": "#ed1c24" }
+}

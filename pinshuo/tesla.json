@@ -1,0 +1,5 @@
+{
+  "name": "特斯拉",
+  "dark": { "surface": "#181a1f", "text": "#f0f1f4", "accent": "#f0444d" },
+  "light": { "surface": "#f1f3f6", "text": "#1a1d22", "accent": "#e31937" }
+}

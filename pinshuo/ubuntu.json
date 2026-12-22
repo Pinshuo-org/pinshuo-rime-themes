@@ -1,0 +1,5 @@
+{
+  "name": "Ubuntu",
+  "dark": { "surface": "#2c001e", "text": "#f4eaf1", "accent": "#f06c3e" },
+  "light": { "surface": "#faf5f3", "text": "#2c1610", "accent": "#e95420" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "拼多多",
+  "dark": { "surface": "#1a1414", "text": "#f2e8e8", "accent": "#f2544b" },
+  "light": { "surface": "#fbf5f5", "text": "#241515", "accent": "#e02e24" }
+}

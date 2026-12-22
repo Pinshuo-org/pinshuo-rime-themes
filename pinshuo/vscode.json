@@ -1,0 +1,5 @@
+{
+  "name": "VS Code",
+  "dark": { "surface": "#1e1e1e", "text": "#d4d4d4", "accent": "#3794ff" },
+  "light": { "surface": "#f3f7fb", "text": "#161d24", "accent": "#007acc" }
+}

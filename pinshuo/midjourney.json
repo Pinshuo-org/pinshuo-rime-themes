@@ -1,0 +1,5 @@
+{
+  "name": "Midjourney",
+  "dark": { "surface": "#121521", "text": "#e9ecf6", "accent": "#6b82db" },
+  "light": { "surface": "#f4f6fb", "text": "#151929", "accent": "#3e54ac" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Chrome",
+  "dark": { "surface": "#181c22", "text": "#e9eef5", "accent": "#569af2" },
+  "light": { "surface": "#f4f8fc", "text": "#171e26", "accent": "#1a73e8" }
+}

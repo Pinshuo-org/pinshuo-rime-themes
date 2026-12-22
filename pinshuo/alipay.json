@@ -1,0 +1,5 @@
+{
+  "name": "支付宝",
+  "dark": { "surface": "#141924", "text": "#e8eff8", "accent": "#4794ff" },
+  "light": { "surface": "#f3f7fc", "text": "#131c29", "accent": "#1677ff" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Claude",
+  "dark": { "surface": "#1c1815", "text": "#f2ebe5", "accent": "#e58d6f" },
+  "light": { "surface": "#faf7f4", "text": "#241c17", "accent": "#d97757" }
+}

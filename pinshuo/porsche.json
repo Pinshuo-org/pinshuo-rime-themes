@@ -1,0 +1,5 @@
+{
+  "name": "保时捷",
+  "dark": { "surface": "#191415", "text": "#f1e9ea", "accent": "#f03c52" },
+  "light": { "surface": "#fbf5f6", "text": "#211517", "accent": "#d5001c" }
+}

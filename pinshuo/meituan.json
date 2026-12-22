@@ -1,0 +1,5 @@
+{
+  "name": "美团",
+  "dark": { "surface": "#1c1913", "text": "#f4f0e4", "accent": "#ffd233" },
+  "light": { "surface": "#fcfaf2", "text": "#262112", "accent": "#ffc300" }
+}

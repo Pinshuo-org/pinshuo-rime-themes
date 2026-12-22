@@ -1,0 +1,5 @@
+{
+  "name": "Airbnb",
+  "dark": { "surface": "#1c1516", "text": "#f2e9ea", "accent": "#ff787d" },
+  "light": { "surface": "#fcf5f6", "text": "#261618", "accent": "#ff5a5f" }
+}

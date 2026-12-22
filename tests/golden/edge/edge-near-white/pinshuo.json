@@ -1,0 +1,5 @@
+{
+  "name": "edge-near-white",
+  "dark": { "surface": "#0a0a0c", "text": "#ffffff", "accent": "#00ffff" },
+  "light": { "surface": "#fffffe", "text": "#101010", "accent": "#ffff00" }
+}

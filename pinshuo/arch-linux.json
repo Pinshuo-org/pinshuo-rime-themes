@@ -1,0 +1,5 @@
+{
+  "name": "Arch Linux",
+  "dark": { "surface": "#141b22", "text": "#e7f0f7", "accent": "#38a9e3" },
+  "light": { "surface": "#f2f8fc", "text": "#121e26", "accent": "#1793d1" }
+}

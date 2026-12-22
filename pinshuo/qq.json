@@ -1,0 +1,5 @@
+{
+  "name": "QQ",
+  "dark": { "surface": "#141b24", "text": "#e8f1f8", "accent": "#2cc2fa" },
+  "light": { "surface": "#f3f8fc", "text": "#121c26", "accent": "#12b7f5" }
+}

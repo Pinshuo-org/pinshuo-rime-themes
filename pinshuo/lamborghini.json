@@ -1,0 +1,5 @@
+{
+  "name": "兰博基尼",
+  "dark": { "surface": "#1a1813", "text": "#f2efe5", "accent": "#ebc542" },
+  "light": { "surface": "#fbf9f2", "text": "#242012", "accent": "#ddb321" }
+}

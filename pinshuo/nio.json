@@ -1,0 +1,5 @@
+{
+  "name": "蔚来",
+  "dark": { "surface": "#111822", "text": "#e7f0f5", "accent": "#29c7e6" },
+  "light": { "surface": "#f2f8fb", "text": "#131e24", "accent": "#00a3c4" }
+}

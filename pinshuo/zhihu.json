@@ -1,0 +1,5 @@
+{
+  "name": "知乎",
+  "dark": { "surface": "#141a24", "text": "#e8eef7", "accent": "#3c8cff" },
+  "light": { "surface": "#f4f7fc", "text": "#121b2b", "accent": "#0066ff" }
+}

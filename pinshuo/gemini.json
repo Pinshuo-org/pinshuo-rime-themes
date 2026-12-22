@@ -1,0 +1,5 @@
+{
+  "name": "Gemini",
+  "dark": { "surface": "#161524", "text": "#eceafa", "accent": "#8e75ff" },
+  "light": { "surface": "#f5f4fc", "text": "#19172b", "accent": "#6b5ce7" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Netflix",
+  "dark": { "surface": "#141414", "text": "#f2ecec", "accent": "#f53842" },
+  "light": { "surface": "#faf5f5", "text": "#181212", "accent": "#e50914" }
+}

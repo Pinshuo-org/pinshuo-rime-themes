@@ -1,0 +1,5 @@
+{
+  "name": "饿了么",
+  "dark": { "surface": "#121c26", "text": "#e8f2fa", "accent": "#38b6ff" },
+  "light": { "surface": "#f1f9fe", "text": "#121f29", "accent": "#00a6ff" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "微信",
+  "dark": { "surface": "#191919", "text": "#e8eae8", "accent": "#2aae67" },
+  "light": { "surface": "#f5f7f5", "text": "#191919", "accent": "#07c160" }
+}

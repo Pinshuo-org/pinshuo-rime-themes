@@ -1,0 +1,5 @@
+{
+  "name": "Linear",
+  "dark": { "surface": "#151621", "text": "#eaecf5", "accent": "#7d88eb" },
+  "light": { "surface": "#f5f6fc", "text": "#171826", "accent": "#5e6ad2" }
+}

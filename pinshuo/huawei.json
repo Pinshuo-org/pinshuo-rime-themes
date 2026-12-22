@@ -1,0 +1,5 @@
+{
+  "name": "华为",
+  "dark": { "surface": "#1b1416", "text": "#f2e8ea", "accent": "#f03e5a" },
+  "light": { "surface": "#fbf5f6", "text": "#241417", "accent": "#cf0a2c" }
+}

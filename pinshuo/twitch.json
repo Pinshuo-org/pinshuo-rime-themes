@@ -1,0 +1,5 @@
+{
+  "name": "Twitch",
+  "dark": { "surface": "#181622", "text": "#efebf7", "accent": "#a970ff" },
+  "light": { "surface": "#f7f4fc", "text": "#181424", "accent": "#9146ff" }
+}

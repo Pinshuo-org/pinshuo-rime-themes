@@ -1,0 +1,5 @@
+{
+  "name": "Spotify",
+  "dark": { "surface": "#121212", "text": "#eef2ef", "accent": "#1ed760" },
+  "light": { "surface": "#f3f8f5", "text": "#121814", "accent": "#1db954" }
+}

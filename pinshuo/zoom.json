@@ -1,0 +1,5 @@
+{
+  "name": "Zoom",
+  "dark": { "surface": "#141924", "text": "#e8eff8", "accent": "#59a3ff" },
+  "light": { "surface": "#f3f8fc", "text": "#141d29", "accent": "#2d8cff" }
+}

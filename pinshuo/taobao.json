@@ -1,0 +1,5 @@
+{
+  "name": "淘宝",
+  "dark": { "surface": "#1c1613", "text": "#f3ece7", "accent": "#ff7233" },
+  "light": { "surface": "#fdf5ee", "text": "#261810", "accent": "#ff5000" }
+}

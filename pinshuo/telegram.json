@@ -1,0 +1,5 @@
+{
+  "name": "Telegram",
+  "dark": { "surface": "#17212b", "text": "#f5f7f9", "accent": "#3db5f4" },
+  "light": { "surface": "#f4f8fb", "text": "#17212b", "accent": "#2aabee" }
+}

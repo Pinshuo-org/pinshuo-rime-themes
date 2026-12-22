@@ -1,0 +1,5 @@
+{
+  "name": "可口可乐",
+  "dark": { "surface": "#1d1314", "text": "#f3eae8", "accent": "#f53b42" },
+  "light": { "surface": "#fbf6f0", "text": "#261416", "accent": "#d90012" }
+}
