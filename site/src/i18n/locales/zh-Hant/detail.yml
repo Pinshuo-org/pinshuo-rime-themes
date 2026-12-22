@@ -32,6 +32,7 @@ detail:
   macos: "macOS 鼠鬚管"
   linuxLight: "Linux 淺色"
   linuxDark: "Linux 深色"
+  pinshuo: "拼說"
   installTitle: "安裝方法"
   openInEditor: "在編輯器中開啟"
   shareLink: "複製這一套的連結"

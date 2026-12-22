@@ -32,6 +32,7 @@ detail:
   macos: "macOS Squirrel"
   linuxLight: "Linux, светлая"
   linuxDark: "Linux, тёмная"
+  pinshuo: "Pinshuo"
   installTitle: "Как установить"
   openInEditor: "Открыть в редакторе"
   shareLink: "Копировать ссылку на эту тему"

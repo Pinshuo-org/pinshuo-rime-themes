@@ -32,6 +32,7 @@ detail:
   macos: "macOS 스쿼럴(Squirrel)"
   linuxLight: "Linux 라이트"
   linuxDark: "Linux 다크"
+  pinshuo: "Pinshuo"
   installTitle: "설치 방법"
   openInEditor: "편집기에서 열기"
   shareLink: "이 테마 링크 복사"

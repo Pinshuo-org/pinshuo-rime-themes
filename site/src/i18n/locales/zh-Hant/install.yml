@@ -19,3 +19,9 @@ steps:
       - "把整個 fcitx5/pinshuo-<id>-light(或 -dark)資料夾複製到 ~/.local/share/fcitx5/themes/。"
       - "在 ~/.config/fcitx5/conf/classicui.conf 中設定 Theme=pinshuo-<id>-light。"
       - "重新啟動 fcitx5。"
+  - platform: "拼說"
+    frontend: "候選卡片"
+    items:
+      - "把 pinshuo/<id>.json 放進 ~/.config/pinshuo/themes/,檔名不要改。"
+      - "在拼說的設定面板裡選它,或執行 pinshuo config set candidate-theme <id>。"
+      - "不用重新啟動,下一次出現的候選卡片就會用它。淺色和深色依拼說自己的設定。"

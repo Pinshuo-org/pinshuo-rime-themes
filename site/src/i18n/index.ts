@@ -83,6 +83,7 @@ export interface Messages {
     macos: string
     linuxLight: string
     linuxDark: string
+    pinshuo: string
     installTitle: string
     openInEditor: string
     shareLink: string

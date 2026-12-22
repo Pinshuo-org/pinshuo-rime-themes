@@ -19,3 +19,9 @@ steps:
       - "fcitx5/pinshuo-<id>-light(または -dark)フォルダー全体を ~/.local/share/fcitx5/themes/ にコピーしてください。"
       - "~/.config/fcitx5/conf/classicui.conf で Theme=pinshuo-<id>-light を設定してください。"
       - "fcitx5 を再起動してください。"
+  - platform: "Pinshuo"
+    frontend: "候補カード"
+    items:
+      - "pinshuo/<id>.json をファイル名を変えずに ~/.config/pinshuo/themes/ に置きます。"
+      - "Pinshuo の設定パネルで選ぶか、pinshuo config set candidate-theme <id> を実行します。"
+      - "再起動は不要で、次に出る候補カードから使われます。ライトとダークは Pinshuo 自体の設定に従います。"

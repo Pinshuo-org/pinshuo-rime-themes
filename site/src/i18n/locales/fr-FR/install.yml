@@ -19,3 +19,9 @@ steps:
       - "Copiez tout le dossier fcitx5/pinshuo-<id>-light (ou -dark) dans ~/.local/share/fcitx5/themes/."
       - "Dans ~/.config/fcitx5/conf/classicui.conf, réglez Theme=pinshuo-<id>-light."
       - "Redémarrez fcitx5."
+  - platform: "Pinshuo"
+    frontend: "carte de candidats"
+    items:
+      - "Placez pinshuo/<id>.json dans ~/.config/pinshuo/themes/ sans changer son nom."
+      - "Choisissez-le dans le panneau de réglages de Pinshuo, ou lancez pinshuo config set candidate-theme <id>."
+      - "Pas besoin de redémarrer : la prochaine carte de candidats l'utilise. Le clair et le sombre suivent le réglage de Pinshuo."

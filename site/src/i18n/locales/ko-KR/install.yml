@@ -19,3 +19,9 @@ steps:
       - "fcitx5/pinshuo-<id>-light(또는 -dark) 폴더 전체를 ~/.local/share/fcitx5/themes/에 복사하세요."
       - "~/.config/fcitx5/conf/classicui.conf에서 Theme=pinshuo-<id>-light로 설정하세요."
       - "fcitx5를 다시 시작하세요."
+  - platform: "Pinshuo"
+    frontend: "후보 카드"
+    items:
+      - "pinshuo/<id>.json을 파일 이름 그대로 ~/.config/pinshuo/themes/에 넣으세요."
+      - "Pinshuo 설정 패널에서 고르거나 pinshuo config set candidate-theme <id>를 실행하세요."
+      - "다시 시작할 필요 없이 다음 후보 카드부터 적용됩니다. 라이트와 다크는 Pinshuo 자체 설정을 따릅니다."
