@@ -236,7 +236,7 @@ describe("contrast and platform support (5.4)", () => {
   it("warns in the export step when a contrast check fails, and still offers the files", () => {
     render(withMessages(<ExportPanel theme={FAILING} hasFailures={true} />))
     expect(screen.getByText(EN["export.warning"])).toBeTruthy()
-    expect(screen.getAllByRole("button", { name: EN["export.copy"] })).toHaveLength(5)
+    expect(screen.getAllByRole("button", { name: EN["export.copy"] })).toHaveLength(6)
   })
 
   it("does not warn in the export step when everything passes", () => {
@@ -347,6 +347,7 @@ describe("export and import (5.7)", () => {
       `${id}-squirrel.yaml`,
       `pinshuo-${id}-light-theme.conf`,
       `pinshuo-${id}-dark-theme.conf`,
+      `${id}.json`,
       `${id}.theme.yaml`,
     ])
     expect(files.map((f) => f.path)).toEqual([
@@ -354,6 +355,7 @@ describe("export and import (5.7)", () => {
       `squirrel/${id}.yaml`,
       `fcitx5/pinshuo-${id}-light/theme.conf`,
       `fcitx5/pinshuo-${id}-dark/theme.conf`,
+      `pinshuo/${id}.json`,
       `themes/${id}/theme.yaml`,
     ])
   })
@@ -366,6 +368,7 @@ describe("export and import (5.7)", () => {
     expect(screen.getByText(EN["export.where.weasel"])).toBeTruthy()
     expect(screen.getByText(EN["export.where.squirrel"])).toBeTruthy()
     expect(screen.getByText(EN["export.where.fcitx5"].replace("{folder}", `pinshuo-${id}-light`))).toBeTruthy()
+    expect(screen.getByText(EN["export.where.pinshuo"].replaceAll("{id}", id))).toBeTruthy()
   })
 
   it("downloads each file with the bytes of the generated text", async () => {

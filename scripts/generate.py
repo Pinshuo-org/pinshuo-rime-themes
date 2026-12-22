@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""从 themes/*/theme.yaml 生成小狼毫、鼠须管和 fcitx5 的产物。
+"""从 themes/*/theme.yaml 生成小狼毫、鼠须管、fcitx5 的产物和拼说的主题文件。
 
 用法:python3 scripts/generate.py
-会写入 weasel/、squirrel/、fcitx5/,并删除源里已经不存在的主题的旧产物。
+会写入 weasel/、squirrel/、fcitx5/、pinshuo/,并删除源里已经不存在的主题的旧产物。
 """
 
 import sys
@@ -30,7 +30,7 @@ def main():
             path.write_text(text, encoding="utf-8")
             print(f"写入 {rel}")
     # 删除空目录
-    for d in (L.WEASEL, L.SQUIRREL, L.FCITX5):
+    for d in (L.WEASEL, L.SQUIRREL, L.FCITX5, L.PINSHUO):
         if d.is_dir():
             for sub in sorted((p for p in d.rglob("*") if p.is_dir()), reverse=True):
                 if not any(sub.iterdir()):

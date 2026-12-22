@@ -355,6 +355,7 @@ function initTray(items: HTMLLIElement[], byId: Map<string, HTMLLIElement>, t: D
     $<HTMLAnchorElement>("[data-dl=squirrel]").href = li.dataset.dlSquirrel!
     $<HTMLAnchorElement>("[data-dl=linux-light]").href = li.dataset.dlLinuxLight!
     $<HTMLAnchorElement>("[data-dl=linux-dark]").href = li.dataset.linuxDark!
+    $<HTMLAnchorElement>("[data-dl=pinshuo]").href = li.dataset.dlPinshuo!
     const editor = $<HTMLAnchorElement>("[data-editor]")
     editor.href = `${editor.dataset.editorBase}?from=${encodeURIComponent(li.dataset.id!)}`
     tray.querySelectorAll(".idslot").forEach((el) => (el.textContent = li.dataset.id!))

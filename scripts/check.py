@@ -5,7 +5,9 @@
 2. 产物与重新生成的结果逐字一致,没有多余的文件(防止有人直接改了产物)。
 3. 对比度:从产物里读出实际写进去的颜色再量,不是量推导前的数。
    文字对底色至少 7,次要文字和标签对底色至少 4.5,高亮文字对高亮底至少 7,高亮注释对高亮底至少 4.5。
-4. 产物自身的格式:Rime 的 yaml 能解析、颜色是 0xBBGGRR、选择项指向存在的配色;fcitx5 的 theme.conf 有必需的分组。
+4. 产物自身的格式:Rime 的 yaml 能解析、颜色是 0xBBGGRR、选择项指向存在的配色;fcitx5 的 theme.conf 有必需的分组;
+   拼说的主题文件 pinshuo/<id>.json 是拼说能读的 JSON(规则同 pinshuo 仓库 crates/pinshuo-config/src/themes.rs:
+   只有 name、dark、light,三个基色是 #rrggbb,id 和 name 不超长,不和拼说内置主题或 system 重名),基色与源一致。
 5. 展示站的数据 site/src/data/themes.json 与源一致(属于第 2 项);主题数量和 id 唯一性在第 1 项检查。
 6. 金样本 tests/golden 与当前规则一致(scripts/write_goldens.py 生成)。
 
@@ -13,6 +15,7 @@
 """
 
 import configparser
+import json
 import sys
 
 import yaml
@@ -102,6 +105,37 @@ def check_fcitx5(problems, rel, text):
     ])
 
 
+def check_pinshuo(problems, rel, text, themes_by_id):
+    """按拼说读主题文件的规则核对 pinshuo/<id>.json:拼说会跳过的文件在这里就算问题。"""
+    where = rel
+    tid = rel.split("/", 1)[1].removesuffix(".json")
+    try:
+        doc = json.loads(text)
+    except json.JSONDecodeError as e:
+        problems.append(f"{where}: JSON 解析失败: {e}")
+        return
+    if not isinstance(doc, dict) or set(doc) != {"name", "dark", "light"}:
+        problems.append(f"{where}: 应该正好有 name、dark、light 三个键")
+        return
+    name = doc["name"]
+    if not isinstance(name, str) or not name.strip() or any(ord(c) < 32 for c in name):
+        problems.append(f"{where}: name 必须是一行非空文字")
+    t = themes_by_id.get(tid)
+    if t is None:
+        return
+    problems.extend(f"{where}: {msg}" for msg in L.pinshuo_problems(t))
+    for v in L.VARIANTS:
+        block = doc[v]
+        if not isinstance(block, dict) or set(block) != set(L.BASES):
+            problems.append(f"{where}: {v} 应该正好有 {', '.join(L.BASES)}")
+            continue
+        for b in L.BASES:
+            if not isinstance(block[b], str) or not L.HEX.match(block[b]):
+                problems.append(f"{where}: {v}.{b} 不是小写 #rrggbb")
+            elif block[b] != t[v][b]:
+                problems.append(f"{where}: {v}.{b} 是 {block[b]},源里是 {t[v][b]}")
+
+
 def main():
     problems = []
     try:
@@ -136,6 +170,8 @@ def main():
             check_rime(problems, rel, actual, by_id, squirrel=True)
         elif rel.startswith("fcitx5/"):
             check_fcitx5(problems, rel, actual)
+        elif rel.startswith("pinshuo/"):
+            check_pinshuo(problems, rel, actual, by_id)
 
     # 金样本(tests/golden)必须与当前规则生成的结果一致,否则改了映射却没有重新生成
     for rel, text in sorted(W.build().items()):

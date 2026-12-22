@@ -154,6 +154,7 @@ const idSlot = (text: string) =>
               data-dl-weasel={blob(theme.files.weasel)}
               data-dl-squirrel={blob(theme.files.squirrel)}
               data-dl-linux-light={tree(theme.files.fcitx5.light)}
+              data-dl-pinshuo={blob(theme.files.pinshuo)}
               data-hue-label={t.finder.hues[theme.hue]}
               style={`${vars("l", theme.light)};${vars("d", theme.dark)}`}
             >
@@ -331,11 +332,12 @@ const idSlot = (text: string) =>
             <a data-dl="squirrel" data-platform="squirrel" href="#" target="_blank" rel="noopener noreferrer">{t.detail.macos}<small class="yours">{t.detail.yours}</small></a>
             <a data-dl="linux-light" data-platform="fcitx5" href="#" target="_blank" rel="noopener noreferrer">{t.detail.linuxLight}<small class="yours">{t.detail.yours}</small></a>
             <a data-dl="linux-dark" data-platform="fcitx5" href="#" target="_blank" rel="noopener noreferrer">{t.detail.linuxDark}<small class="yours">{t.detail.yours}</small></a>
+            <a data-dl="pinshuo" data-platform="pinshuo" href="#" target="_blank" rel="noopener noreferrer">{t.detail.pinshuo}</a>
           </div>
           <h3>{t.detail.installTitle}</h3>
           <ul class="how">
             {t.install.steps.map((s, i) => (
-              <li data-platform={["weasel", "squirrel", "fcitx5"][i]}>
+              <li data-platform={["weasel", "squirrel", "fcitx5", "pinshuo"][i]}>
                 <strong>{s.platform}</strong>
                 <span>
                   {idSlot(s.items[0]).map((part) => (part === "\u0000" ? <code class="idslot">&lt;id&gt;</code> : part))}

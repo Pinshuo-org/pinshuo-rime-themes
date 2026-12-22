@@ -1068,6 +1068,10 @@ main,
   background: var(--brass);
   color: var(--on-brass);
 }
+/* Pinshuo's own theme file is not tied to an operating system, so it takes a full row under the four Rime files. */
+.take-links a[data-dl="pinshuo"] {
+  grid-column: 1 / -1;
+}
 .how {
   display: grid;
   gap: 6px;

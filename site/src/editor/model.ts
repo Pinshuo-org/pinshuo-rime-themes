@@ -142,13 +142,14 @@ export function previewStyle(theme: ThemeSource, platform: Platform): PreviewSty
 // ---- 导出 ----
 
 export interface ExportFile {
-  id: "weasel" | "squirrel" | "fcitx5Light" | "fcitx5Dark" | "source"
+  id: "weasel" | "squirrel" | "fcitx5Light" | "fcitx5Dark" | "pinshuo" | "source"
   // 在仓库里的路径(说明里用)。
   path: string
   // 下载时的文件名。fcitx5 的文件名带上目录名,方便看出放进哪个目录(决定见 docs/decisions/0001)。
   fileName: string
   text: string
-  platform: Platform | "source"
+  // pinshuo:拼说自己的主题文件。拼说不是 Rime 前端,不在预览的平台标签里,样式预设对它不起作用。
+  platform: Platform | "pinshuo" | "source"
 }
 
 export function exportFiles(theme: ThemeSource): ExportFile[] {
@@ -171,6 +172,7 @@ export function exportFiles(theme: ThemeSource): ExportFile[] {
       text: files[`fcitx5/pinshuo-${id}-dark/theme.conf`],
       platform: "fcitx5",
     },
+    { id: "pinshuo", path: `pinshuo/${id}.json`, fileName: `${id}.json`, text: files[`pinshuo/${id}.json`], platform: "pinshuo" },
     { id: "source", path: `themes/${id}/theme.yaml`, fileName: `${id}.theme.yaml`, text: writeSource(theme), platform: "source" },
   ]
 }

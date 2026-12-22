@@ -1,4 +1,4 @@
-"""主题的共用逻辑:读源、推导角色、渲染三个平台的产物、对比度。
+"""主题的共用逻辑:读源、推导角色、渲染三个平台的产物和拼说主题文件、对比度。
 
 只用标准库加 PyYAML(`pip install pyyaml`)。推导规则与拼说候选卡片(pinshuo 仓库
 `frontends/ui/src/theme.rs` 的 `build`)一致:文字对表面至少 7,次要文字和强调色文字至少 4.5。
@@ -16,6 +16,7 @@ THEMES = ROOT / "themes"
 WEASEL = ROOT / "weasel"
 SQUIRREL = ROOT / "squirrel"
 FCITX5 = ROOT / "fcitx5"
+PINSHUO = ROOT / "pinshuo"  # 拼说自己的主题文件(pinshuo 仓库决策 0073),放进拼说配置目录的 themes/
 SITE_DATA = "site/src/data/themes.json"  # 展示站读的主题数据,由 generate.py 生成
 RULES_PATH = ROOT / "shared" / "theme-rules.json"  # 共用规则:推导、阈值、预设、平台映射
 
@@ -25,6 +26,12 @@ BASES = ("surface", "text", "accent")
 VARIANTS = ("light", "dark")
 
 PLATFORMS = ("weasel", "squirrel", "fcitx5")
+
+# 拼说主题文件的规则,与 pinshuo 仓库 crates/pinshuo-config/src/themes.rs 一致:
+# 文件名(不含 .json)就是 id,最长 32 个字符;name 最长 24 个字符;不能和内置主题或 system 重名。
+PINSHUO_MAX_ID = 32
+PINSHUO_MAX_NAME = 24
+PINSHUO_RESERVED = ("system", "dai", "indigo", "amber", "rouge", "moss")
 GROUPS = ("shape", "density", "text", "shadow", "translucency", "layout")
 SUPPORT = ("supported", "unsupported", "unverified")
 RULE_KEYS = ("version", "poles", "derive", "contrast", "fcitx5", "platforms", "groups", "evidence")
@@ -410,6 +417,32 @@ def render_fcitx5(t, variant):
     return "\n".join(parts)
 
 
+def render_pinshuo(t):
+    """拼说的主题文件(JSON)。只写源里的三个基色,其余角色由拼说按同一套规则推出,所以不写推导后的颜色。
+    JSON 不能带注释,所以没有"由脚本生成"的头;格式与拼说内置主题文件相同(每个变体一行)。"""
+    def variant(v):
+        return "{ " + ", ".join(f'"{b}": "{t[v][b]}"' for b in BASES) + " }"
+    return (
+        "{\n"
+        f'  "name": {json.dumps(t["name"], ensure_ascii=False)},\n'
+        f'  "dark": {variant("dark")},\n'
+        f'  "light": {variant("light")}\n'
+        "}\n"
+    )
+
+
+def pinshuo_problems(t):
+    """拼说装得上这套主题吗?返回问题列表(空表示能装)。"""
+    p = []
+    if len(t["id"]) > PINSHUO_MAX_ID:
+        p.append(f"id 超过 {PINSHUO_MAX_ID} 个字符,拼说会跳过这个主题文件")
+    if t["id"] in PINSHUO_RESERVED:
+        p.append(f"id {t['id']} 与拼说的内置主题或 system 重名,拼说会跳过这个主题文件")
+    if len(t["name"].strip()) > PINSHUO_MAX_NAME:
+        p.append(f"name 超过 {PINSHUO_MAX_NAME} 个字符,拼说会跳过这个主题文件")
+    return p
+
+
 # 展示站按"色相家族"筛选主题。家族由浅色强调色的色相(HSL)决定,边界写在这里,站点只读结果。
 HUE_FAMILIES = (
     ("red", 345, 15),
@@ -476,6 +509,7 @@ def render_site_data(themes):
             "weasel": f"weasel/{t['id']}.yaml",
             "squirrel": f"squirrel/{t['id']}.yaml",
             "fcitx5": {v: f"fcitx5/{fcitx5_dirname(t, v)}" for v in VARIANTS},
+            "pinshuo": f"pinshuo/{t['id']}.json",
         }
         items.append(item)
     doc = {"generatedBy": "scripts/generate.py", "themes": items}
@@ -490,6 +524,7 @@ def render_all(themes):
         out[f"squirrel/{t['id']}.yaml"] = render_rime(t, squirrel=True)
         for v in VARIANTS:
             out[f"fcitx5/{fcitx5_dirname(t, v)}/theme.conf"] = render_fcitx5(t, v)
+        out[f"pinshuo/{t['id']}.json"] = render_pinshuo(t)
     out[SITE_DATA] = render_site_data(themes)
     return out
 
@@ -500,8 +535,9 @@ def existing_outputs():
     for d in (WEASEL, SQUIRREL):
         if d.is_dir():
             found |= {str(p.relative_to(ROOT)) for p in d.rglob("*") if p.is_file()}
-    if FCITX5.is_dir():
-        found |= {str(p.relative_to(ROOT)) for p in FCITX5.rglob("*") if p.is_file()}
+    for d in (FCITX5, PINSHUO):
+        if d.is_dir():
+            found |= {str(p.relative_to(ROOT)) for p in d.rglob("*") if p.is_file()}
     if (ROOT / SITE_DATA).is_file():
         found.add(SITE_DATA)
     return found

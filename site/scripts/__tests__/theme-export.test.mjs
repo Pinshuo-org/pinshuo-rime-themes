@@ -1,4 +1,4 @@
-// 任务 3.3:浏览器导出的四个文件与 generate.py 的产物逐字节相等。
+// 任务 3.3:浏览器导出的四个文件和拼说主题文件与 generate.py 的产物逐字节相等。
 // 覆盖:100 套目录主题(默认样式)、每个预设组的每个选项、组合预设、两个边缘颜色(金样本 tests/golden)。
 import assert from "node:assert/strict"
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs"
@@ -52,6 +52,7 @@ test("every preset option, the combined preset and the edge colours match the go
       [`squirrel/${t.id}.yaml`]: "squirrel.yaml",
       [`fcitx5/pinshuo-${t.id}-light/theme.conf`]: "fcitx5-light/theme.conf",
       [`fcitx5/pinshuo-${t.id}-dark/theme.conf`]: "fcitx5-dark/theme.conf",
+      [`pinshuo/${t.id}.json`]: "pinshuo.json",
     }
     for (const [exportedPath, goldenRel] of Object.entries(expected)) {
       assert.equal(files[exportedPath], read(join(dir, goldenRel)), `${name} ${goldenRel}`)
@@ -65,6 +66,7 @@ test("a preset that is not supported on a platform is absent from that platform'
   const files = exportAll(t, rules)
   assert.ok(files[`squirrel/${t.id}.yaml`].includes("  style/candidate_list_layout: stacked"))
   assert.ok(!files[`weasel/${t.id}.yaml`].includes("stacked"))
+  assert.deepEqual(JSON.parse(files[`pinshuo/${t.id}.json`]), { name: t.name, dark: t.dark, light: t.light }, "拼说主题文件只有名字和基色,不带样式预设")
   for (const path of Object.keys(files).filter((p) => p.startsWith("fcitx5/"))) {
     assert.ok(!/font|corner|image/i.test(files[path]), `${path} 不应含字体、圆角或图片`)
   }

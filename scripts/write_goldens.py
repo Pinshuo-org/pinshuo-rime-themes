@@ -5,7 +5,7 @@
 - 每个预设组的每个选项各一套(基准主题,其余取默认);
 - 一套把所有预设组都改掉的组合;
 - 两个边缘颜色(几乎纯黑的深色底、几乎纯白的浅色底,强调色对比度不够)。
-100 套主题的默认输出就是仓库里已经提交的 weasel/、squirrel/、fcitx5/,由 tests/test_golden.py 直接比对。
+100 套主题的默认输出就是仓库里已经提交的 weasel/、squirrel/、fcitx5/、pinshuo/,由 tests/test_golden.py 直接比对。
 
 用法:python3 scripts/write_goldens.py
 同一份源重复运行,输出逐字节相同。金样本只能由本脚本生成,不要手改。
@@ -35,13 +35,14 @@ COMBINED = {"shape": "soft", "density": "compact", "text": "large", "shadow": "s
 
 
 def _outputs(theme, prefix):
-    """一套主题的源(input.yaml,TypeScript 测试读它)和四类产物(两个 fcitx5 目录),路径加上 prefix。"""
+    """一套主题的源(input.yaml,TypeScript 测试读它)、四类产物(两个 fcitx5 目录)和拼说主题文件,路径加上 prefix。"""
     out = {}
     out[f"{prefix}/input.yaml"] = yaml.safe_dump(theme, allow_unicode=True, sort_keys=False)
     out[f"{prefix}/weasel.yaml"] = L.render_rime(theme, squirrel=False)
     out[f"{prefix}/squirrel.yaml"] = L.render_rime(theme, squirrel=True)
     for v in L.VARIANTS:
         out[f"{prefix}/fcitx5-{v}/theme.conf"] = L.render_fcitx5(theme, v)
+    out[f"{prefix}/pinshuo.json"] = L.render_pinshuo(theme)
     return out
 
 

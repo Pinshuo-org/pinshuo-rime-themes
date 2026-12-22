@@ -1,4 +1,4 @@
-// 四个平台文件的导出。逐字节对应 scripts/themelib.py 的 render_rime、style_lines、fcitx5_values、render_fcitx5。
+// 四个平台文件和拼说主题文件的导出。逐字节对应 scripts/themelib.py 的 render_rime、style_lines、fcitx5_values、render_fcitx5、render_pinshuo。
 // 任何一处字符串拼接不同,金样本测试(site/scripts/__tests__/theme-export.test.mjs)都会失败。
 import { contrastHex, derive, parseHex, toHex, type BasePalette, type DeriveRules, type Roles } from "./color.ts"
 
@@ -171,13 +171,21 @@ export function renderFcitx5(t: ThemeSource, variant: Variant, rules: ExportRule
   return parts.join("\n")
 }
 
-// 四个文件的全部内容,路径与 generate.py 的一致(相对于一套主题的目录)。
+// 拼说的主题文件(pinshuo 仓库决策 0073):只有名字和源里的三个基色,其余角色由拼说按同一套规则推出。
+// 布局与拼说内置主题文件相同;JSON.stringify 对名字的转义与 Python 的 json.dumps(ensure_ascii=False) 一致。
+export function renderPinshuo(t: ThemeSource): string {
+  const variant = (v: Variant) => `{ ${(["surface", "text", "accent"] as const).map((b) => `"${b}": "${t[v][b]}"`).join(", ")} }`
+  return `{\n  "name": ${JSON.stringify(t.name)},\n  "dark": ${variant("dark")},\n  "light": ${variant("light")}\n}\n`
+}
+
+// 全部文件的内容,路径与 generate.py 的一致(相对于一套主题的目录)。
 export function exportAll(t: ThemeSource, rules: ExportRules): Record<string, string> {
   return {
     [`weasel/${t.id}.yaml`]: renderRime(t, false, rules),
     [`squirrel/${t.id}.yaml`]: renderRime(t, true, rules),
     [`fcitx5/pinshuo-${t.id}-light/theme.conf`]: renderFcitx5(t, "light", rules),
     [`fcitx5/pinshuo-${t.id}-dark/theme.conf`]: renderFcitx5(t, "dark", rules),
+    [`pinshuo/${t.id}.json`]: renderPinshuo(t),
   }
 }
 

@@ -104,13 +104,14 @@ describe("presets and support", () => {
 })
 
 describe("export", () => {
-  it("offers the four platform files and the source, with fcitx5 names that carry the directory", () => {
+  it("offers the four platform files, the Pinshuo theme file and the source, with fcitx5 names that carry the directory", () => {
     const files = exportFiles(CATALOG[0])
     expect(files.map((f) => f.fileName)).toEqual([
       `${CATALOG[0].id}-weasel.yaml`,
       `${CATALOG[0].id}-squirrel.yaml`,
       `pinshuo-${CATALOG[0].id}-light-theme.conf`,
       `pinshuo-${CATALOG[0].id}-dark-theme.conf`,
+      `${CATALOG[0].id}.json`,
       `${CATALOG[0].id}.theme.yaml`,
     ])
     expect(files[2].path).toBe(`fcitx5/pinshuo-${CATALOG[0].id}-light/theme.conf`)
@@ -121,7 +122,8 @@ describe("export", () => {
     const generated = exportAll(t, RULES)
     expect(files[0].text).toBe(generated[`weasel/${t.id}.yaml`])
     expect(files[1].text).toBe(generated[`squirrel/${t.id}.yaml`])
-    expect(files[4].text).toBe(writeSource(t))
+    expect(files[4].text).toBe(generated[`pinshuo/${t.id}.json`])
+    expect(files[5].text).toBe(writeSource(t))
   })
 })
 

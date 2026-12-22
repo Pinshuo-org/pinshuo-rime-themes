@@ -48,8 +48,8 @@ function expandedKeys(): string[] {
   for (const s of ["supported", "unsupported", "unverified"]) out.push(`presets.support.${s}`)
   for (const pair of ["candidate", "preedit", "hlCandidate", "hlPreedit", "comment", "hlComment", "label"]) out.push(`contrast.pair.${pair}`)
   for (const p of PLATFORMS) out.push(`previews.${p}`, `export.where.${p}`)
-  out.push("export.where.source")
-  for (const id of ["weasel", "squirrel", "fcitx5Light", "fcitx5Dark", "source"]) out.push(`export.file.${id}`)
+  out.push("export.where.pinshuo", "export.where.source")
+  for (const id of ["weasel", "squirrel", "fcitx5Light", "fcitx5Dark", "pinshuo", "source"]) out.push(`export.file.${id}`)
   for (const id of ["start", "edit", "check", "export"]) out.push(`guide.step.${id}`)
   for (const k of engineKeys("source.ts")) out.push(`error.${k}`)
   // writeFailed 是保存失败的原因(显示为 saved.reasonWriteFailed),不是存储通知,所以不展开为 storage.*。
