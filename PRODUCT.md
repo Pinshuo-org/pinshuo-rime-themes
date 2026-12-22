@@ -20,7 +20,7 @@ Astro 静态站(`site/`),10 种语言各一个 `/<locale>/` 路由(入口 `en-US
 
 ## Positioning
 
-一份与平台无关的源(`themes/<id>/theme.yaml`:三个基色,深浅各一组)生成三个平台的产物,每套的对比度都在产物里实测达标(文字对底色至少 7)。配色与拼说(Pinshuo)自己的候选卡片一致。
+一份与平台无关的源(`themes/<id>/theme.yaml`:三个基色,深浅各一组)生成三个平台的产物,每套的对比度都在产物里实测达标(文字对底色至少 7)。配色与拼说(Pinshuo)自己的候选卡片一致,每套另有一个拼说主题文件 `pinshuo/<id>.json`,拼说用户可以直接装。
 
 ## Operating Context
 

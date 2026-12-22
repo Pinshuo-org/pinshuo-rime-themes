@@ -14,6 +14,8 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 | macOS | 鼠须管(Squirrel) | `squirrel.custom.yaml` 配色段 |
 | Linux | fcitx5-rime | fcitx5 主题(`~/.local/share/fcitx5/themes/`) |
 
+拼说自己的候选卡片也能用这些主题:每套另外生成一个拼说主题文件 `pinshuo/<id>.json`(拼说决策 0073 的格式)。
+
 ## 主题
 
 100 套,每套都有浅色和深色,按常见软件、AI 工具、开发者生态、硬件出行与消费品牌等产品特征归类,例如微信(`wechat`)、QQ(`qq`)、Facebook(`facebook`)、特斯拉(`tesla`)、YouTube(`youtube`)、GitHub(`github`)、Claude(`claude`)、Spotify(`spotify`)。完整列表见展示站或 `themes/` 目录。配色与拼说自己的候选卡片一致,文字对底色的对比度至少 7。
@@ -25,6 +27,7 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 - **Windows(小狼毫)**:把 `weasel/<id>.yaml` 里 `patch:` 下面的内容并进 `weasel.custom.yaml`,重新部署。默认用浅色;要深色,把 `style/color_scheme` 改成 `pinshuo_<id>_dark`。
 - **macOS(鼠须管)**:把 `squirrel/<id>.yaml` 里 `patch:` 下面的内容并进 `squirrel.custom.yaml`,重新部署。浅色和深色跟随系统。
 - **Linux(fcitx5-rime)**:把 `fcitx5/pinshuo-<id>-light` 或 `-dark` 整个目录复制到 `~/.local/share/fcitx5/themes/`,在 `~/.config/fcitx5/conf/classicui.conf` 里设 `Theme=pinshuo-<id>-light`(或 `-dark`),重启 fcitx5。
+- **拼说**:把 `pinshuo/<id>.json` 原名放进拼说配置目录的 `themes/`(默认 `~/.config/pinshuo/themes/`),在设置面板里选它,或运行 `pinshuo config set candidate-theme <id>`。不用重启;浅色和深色按拼说自己的 `candidate-scheme`。样式预设(圆角、间距等)对拼说不起作用。
 
 ## 展示站
 
@@ -32,13 +35,14 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 
 ## 目录
 
-一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`(三个基色,深浅各一组),由脚本生成三个平台的产物并提交进仓库,用户直接下载即可:
+一个主题只写一份与平台无关的源 `themes/<id>/theme.yaml`(三个基色,深浅各一组),由脚本生成三个平台的产物和拼说主题文件并提交进仓库,用户直接下载即可:
 
 ```text
 themes/<id>/theme.yaml            源
 weasel/<id>.yaml                  小狼毫补丁(浅、深两个配色)
 squirrel/<id>.yaml                鼠须管补丁(浅、深两个配色)
 fcitx5/pinshuo-<id>-<light|dark>/ fcitx5 主题目录
+pinshuo/<id>.json                 拼说主题文件(名字加深浅两组基色)
 scripts/                          generate.py 生成,check.py 检查
 site/                             展示站(Astro),site/src/data/themes.json 是生成的数据
 ```
