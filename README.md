@@ -27,7 +27,7 @@ Rime 引擎和方案(如万象)不管外观,候选窗由各平台的前端绘制
 - **Windows(小狼毫)**:把 `weasel/<id>.yaml` 里 `patch:` 下面的内容并进 `weasel.custom.yaml`,重新部署。默认用浅色;要深色,把 `style/color_scheme` 改成 `pinshuo_<id>_dark`。
 - **macOS(鼠须管)**:把 `squirrel/<id>.yaml` 里 `patch:` 下面的内容并进 `squirrel.custom.yaml`,重新部署。浅色和深色跟随系统。
 - **Linux(fcitx5-rime)**:把 `fcitx5/pinshuo-<id>-light` 或 `-dark` 整个目录复制到 `~/.local/share/fcitx5/themes/`,在 `~/.config/fcitx5/conf/classicui.conf` 里设 `Theme=pinshuo-<id>-light`(或 `-dark`),重启 fcitx5。
-- **拼说**:把 `pinshuo/<id>.json` 原名放进拼说配置目录的 `themes/`(默认 `~/.config/pinshuo/themes/`),在设置面板里选它,或运行 `pinshuo config set candidate-theme <id>`。不用重启;浅色和深色按拼说自己的 `candidate-scheme`。样式预设(圆角、间距等)对拼说不起作用。
+- **拼说**:在拼说设置面板的「通用 → 主题库」里点「浏览主题库」,搜索后直接安装、使用;或运行 `pinshuo theme search 绿`、`pinshuo theme install <id> --use`。客户端读的是站点发布的索引 `https://rime-themes.hagicode.com/pinshuo/themes.json`,单个文件在 `/pinshuo/themes/<id>.json`。也可以手动把 `pinshuo/<id>.json` 原名放进拼说配置目录的 `themes/`(默认 `~/.config/pinshuo/themes/`),在设置面板里选它,或运行 `pinshuo config set candidate-theme <id>`。不用重启;浅色和深色按拼说自己的 `candidate-scheme`。样式预设(圆角、间距等)对拼说不起作用。
 
 ## 展示站
 
