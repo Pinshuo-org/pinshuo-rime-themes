@@ -1,0 +1,5 @@
+{
+  "name": "WPS Office",
+  "dark": { "surface": "#1c1613", "text": "#f2eae6", "accent": "#f26530" },
+  "light": { "surface": "#fcf6f4", "text": "#261813", "accent": "#d83b01" }
+}

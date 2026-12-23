@@ -1,0 +1,5 @@
+{
+  "name": "Docker",
+  "dark": { "surface": "#141b24", "text": "#e8f0f7", "accent": "#4daef5" },
+  "light": { "surface": "#f3f8fc", "text": "#141f29", "accent": "#2496ed" }
+}

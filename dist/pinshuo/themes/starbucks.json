@@ -1,0 +1,5 @@
+{
+  "name": "星巴克",
+  "dark": { "surface": "#131b18", "text": "#e7f1ed", "accent": "#29a87a" },
+  "light": { "surface": "#f3f9f6", "text": "#13211b", "accent": "#00704a" }
+}

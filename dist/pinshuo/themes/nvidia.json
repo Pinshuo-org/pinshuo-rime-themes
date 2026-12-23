@@ -1,0 +1,5 @@
+{
+  "name": "NVIDIA",
+  "dark": { "surface": "#151a13", "text": "#eaf2e5", "accent": "#8cd60a" },
+  "light": { "surface": "#f5faf2", "text": "#182113", "accent": "#76b900" }
+}

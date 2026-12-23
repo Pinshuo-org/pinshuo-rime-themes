@@ -1,0 +1,5 @@
+{
+  "name": "LinkedIn",
+  "dark": { "surface": "#1b1f23", "text": "#e8ecf0", "accent": "#52a3f5" },
+  "light": { "surface": "#f4f6f8", "text": "#191f24", "accent": "#0a66c2" }
+}

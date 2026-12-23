@@ -1,0 +1,2207 @@
+{
+  "format": "pinshuo-theme-index",
+  "version": 1,
+  "site": "https://rime-themes.hagicode.com/",
+  "themes": [
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "nameEn": "Airbnb",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/airbnb.json",
+      "theme": {
+        "name": "Airbnb",
+        "dark": {
+          "surface": "#1c1516",
+          "text": "#f2e9ea",
+          "accent": "#ff787d"
+        },
+        "light": {
+          "surface": "#fcf5f6",
+          "text": "#261618",
+          "accent": "#ff5a5f"
+        }
+      }
+    },
+    {
+      "id": "alipay",
+      "name": "支付宝",
+      "nameEn": "Alipay",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/alipay.json",
+      "theme": {
+        "name": "支付宝",
+        "dark": {
+          "surface": "#141924",
+          "text": "#e8eff8",
+          "accent": "#4794ff"
+        },
+        "light": {
+          "surface": "#f3f7fc",
+          "text": "#131c29",
+          "accent": "#1677ff"
+        }
+      }
+    },
+    {
+      "id": "amazon",
+      "name": "亚马逊",
+      "nameEn": "Amazon",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/amazon.json",
+      "theme": {
+        "name": "亚马逊",
+        "dark": {
+          "surface": "#232f3e",
+          "text": "#f2f4f7",
+          "accent": "#ff9f2e"
+        },
+        "light": {
+          "surface": "#f6f7f9",
+          "text": "#1d242c",
+          "accent": "#e47911"
+        }
+      }
+    },
+    {
+      "id": "amd",
+      "name": "AMD",
+      "nameEn": "AMD",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/amd.json",
+      "theme": {
+        "name": "AMD",
+        "dark": {
+          "surface": "#141414",
+          "text": "#f0f0f0",
+          "accent": "#f24444"
+        },
+        "light": {
+          "surface": "#f5f5f5",
+          "text": "#1c1c1c",
+          "accent": "#ed1c24"
+        }
+      }
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "nameEn": "Android",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/android.json",
+      "theme": {
+        "name": "Android",
+        "dark": {
+          "surface": "#131b16",
+          "text": "#e7f2eb",
+          "accent": "#4ee692"
+        },
+        "light": {
+          "surface": "#f2faf5",
+          "text": "#132119",
+          "accent": "#3ddc84"
+        }
+      }
+    },
+    {
+      "id": "apple",
+      "name": "苹果",
+      "nameEn": "Apple",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/apple.json",
+      "theme": {
+        "name": "苹果",
+        "dark": {
+          "surface": "#1c1c1e",
+          "text": "#f5f5f7",
+          "accent": "#0a84ff"
+        },
+        "light": {
+          "surface": "#f5f5f7",
+          "text": "#1d1d1f",
+          "accent": "#007aff"
+        }
+      }
+    },
+    {
+      "id": "arc",
+      "name": "Arc",
+      "nameEn": "Arc",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "pink",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/arc.json",
+      "theme": {
+        "name": "Arc",
+        "dark": {
+          "surface": "#1a1518",
+          "text": "#f2e9ed",
+          "accent": "#ff749e"
+        },
+        "light": {
+          "surface": "#fcf4f7",
+          "text": "#24151c",
+          "accent": "#fc5185"
+        }
+      }
+    },
+    {
+      "id": "arch-linux",
+      "name": "Arch Linux",
+      "nameEn": "Arch Linux",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/arch-linux.json",
+      "theme": {
+        "name": "Arch Linux",
+        "dark": {
+          "surface": "#141b22",
+          "text": "#e7f0f7",
+          "accent": "#38a9e3"
+        },
+        "light": {
+          "surface": "#f2f8fc",
+          "text": "#121e26",
+          "accent": "#1793d1"
+        }
+      }
+    },
+    {
+      "id": "bilibili",
+      "name": "哔哩哔哩",
+      "nameEn": "Bilibili",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "pink",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/bilibili.json",
+      "theme": {
+        "name": "哔哩哔哩",
+        "dark": {
+          "surface": "#1a1719",
+          "text": "#f2e9ed",
+          "accent": "#ff85a8"
+        },
+        "light": {
+          "surface": "#fdf6f8",
+          "text": "#21181c",
+          "accent": "#fb7299"
+        }
+      }
+    },
+    {
+      "id": "byd",
+      "name": "比亚迪",
+      "nameEn": "BYD",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/byd.json",
+      "theme": {
+        "name": "比亚迪",
+        "dark": {
+          "surface": "#1a1414",
+          "text": "#f1e9e9",
+          "accent": "#f04630"
+        },
+        "light": {
+          "surface": "#fbf5f5",
+          "text": "#221515",
+          "accent": "#d81e06"
+        }
+      }
+    },
+    {
+      "id": "chrome",
+      "name": "Chrome",
+      "nameEn": "Chrome",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/chrome.json",
+      "theme": {
+        "name": "Chrome",
+        "dark": {
+          "surface": "#181c22",
+          "text": "#e9eef5",
+          "accent": "#569af2"
+        },
+        "light": {
+          "surface": "#f4f8fc",
+          "text": "#171e26",
+          "accent": "#1a73e8"
+        }
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "nameEn": "Claude",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/claude.json",
+      "theme": {
+        "name": "Claude",
+        "dark": {
+          "surface": "#1c1815",
+          "text": "#f2ebe5",
+          "accent": "#e58d6f"
+        },
+        "light": {
+          "surface": "#faf7f4",
+          "text": "#241c17",
+          "accent": "#d97757"
+        }
+      }
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "nameEn": "Cloudflare",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/cloudflare.json",
+      "theme": {
+        "name": "Cloudflare",
+        "dark": {
+          "surface": "#1c1713",
+          "text": "#f4ece5",
+          "accent": "#f79a4a"
+        },
+        "light": {
+          "surface": "#fcf7f3",
+          "text": "#261b12",
+          "accent": "#f38020"
+        }
+      }
+    },
+    {
+      "id": "coca-cola",
+      "name": "可口可乐",
+      "nameEn": "Coca-Cola",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/coca-cola.json",
+      "theme": {
+        "name": "可口可乐",
+        "dark": {
+          "surface": "#1d1314",
+          "text": "#f3eae8",
+          "accent": "#f53b42"
+        },
+        "light": {
+          "surface": "#fbf6f0",
+          "text": "#261416",
+          "accent": "#d90012"
+        }
+      }
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "nameEn": "Cursor",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/cursor.json",
+      "theme": {
+        "name": "Cursor",
+        "dark": {
+          "surface": "#14181b",
+          "text": "#e9eff2",
+          "accent": "#2ecae8"
+        },
+        "light": {
+          "surface": "#f2f9fb",
+          "text": "#131f24",
+          "accent": "#00b4d8"
+        }
+      }
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "nameEn": "DeepSeek",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/deepseek.json",
+      "theme": {
+        "name": "DeepSeek",
+        "dark": {
+          "surface": "#141724",
+          "text": "#e8ecfa",
+          "accent": "#738bff"
+        },
+        "light": {
+          "surface": "#f4f6fc",
+          "text": "#14192b",
+          "accent": "#4d6bfe"
+        }
+      }
+    },
+    {
+      "id": "dingtalk",
+      "name": "钉钉",
+      "nameEn": "DingTalk",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/dingtalk.json",
+      "theme": {
+        "name": "钉钉",
+        "dark": {
+          "surface": "#151c28",
+          "text": "#e8eff8",
+          "accent": "#4596ff"
+        },
+        "light": {
+          "surface": "#f3f6fc",
+          "text": "#141d2b",
+          "accent": "#006de6"
+        }
+      }
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "nameEn": "Discord",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/discord.json",
+      "theme": {
+        "name": "Discord",
+        "dark": {
+          "surface": "#1e1f22",
+          "text": "#dbdee1",
+          "accent": "#7289da"
+        },
+        "light": {
+          "surface": "#f5f6fa",
+          "text": "#1e1f22",
+          "accent": "#5865f2"
+        }
+      }
+    },
+    {
+      "id": "dji",
+      "name": "大疆",
+      "nameEn": "DJI",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/dji.json",
+      "theme": {
+        "name": "大疆",
+        "dark": {
+          "surface": "#16191d",
+          "text": "#e9edf2",
+          "accent": "#94a3b8"
+        },
+        "light": {
+          "surface": "#f5f7fa",
+          "text": "#181d24",
+          "accent": "#475569"
+        }
+      }
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "nameEn": "Docker",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/docker.json",
+      "theme": {
+        "name": "Docker",
+        "dark": {
+          "surface": "#141b24",
+          "text": "#e8f0f7",
+          "accent": "#4daef5"
+        },
+        "light": {
+          "surface": "#f3f8fc",
+          "text": "#141f29",
+          "accent": "#2496ed"
+        }
+      }
+    },
+    {
+      "id": "douban",
+      "name": "豆瓣",
+      "nameEn": "Douban",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/douban.json",
+      "theme": {
+        "name": "豆瓣",
+        "dark": {
+          "surface": "#141c15",
+          "text": "#e8f2e9",
+          "accent": "#2ad146"
+        },
+        "light": {
+          "surface": "#f3faf4",
+          "text": "#142216",
+          "accent": "#00b51d"
+        }
+      }
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "nameEn": "Doubao",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/doubao.json",
+      "theme": {
+        "name": "豆包",
+        "dark": {
+          "surface": "#141924",
+          "text": "#e8effa",
+          "accent": "#5998ff"
+        },
+        "light": {
+          "surface": "#f3f7fc",
+          "text": "#131c2b",
+          "accent": "#2979ff"
+        }
+      }
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "nameEn": "Douyin",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/douyin.json",
+      "theme": {
+        "name": "抖音",
+        "dark": {
+          "surface": "#161823",
+          "text": "#f1f1f5",
+          "accent": "#ff3b60"
+        },
+        "light": {
+          "surface": "#f8f6f8",
+          "text": "#161823",
+          "accent": "#fe2c55"
+        }
+      }
+    },
+    {
+      "id": "eleme",
+      "name": "饿了么",
+      "nameEn": "Ele.me",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/eleme.json",
+      "theme": {
+        "name": "饿了么",
+        "dark": {
+          "surface": "#121c26",
+          "text": "#e8f2fa",
+          "accent": "#38b6ff"
+        },
+        "light": {
+          "surface": "#f1f9fe",
+          "text": "#121f29",
+          "accent": "#00a6ff"
+        }
+      }
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "nameEn": "Facebook",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/facebook.json",
+      "theme": {
+        "name": "Facebook",
+        "dark": {
+          "surface": "#18191a",
+          "text": "#e4e6eb",
+          "accent": "#4599ff"
+        },
+        "light": {
+          "surface": "#f0f2f5",
+          "text": "#1c1e21",
+          "accent": "#1877f2"
+        }
+      }
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "nameEn": "Fedora",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/fedora.json",
+      "theme": {
+        "name": "Fedora",
+        "dark": {
+          "surface": "#151a24",
+          "text": "#e9eef7",
+          "accent": "#6294db"
+        },
+        "light": {
+          "surface": "#f4f7fb",
+          "text": "#151d2b",
+          "accent": "#3c6eb4"
+        }
+      }
+    },
+    {
+      "id": "feishu",
+      "name": "飞书",
+      "nameEn": "Feishu",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/feishu.json",
+      "theme": {
+        "name": "飞书",
+        "dark": {
+          "surface": "#131b1a",
+          "text": "#e8f2f0",
+          "accent": "#24d6c0"
+        },
+        "light": {
+          "surface": "#f2faf9",
+          "text": "#13211f",
+          "accent": "#00b8a3"
+        }
+      }
+    },
+    {
+      "id": "ferrari",
+      "name": "法拉利",
+      "nameEn": "Ferrari",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/ferrari.json",
+      "theme": {
+        "name": "法拉利",
+        "dark": {
+          "surface": "#1a1414",
+          "text": "#f2e8e8",
+          "accent": "#f53838"
+        },
+        "light": {
+          "surface": "#fcf5f5",
+          "text": "#241414",
+          "accent": "#dc0000"
+        }
+      }
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "nameEn": "Figma",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "purple",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/figma.json",
+      "theme": {
+        "name": "Figma",
+        "dark": {
+          "surface": "#1b1822",
+          "text": "#eeeaf5",
+          "accent": "#b880ff"
+        },
+        "light": {
+          "surface": "#f7f4fc",
+          "text": "#1e1826",
+          "accent": "#a259ff"
+        }
+      }
+    },
+    {
+      "id": "firefox",
+      "name": "Firefox",
+      "nameEn": "Firefox",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/firefox.json",
+      "theme": {
+        "name": "Firefox",
+        "dark": {
+          "surface": "#1c1614",
+          "text": "#f3ebe7",
+          "accent": "#ff8c5e"
+        },
+        "light": {
+          "surface": "#fcf6f4",
+          "text": "#261914",
+          "accent": "#ff7139"
+        }
+      }
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "nameEn": "Gemini",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/gemini.json",
+      "theme": {
+        "name": "Gemini",
+        "dark": {
+          "surface": "#161524",
+          "text": "#eceafa",
+          "accent": "#8e75ff"
+        },
+        "light": {
+          "surface": "#f5f4fc",
+          "text": "#19172b",
+          "accent": "#6b5ce7"
+        }
+      }
+    },
+    {
+      "id": "genshin",
+      "name": "原神",
+      "nameEn": "Genshin Impact",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/genshin.json",
+      "theme": {
+        "name": "原神",
+        "dark": {
+          "surface": "#191815",
+          "text": "#f2eee5",
+          "accent": "#d9b566"
+        },
+        "light": {
+          "surface": "#faf8f3",
+          "text": "#242016",
+          "accent": "#c59b43"
+        }
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "nameEn": "Git",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/git.json",
+      "theme": {
+        "name": "Git",
+        "dark": {
+          "surface": "#1c1513",
+          "text": "#f3eae7",
+          "accent": "#f56e54"
+        },
+        "light": {
+          "surface": "#fcf6f4",
+          "text": "#261814",
+          "accent": "#f05032"
+        }
+      }
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "nameEn": "GitHub",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/github.json",
+      "theme": {
+        "name": "GitHub",
+        "dark": {
+          "surface": "#0d1117",
+          "text": "#e6edf3",
+          "accent": "#3fb950"
+        },
+        "light": {
+          "surface": "#f6f8fa",
+          "text": "#1f2328",
+          "accent": "#1f883d"
+        }
+      }
+    },
+    {
+      "id": "google",
+      "name": "谷歌",
+      "nameEn": "Google",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/google.json",
+      "theme": {
+        "name": "谷歌",
+        "dark": {
+          "surface": "#202124",
+          "text": "#e8eaed",
+          "accent": "#8ab4f8"
+        },
+        "light": {
+          "surface": "#f8f9fa",
+          "text": "#202124",
+          "accent": "#4285f4"
+        }
+      }
+    },
+    {
+      "id": "hermes",
+      "name": "爱马仕",
+      "nameEn": "Hermès",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/hermes.json",
+      "theme": {
+        "name": "爱马仕",
+        "dark": {
+          "surface": "#1c1613",
+          "text": "#f3ece7",
+          "accent": "#ff8b47"
+        },
+        "light": {
+          "surface": "#fcf6f2",
+          "text": "#261912",
+          "accent": "#f37021"
+        }
+      }
+    },
+    {
+      "id": "huawei",
+      "name": "华为",
+      "nameEn": "Huawei",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/huawei.json",
+      "theme": {
+        "name": "华为",
+        "dark": {
+          "surface": "#1b1416",
+          "text": "#f2e8ea",
+          "accent": "#f03e5a"
+        },
+        "light": {
+          "surface": "#fbf5f6",
+          "text": "#241417",
+          "accent": "#cf0a2c"
+        }
+      }
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "nameEn": "Hugging Face",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "yellow",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/huggingface.json",
+      "theme": {
+        "name": "Hugging Face",
+        "dark": {
+          "surface": "#1c1912",
+          "text": "#f4f0e4",
+          "accent": "#fbbf24"
+        },
+        "light": {
+          "surface": "#fcfaf2",
+          "text": "#262112",
+          "accent": "#eab308"
+        }
+      }
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "nameEn": "Instagram",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "pink",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/instagram.json",
+      "theme": {
+        "name": "Instagram",
+        "dark": {
+          "surface": "#161317",
+          "text": "#f3e9ee",
+          "accent": "#f0569c"
+        },
+        "light": {
+          "surface": "#fcf6f8",
+          "text": "#26161d",
+          "accent": "#d62976"
+        }
+      }
+    },
+    {
+      "id": "iqiyi",
+      "name": "爱奇艺",
+      "nameEn": "iQIYI",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/iqiyi.json",
+      "theme": {
+        "name": "爱奇艺",
+        "dark": {
+          "surface": "#141c16",
+          "text": "#e7f2e8",
+          "accent": "#28d431"
+        },
+        "light": {
+          "surface": "#f3faf4",
+          "text": "#142116",
+          "accent": "#00be06"
+        }
+      }
+    },
+    {
+      "id": "jd",
+      "name": "京东",
+      "nameEn": "JD",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/jd.json",
+      "theme": {
+        "name": "京东",
+        "dark": {
+          "surface": "#1a1414",
+          "text": "#f2e8e8",
+          "accent": "#f24d44"
+        },
+        "light": {
+          "surface": "#fbf5f5",
+          "text": "#241514",
+          "accent": "#e1251b"
+        }
+      }
+    },
+    {
+      "id": "jetbrains",
+      "name": "JetBrains",
+      "nameEn": "JetBrains",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "pink",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/jetbrains.json",
+      "theme": {
+        "name": "JetBrains",
+        "dark": {
+          "surface": "#1c161a",
+          "text": "#f2e9ee",
+          "accent": "#ff5ca3"
+        },
+        "light": {
+          "surface": "#fcf4f8",
+          "text": "#24151e",
+          "accent": "#ff318c"
+        }
+      }
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "nameEn": "Kimi",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/kimi.json",
+      "theme": {
+        "name": "Kimi",
+        "dark": {
+          "surface": "#141822",
+          "text": "#e9eef8",
+          "accent": "#60a5fa"
+        },
+        "light": {
+          "surface": "#f4f7fc",
+          "text": "#141b29",
+          "accent": "#3b82f6"
+        }
+      }
+    },
+    {
+      "id": "kuaishou",
+      "name": "快手",
+      "nameEn": "Kuaishou",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/kuaishou.json",
+      "theme": {
+        "name": "快手",
+        "dark": {
+          "surface": "#1c1413",
+          "text": "#f2e8e6",
+          "accent": "#ff5c38"
+        },
+        "light": {
+          "surface": "#fcf5f3",
+          "text": "#241614",
+          "accent": "#ff3b1d"
+        }
+      }
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "nameEn": "Kubernetes",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/kubernetes.json",
+      "theme": {
+        "name": "Kubernetes",
+        "dark": {
+          "surface": "#141924",
+          "text": "#e9eef8",
+          "accent": "#5e8ff0"
+        },
+        "light": {
+          "surface": "#f4f7fc",
+          "text": "#151d2b",
+          "accent": "#326ce5"
+        }
+      }
+    },
+    {
+      "id": "lamborghini",
+      "name": "兰博基尼",
+      "nameEn": "Lamborghini",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "yellow",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/lamborghini.json",
+      "theme": {
+        "name": "兰博基尼",
+        "dark": {
+          "surface": "#1a1813",
+          "text": "#f2efe5",
+          "accent": "#ebc542"
+        },
+        "light": {
+          "surface": "#fbf9f2",
+          "text": "#242012",
+          "accent": "#ddb321"
+        }
+      }
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "nameEn": "Linear",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/linear.json",
+      "theme": {
+        "name": "Linear",
+        "dark": {
+          "surface": "#151621",
+          "text": "#eaecf5",
+          "accent": "#7d88eb"
+        },
+        "light": {
+          "surface": "#f5f6fc",
+          "text": "#171826",
+          "accent": "#5e6ad2"
+        }
+      }
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "nameEn": "LinkedIn",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/linkedin.json",
+      "theme": {
+        "name": "LinkedIn",
+        "dark": {
+          "surface": "#1b1f23",
+          "text": "#e8ecf0",
+          "accent": "#52a3f5"
+        },
+        "light": {
+          "surface": "#f4f6f8",
+          "text": "#191f24",
+          "accent": "#0a66c2"
+        }
+      }
+    },
+    {
+      "id": "meituan",
+      "name": "美团",
+      "nameEn": "Meituan",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "yellow",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/meituan.json",
+      "theme": {
+        "name": "美团",
+        "dark": {
+          "surface": "#1c1913",
+          "text": "#f4f0e4",
+          "accent": "#ffd233"
+        },
+        "light": {
+          "surface": "#fcfaf2",
+          "text": "#262112",
+          "accent": "#ffc300"
+        }
+      }
+    },
+    {
+      "id": "microsoft",
+      "name": "微软",
+      "nameEn": "Microsoft",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/microsoft.json",
+      "theme": {
+        "name": "微软",
+        "dark": {
+          "surface": "#1b1e23",
+          "text": "#eef2f7",
+          "accent": "#4ca6f0"
+        },
+        "light": {
+          "surface": "#f3f6fa",
+          "text": "#1b1f24",
+          "accent": "#0078d4"
+        }
+      }
+    },
+    {
+      "id": "midjourney",
+      "name": "Midjourney",
+      "nameEn": "Midjourney",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/midjourney.json",
+      "theme": {
+        "name": "Midjourney",
+        "dark": {
+          "surface": "#121521",
+          "text": "#e9ecf6",
+          "accent": "#6b82db"
+        },
+        "light": {
+          "surface": "#f4f6fb",
+          "text": "#151929",
+          "accent": "#3e54ac"
+        }
+      }
+    },
+    {
+      "id": "minecraft",
+      "name": "我的世界",
+      "nameEn": "Minecraft",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/minecraft.json",
+      "theme": {
+        "name": "我的世界",
+        "dark": {
+          "surface": "#151b16",
+          "text": "#e9f2eb",
+          "accent": "#78cc90"
+        },
+        "light": {
+          "surface": "#f4faf5",
+          "text": "#152118",
+          "accent": "#62b47a"
+        }
+      }
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "nameEn": "Neovim",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/neovim.json",
+      "theme": {
+        "name": "Neovim",
+        "dark": {
+          "surface": "#141b16",
+          "text": "#e8f2ea",
+          "accent": "#72c45c"
+        },
+        "light": {
+          "surface": "#f4faf5",
+          "text": "#142117",
+          "accent": "#57a143"
+        }
+      }
+    },
+    {
+      "id": "netease-music",
+      "name": "网易云音乐",
+      "nameEn": "NetEase Cloud Music",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/netease-music.json",
+      "theme": {
+        "name": "网易云音乐",
+        "dark": {
+          "surface": "#1c1414",
+          "text": "#f2e7e6",
+          "accent": "#ec584f"
+        },
+        "light": {
+          "surface": "#fcf6f5",
+          "text": "#261615",
+          "accent": "#d43c33"
+        }
+      }
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "nameEn": "Netflix",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/netflix.json",
+      "theme": {
+        "name": "Netflix",
+        "dark": {
+          "surface": "#141414",
+          "text": "#f2ecec",
+          "accent": "#f53842"
+        },
+        "light": {
+          "surface": "#faf5f5",
+          "text": "#181212",
+          "accent": "#e50914"
+        }
+      }
+    },
+    {
+      "id": "nintendo",
+      "name": "任天堂",
+      "nameEn": "Nintendo",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/nintendo.json",
+      "theme": {
+        "name": "任天堂",
+        "dark": {
+          "surface": "#1a1414",
+          "text": "#f2e8e9",
+          "accent": "#ff3b4a"
+        },
+        "light": {
+          "surface": "#fbf5f5",
+          "text": "#241415",
+          "accent": "#e60012"
+        }
+      }
+    },
+    {
+      "id": "nio",
+      "name": "蔚来",
+      "nameEn": "NIO",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/nio.json",
+      "theme": {
+        "name": "蔚来",
+        "dark": {
+          "surface": "#111822",
+          "text": "#e7f0f5",
+          "accent": "#29c7e6"
+        },
+        "light": {
+          "surface": "#f2f8fb",
+          "text": "#131e24",
+          "accent": "#00a3c4"
+        }
+      }
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "nameEn": "Notion",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "neutral",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/notion.json",
+      "theme": {
+        "name": "Notion",
+        "dark": {
+          "surface": "#191919",
+          "text": "#e8e7e4",
+          "accent": "#a3a098"
+        },
+        "light": {
+          "surface": "#f7f6f3",
+          "text": "#2f2e2b",
+          "accent": "#5a574f"
+        }
+      }
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "nameEn": "NVIDIA",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/nvidia.json",
+      "theme": {
+        "name": "NVIDIA",
+        "dark": {
+          "surface": "#151a13",
+          "text": "#eaf2e5",
+          "accent": "#8cd60a"
+        },
+        "light": {
+          "surface": "#f5faf2",
+          "text": "#182113",
+          "accent": "#76b900"
+        }
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "nameEn": "Obsidian",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "purple",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/obsidian.json",
+      "theme": {
+        "name": "Obsidian",
+        "dark": {
+          "surface": "#181522",
+          "text": "#edeaf6",
+          "accent": "#9f6eff"
+        },
+        "light": {
+          "surface": "#f6f4fc",
+          "text": "#1c1729",
+          "accent": "#7c3aed"
+        }
+      }
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "nameEn": "OpenAI",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/openai.json",
+      "theme": {
+        "name": "OpenAI",
+        "dark": {
+          "surface": "#141d1a",
+          "text": "#e8f2ee",
+          "accent": "#2ac49c"
+        },
+        "light": {
+          "surface": "#f3f9f7",
+          "text": "#12201c",
+          "accent": "#10a37f"
+        }
+      }
+    },
+    {
+      "id": "paypal",
+      "name": "PayPal",
+      "nameEn": "PayPal",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/paypal.json",
+      "theme": {
+        "name": "PayPal",
+        "dark": {
+          "surface": "#141922",
+          "text": "#e8eff6",
+          "accent": "#3895d6"
+        },
+        "light": {
+          "surface": "#f3f7fb",
+          "text": "#141d29",
+          "accent": "#0070ba"
+        }
+      }
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "nameEn": "Perplexity",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/perplexity.json",
+      "theme": {
+        "name": "Perplexity",
+        "dark": {
+          "surface": "#151c1e",
+          "text": "#e8eff0",
+          "accent": "#3aa3b2"
+        },
+        "light": {
+          "surface": "#f3f8f9",
+          "text": "#131f21",
+          "accent": "#20808d"
+        }
+      }
+    },
+    {
+      "id": "pinduoduo",
+      "name": "拼多多",
+      "nameEn": "Pinduoduo",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/pinduoduo.json",
+      "theme": {
+        "name": "拼多多",
+        "dark": {
+          "surface": "#1a1414",
+          "text": "#f2e8e8",
+          "accent": "#f2544b"
+        },
+        "light": {
+          "surface": "#fbf5f5",
+          "text": "#241515",
+          "accent": "#e02e24"
+        }
+      }
+    },
+    {
+      "id": "playstation",
+      "name": "PlayStation",
+      "nameEn": "PlayStation",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/playstation.json",
+      "theme": {
+        "name": "PlayStation",
+        "dark": {
+          "surface": "#131824",
+          "text": "#e8eef8",
+          "accent": "#3b96eb"
+        },
+        "light": {
+          "surface": "#f3f7fc",
+          "text": "#141b29",
+          "accent": "#0070d1"
+        }
+      }
+    },
+    {
+      "id": "porsche",
+      "name": "保时捷",
+      "nameEn": "Porsche",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/porsche.json",
+      "theme": {
+        "name": "保时捷",
+        "dark": {
+          "surface": "#191415",
+          "text": "#f1e9ea",
+          "accent": "#f03c52"
+        },
+        "light": {
+          "surface": "#fbf5f6",
+          "text": "#211517",
+          "accent": "#d5001c"
+        }
+      }
+    },
+    {
+      "id": "qq",
+      "name": "QQ",
+      "nameEn": "QQ",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/qq.json",
+      "theme": {
+        "name": "QQ",
+        "dark": {
+          "surface": "#141b24",
+          "text": "#e8f1f8",
+          "accent": "#2cc2fa"
+        },
+        "light": {
+          "surface": "#f3f8fc",
+          "text": "#121c26",
+          "accent": "#12b7f5"
+        }
+      }
+    },
+    {
+      "id": "qq-music",
+      "name": "QQ音乐",
+      "nameEn": "QQ Music",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/qq-music.json",
+      "theme": {
+        "name": "QQ音乐",
+        "dark": {
+          "surface": "#141d18",
+          "text": "#e8f3ec",
+          "accent": "#3dd68c"
+        },
+        "light": {
+          "surface": "#f3faf6",
+          "text": "#14221a",
+          "accent": "#31c27c"
+        }
+      }
+    },
+    {
+      "id": "qwen",
+      "name": "通义千问",
+      "nameEn": "Qwen",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "purple",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/qwen.json",
+      "theme": {
+        "name": "通义千问",
+        "dark": {
+          "surface": "#181524",
+          "text": "#eeeaf8",
+          "accent": "#9c78ff"
+        },
+        "light": {
+          "surface": "#f6f4fc",
+          "text": "#1c182b",
+          "accent": "#7c4dff"
+        }
+      }
+    },
+    {
+      "id": "raycast",
+      "name": "Raycast",
+      "nameEn": "Raycast",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/raycast.json",
+      "theme": {
+        "name": "Raycast",
+        "dark": {
+          "surface": "#191516",
+          "text": "#f2eaea",
+          "accent": "#ff7a7a"
+        },
+        "light": {
+          "surface": "#fcf5f5",
+          "text": "#261616",
+          "accent": "#ff6363"
+        }
+      }
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "nameEn": "Reddit",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/reddit.json",
+      "theme": {
+        "name": "Reddit",
+        "dark": {
+          "surface": "#0b1416",
+          "text": "#e6eef0",
+          "accent": "#ff6633"
+        },
+        "light": {
+          "surface": "#f8f9fa",
+          "text": "#1a1a1b",
+          "accent": "#ff4500"
+        }
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "nameEn": "Rust",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/rust.json",
+      "theme": {
+        "name": "Rust",
+        "dark": {
+          "surface": "#1c1613",
+          "text": "#f2ebe7",
+          "accent": "#dea584"
+        },
+        "light": {
+          "surface": "#faf6f4",
+          "text": "#261a14",
+          "accent": "#b7410e"
+        }
+      }
+    },
+    {
+      "id": "samsung",
+      "name": "三星",
+      "nameEn": "Samsung",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/samsung.json",
+      "theme": {
+        "name": "三星",
+        "dark": {
+          "surface": "#141724",
+          "text": "#e8ecf5",
+          "accent": "#6b85f5"
+        },
+        "light": {
+          "surface": "#f4f6fb",
+          "text": "#13182b",
+          "accent": "#1428a0"
+        }
+      }
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "nameEn": "Slack",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "purple",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/slack.json",
+      "theme": {
+        "name": "Slack",
+        "dark": {
+          "surface": "#1a141c",
+          "text": "#f0e8f2",
+          "accent": "#b565c2"
+        },
+        "light": {
+          "surface": "#f9f5fa",
+          "text": "#241426",
+          "accent": "#611f69"
+        }
+      }
+    },
+    {
+      "id": "sony",
+      "name": "索尼",
+      "nameEn": "Sony",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "neutral",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/sony.json",
+      "theme": {
+        "name": "索尼",
+        "dark": {
+          "surface": "#14161a",
+          "text": "#eceef2",
+          "accent": "#9aa5b4"
+        },
+        "light": {
+          "surface": "#f4f5f7",
+          "text": "#181b20",
+          "accent": "#3e4652"
+        }
+      }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "nameEn": "Spotify",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/spotify.json",
+      "theme": {
+        "name": "Spotify",
+        "dark": {
+          "surface": "#121212",
+          "text": "#eef2ef",
+          "accent": "#1ed760"
+        },
+        "light": {
+          "surface": "#f3f8f5",
+          "text": "#121814",
+          "accent": "#1db954"
+        }
+      }
+    },
+    {
+      "id": "starbucks",
+      "name": "星巴克",
+      "nameEn": "Starbucks",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/starbucks.json",
+      "theme": {
+        "name": "星巴克",
+        "dark": {
+          "surface": "#131b18",
+          "text": "#e7f1ed",
+          "accent": "#29a87a"
+        },
+        "light": {
+          "surface": "#f3f9f6",
+          "text": "#13211b",
+          "accent": "#00704a"
+        }
+      }
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "nameEn": "Steam",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/steam.json",
+      "theme": {
+        "name": "Steam",
+        "dark": {
+          "surface": "#1b2838",
+          "text": "#c7d5e0",
+          "accent": "#66c0f4"
+        },
+        "light": {
+          "surface": "#f3f7fb",
+          "text": "#1b2838",
+          "accent": "#2a75b8"
+        }
+      }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "nameEn": "Stripe",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/stripe.json",
+      "theme": {
+        "name": "Stripe",
+        "dark": {
+          "surface": "#151524",
+          "text": "#eaeaf8",
+          "accent": "#857eff"
+        },
+        "light": {
+          "surface": "#f5f5fc",
+          "text": "#171629",
+          "accent": "#635bff"
+        }
+      }
+    },
+    {
+      "id": "taobao",
+      "name": "淘宝",
+      "nameEn": "Taobao",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/taobao.json",
+      "theme": {
+        "name": "淘宝",
+        "dark": {
+          "surface": "#1c1613",
+          "text": "#f3ece7",
+          "accent": "#ff7233"
+        },
+        "light": {
+          "surface": "#fdf5ee",
+          "text": "#261810",
+          "accent": "#ff5000"
+        }
+      }
+    },
+    {
+      "id": "telegram",
+      "name": "Telegram",
+      "nameEn": "Telegram",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/telegram.json",
+      "theme": {
+        "name": "Telegram",
+        "dark": {
+          "surface": "#17212b",
+          "text": "#f5f7f9",
+          "accent": "#3db5f4"
+        },
+        "light": {
+          "surface": "#f4f8fb",
+          "text": "#17212b",
+          "accent": "#2aabee"
+        }
+      }
+    },
+    {
+      "id": "tesla",
+      "name": "特斯拉",
+      "nameEn": "Tesla",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/tesla.json",
+      "theme": {
+        "name": "特斯拉",
+        "dark": {
+          "surface": "#181a1f",
+          "text": "#f0f1f4",
+          "accent": "#f0444d"
+        },
+        "light": {
+          "surface": "#f1f3f6",
+          "text": "#1a1d22",
+          "accent": "#e31937"
+        }
+      }
+    },
+    {
+      "id": "tiffany",
+      "name": "蒂芙尼",
+      "nameEn": "Tiffany",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "teal",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/tiffany.json",
+      "theme": {
+        "name": "蒂芙尼",
+        "dark": {
+          "surface": "#131c1c",
+          "text": "#e7f2f2",
+          "accent": "#2ad4cf"
+        },
+        "light": {
+          "surface": "#f2fafa",
+          "text": "#132121",
+          "accent": "#0abab5"
+        }
+      }
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "nameEn": "Twitch",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "purple",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/twitch.json",
+      "theme": {
+        "name": "Twitch",
+        "dark": {
+          "surface": "#181622",
+          "text": "#efebf7",
+          "accent": "#a970ff"
+        },
+        "light": {
+          "surface": "#f7f4fc",
+          "text": "#181424",
+          "accent": "#9146ff"
+        }
+      }
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "nameEn": "Ubuntu",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/ubuntu.json",
+      "theme": {
+        "name": "Ubuntu",
+        "dark": {
+          "surface": "#2c001e",
+          "text": "#f4eaf1",
+          "accent": "#f06c3e"
+        },
+        "light": {
+          "surface": "#faf5f3",
+          "text": "#2c1610",
+          "accent": "#e95420"
+        }
+      }
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "nameEn": "Vercel",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "neutral",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/vercel.json",
+      "theme": {
+        "name": "Vercel",
+        "dark": {
+          "surface": "#111111",
+          "text": "#ededed",
+          "accent": "#a1a1aa"
+        },
+        "light": {
+          "surface": "#f8f9fa",
+          "text": "#111111",
+          "accent": "#3f3f46"
+        }
+      }
+    },
+    {
+      "id": "vim",
+      "name": "Vim",
+      "nameEn": "Vim",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/vim.json",
+      "theme": {
+        "name": "Vim",
+        "dark": {
+          "surface": "#131a15",
+          "text": "#e7f1ea",
+          "accent": "#2ec45c"
+        },
+        "light": {
+          "surface": "#f3faf5",
+          "text": "#132117",
+          "accent": "#019733"
+        }
+      }
+    },
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "nameEn": "VS Code",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/vscode.json",
+      "theme": {
+        "name": "VS Code",
+        "dark": {
+          "surface": "#1e1e1e",
+          "text": "#d4d4d4",
+          "accent": "#3794ff"
+        },
+        "light": {
+          "surface": "#f3f7fb",
+          "text": "#161d24",
+          "accent": "#007acc"
+        }
+      }
+    },
+    {
+      "id": "wechat",
+      "name": "微信",
+      "nameEn": "WeChat",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/wechat.json",
+      "theme": {
+        "name": "微信",
+        "dark": {
+          "surface": "#191919",
+          "text": "#e8eae8",
+          "accent": "#2aae67"
+        },
+        "light": {
+          "surface": "#f5f7f5",
+          "text": "#191919",
+          "accent": "#07c160"
+        }
+      }
+    },
+    {
+      "id": "weibo",
+      "name": "微博",
+      "nameEn": "Weibo",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/weibo.json",
+      "theme": {
+        "name": "微博",
+        "dark": {
+          "surface": "#1c1617",
+          "text": "#f2e8e9",
+          "accent": "#ff5252"
+        },
+        "light": {
+          "surface": "#faf6f6",
+          "text": "#261819",
+          "accent": "#e6162d"
+        }
+      }
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "nameEn": "WhatsApp",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/whatsapp.json",
+      "theme": {
+        "name": "WhatsApp",
+        "dark": {
+          "surface": "#111b21",
+          "text": "#e9edef",
+          "accent": "#25d366"
+        },
+        "light": {
+          "surface": "#f3f7f4",
+          "text": "#111b21",
+          "accent": "#25d366"
+        }
+      }
+    },
+    {
+      "id": "wps",
+      "name": "WPS Office",
+      "nameEn": "WPS Office",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/wps.json",
+      "theme": {
+        "name": "WPS Office",
+        "dark": {
+          "surface": "#1c1613",
+          "text": "#f2eae6",
+          "accent": "#f26530"
+        },
+        "light": {
+          "surface": "#fcf6f4",
+          "text": "#261813",
+          "accent": "#d83b01"
+        }
+      }
+    },
+    {
+      "id": "x-twitter",
+      "name": "X",
+      "nameEn": "X",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/x-twitter.json",
+      "theme": {
+        "name": "X",
+        "dark": {
+          "surface": "#15202b",
+          "text": "#f7f9f9",
+          "accent": "#1d9bf0"
+        },
+        "light": {
+          "surface": "#f7f9f9",
+          "text": "#0f1419",
+          "accent": "#1d9bf0"
+        }
+      }
+    },
+    {
+      "id": "xbox",
+      "name": "Xbox",
+      "nameEn": "Xbox",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "green",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/xbox.json",
+      "theme": {
+        "name": "Xbox",
+        "dark": {
+          "surface": "#131b13",
+          "text": "#e7f2e7",
+          "accent": "#36a836"
+        },
+        "light": {
+          "surface": "#f3faf3",
+          "text": "#132113",
+          "accent": "#107c10"
+        }
+      }
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "nameEn": "Xiaohongshu",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/xiaohongshu.json",
+      "theme": {
+        "name": "小红书",
+        "dark": {
+          "surface": "#1a1416",
+          "text": "#f4e8ea",
+          "accent": "#ff4d67"
+        },
+        "light": {
+          "surface": "#fcf6f7",
+          "text": "#29171a",
+          "accent": "#ff2442"
+        }
+      }
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米",
+      "nameEn": "Xiaomi",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "orange",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/xiaomi.json",
+      "theme": {
+        "name": "小米",
+        "dark": {
+          "surface": "#1c1713",
+          "text": "#f4ece4",
+          "accent": "#ff8533"
+        },
+        "light": {
+          "surface": "#fcf7f2",
+          "text": "#261b12",
+          "accent": "#ff6900"
+        }
+      }
+    },
+    {
+      "id": "youku",
+      "name": "优酷",
+      "nameEn": "Youku",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/youku.json",
+      "theme": {
+        "name": "优酷",
+        "dark": {
+          "surface": "#141a22",
+          "text": "#e8eff7",
+          "accent": "#38aeff"
+        },
+        "light": {
+          "surface": "#f3f8fc",
+          "text": "#141d26",
+          "accent": "#0d9bff"
+        }
+      }
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "nameEn": "YouTube",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "red",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/youtube.json",
+      "theme": {
+        "name": "YouTube",
+        "dark": {
+          "surface": "#0f0f0f",
+          "text": "#f1f1f1",
+          "accent": "#ff3d3d"
+        },
+        "light": {
+          "surface": "#faf7f7",
+          "text": "#0f0f0f",
+          "accent": "#ff0000"
+        }
+      }
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎",
+      "nameEn": "Zhihu",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/zhihu.json",
+      "theme": {
+        "name": "知乎",
+        "dark": {
+          "surface": "#141a24",
+          "text": "#e8eef7",
+          "accent": "#3c8cff"
+        },
+        "light": {
+          "surface": "#f4f7fc",
+          "text": "#121b2b",
+          "accent": "#0066ff"
+        }
+      }
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "nameEn": "Zoom",
+      "author": "Pinshuo-org",
+      "license": "Apache-2.0",
+      "hue": "blue",
+      "file": "https://rime-themes.hagicode.com/pinshuo/themes/zoom.json",
+      "theme": {
+        "name": "Zoom",
+        "dark": {
+          "surface": "#141924",
+          "text": "#e8eff8",
+          "accent": "#59a3ff"
+        },
+        "light": {
+          "surface": "#f3f8fc",
+          "text": "#141d29",
+          "accent": "#2d8cff"
+        }
+      }
+    }
+  ]
+}

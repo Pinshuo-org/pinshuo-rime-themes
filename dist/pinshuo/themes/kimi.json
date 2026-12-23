@@ -1,0 +1,5 @@
+{
+  "name": "Kimi",
+  "dark": { "surface": "#141822", "text": "#e9eef8", "accent": "#60a5fa" },
+  "light": { "surface": "#f4f7fc", "text": "#141b29", "accent": "#3b82f6" }
+}

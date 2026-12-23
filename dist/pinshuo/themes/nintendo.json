@@ -1,0 +1,5 @@
+{
+  "name": "任天堂",
+  "dark": { "surface": "#1a1414", "text": "#f2e8e9", "accent": "#ff3b4a" },
+  "light": { "surface": "#fbf5f5", "text": "#241415", "accent": "#e60012" }
+}

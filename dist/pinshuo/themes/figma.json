@@ -1,0 +1,5 @@
+{
+  "name": "Figma",
+  "dark": { "surface": "#1b1822", "text": "#eeeaf5", "accent": "#b880ff" },
+  "light": { "surface": "#f7f4fc", "text": "#1e1826", "accent": "#a259ff" }
+}

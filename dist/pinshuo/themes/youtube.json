@@ -1,0 +1,5 @@
+{
+  "name": "YouTube",
+  "dark": { "surface": "#0f0f0f", "text": "#f1f1f1", "accent": "#ff3d3d" },
+  "light": { "surface": "#faf7f7", "text": "#0f0f0f", "accent": "#ff0000" }
+}

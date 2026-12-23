@@ -1,0 +1,5 @@
+{
+  "name": "飞书",
+  "dark": { "surface": "#131b1a", "text": "#e8f2f0", "accent": "#24d6c0" },
+  "light": { "surface": "#f2faf9", "text": "#13211f", "accent": "#00b8a3" }
+}

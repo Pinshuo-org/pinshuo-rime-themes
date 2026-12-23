@@ -1,0 +1,5 @@
+{
+  "name": "优酷",
+  "dark": { "surface": "#141a22", "text": "#e8eff7", "accent": "#38aeff" },
+  "light": { "surface": "#f3f8fc", "text": "#141d26", "accent": "#0d9bff" }
+}

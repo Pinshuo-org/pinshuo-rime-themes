@@ -1,0 +1,5 @@
+{
+  "name": "Hugging Face",
+  "dark": { "surface": "#1c1912", "text": "#f4f0e4", "accent": "#fbbf24" },
+  "light": { "surface": "#fcfaf2", "text": "#262112", "accent": "#eab308" }
+}

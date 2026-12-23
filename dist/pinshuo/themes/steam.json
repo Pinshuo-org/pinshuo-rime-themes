@@ -1,0 +1,5 @@
+{
+  "name": "Steam",
+  "dark": { "surface": "#1b2838", "text": "#c7d5e0", "accent": "#66c0f4" },
+  "light": { "surface": "#f3f7fb", "text": "#1b2838", "accent": "#2a75b8" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "小红书",
+  "dark": { "surface": "#1a1416", "text": "#f4e8ea", "accent": "#ff4d67" },
+  "light": { "surface": "#fcf6f7", "text": "#29171a", "accent": "#ff2442" }
+}

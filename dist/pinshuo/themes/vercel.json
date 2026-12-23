@@ -1,0 +1,5 @@
+{
+  "name": "Vercel",
+  "dark": { "surface": "#111111", "text": "#ededed", "accent": "#a1a1aa" },
+  "light": { "surface": "#f8f9fa", "text": "#111111", "accent": "#3f3f46" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "原神",
+  "dark": { "surface": "#191815", "text": "#f2eee5", "accent": "#d9b566" },
+  "light": { "surface": "#faf8f3", "text": "#242016", "accent": "#c59b43" }
+}

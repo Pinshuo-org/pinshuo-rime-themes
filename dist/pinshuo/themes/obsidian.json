@@ -1,0 +1,5 @@
+{
+  "name": "Obsidian",
+  "dark": { "surface": "#181522", "text": "#edeaf6", "accent": "#9f6eff" },
+  "light": { "surface": "#f6f4fc", "text": "#1c1729", "accent": "#7c3aed" }
+}

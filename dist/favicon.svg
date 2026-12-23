@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Pinshuo">
+  <ellipse cx="128" cy="112" rx="120" ry="94" fill="#F97316"/>
+  <path d="M128 18A120 94 0 0 0 128 206V150a38 38 0 0 0 0-76Z" fill="#0F766E"/>
+  <path d="M46 150L28 232L124 192Z" fill="#0F766E" stroke="#0F766E" stroke-width="12" stroke-linejoin="round"/>
+</svg>

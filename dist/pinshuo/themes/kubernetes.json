@@ -1,0 +1,5 @@
+{
+  "name": "Kubernetes",
+  "dark": { "surface": "#141924", "text": "#e9eef8", "accent": "#5e8ff0" },
+  "light": { "surface": "#f4f7fc", "text": "#151d2b", "accent": "#326ce5" }
+}

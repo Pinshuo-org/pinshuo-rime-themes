@@ -1,0 +1,5 @@
+{
+  "name": "快手",
+  "dark": { "surface": "#1c1413", "text": "#f2e8e6", "accent": "#ff5c38" },
+  "light": { "surface": "#fcf5f3", "text": "#241614", "accent": "#ff3b1d" }
+}

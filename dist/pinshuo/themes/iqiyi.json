@@ -1,0 +1,5 @@
+{
+  "name": "爱奇艺",
+  "dark": { "surface": "#141c16", "text": "#e7f2e8", "accent": "#28d431" },
+  "light": { "surface": "#f3faf4", "text": "#142116", "accent": "#00be06" }
+}

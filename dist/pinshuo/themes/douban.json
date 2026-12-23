@@ -1,0 +1,5 @@
+{
+  "name": "豆瓣",
+  "dark": { "surface": "#141c15", "text": "#e8f2e9", "accent": "#2ad146" },
+  "light": { "surface": "#f3faf4", "text": "#142216", "accent": "#00b51d" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "网易云音乐",
+  "dark": { "surface": "#1c1414", "text": "#f2e7e6", "accent": "#ec584f" },
+  "light": { "surface": "#fcf6f5", "text": "#261615", "accent": "#d43c33" }
+}

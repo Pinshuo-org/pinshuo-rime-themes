@@ -1,0 +1,5 @@
+{
+  "name": "Xbox",
+  "dark": { "surface": "#131b13", "text": "#e7f2e7", "accent": "#36a836" },
+  "light": { "surface": "#f3faf3", "text": "#132113", "accent": "#107c10" }
+}

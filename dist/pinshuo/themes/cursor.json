@@ -1,0 +1,5 @@
+{
+  "name": "Cursor",
+  "dark": { "surface": "#14181b", "text": "#e9eff2", "accent": "#2ecae8" },
+  "light": { "surface": "#f2f9fb", "text": "#131f24", "accent": "#00b4d8" }
+}

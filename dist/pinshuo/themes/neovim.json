@@ -1,0 +1,5 @@
+{
+  "name": "Neovim",
+  "dark": { "surface": "#141b16", "text": "#e8f2ea", "accent": "#72c45c" },
+  "light": { "surface": "#f4faf5", "text": "#142117", "accent": "#57a143" }
+}

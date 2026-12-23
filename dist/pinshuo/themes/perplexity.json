@@ -1,0 +1,5 @@
+{
+  "name": "Perplexity",
+  "dark": { "surface": "#151c1e", "text": "#e8eff0", "accent": "#3aa3b2" },
+  "light": { "surface": "#f3f8f9", "text": "#131f21", "accent": "#20808d" }
+}

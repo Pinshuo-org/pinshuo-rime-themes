@@ -1,0 +1,5 @@
+{
+  "name": "PayPal",
+  "dark": { "surface": "#141922", "text": "#e8eff6", "accent": "#3895d6" },
+  "light": { "surface": "#f3f7fb", "text": "#141d29", "accent": "#0070ba" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "JetBrains",
+  "dark": { "surface": "#1c161a", "text": "#f2e9ee", "accent": "#ff5ca3" },
+  "light": { "surface": "#fcf4f8", "text": "#24151e", "accent": "#ff318c" }
+}

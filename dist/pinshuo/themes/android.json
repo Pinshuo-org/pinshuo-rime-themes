@@ -1,0 +1,5 @@
+{
+  "name": "Android",
+  "dark": { "surface": "#131b16", "text": "#e7f2eb", "accent": "#4ee692" },
+  "light": { "surface": "#f2faf5", "text": "#132119", "accent": "#3ddc84" }
+}

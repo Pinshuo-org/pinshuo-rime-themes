@@ -1,0 +1,5 @@
+{
+  "name": "Discord",
+  "dark": { "surface": "#1e1f22", "text": "#dbdee1", "accent": "#7289da" },
+  "light": { "surface": "#f5f6fa", "text": "#1e1f22", "accent": "#5865f2" }
+}

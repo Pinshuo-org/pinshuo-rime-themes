@@ -1,0 +1,5 @@
+{
+  "name": "Notion",
+  "dark": { "surface": "#191919", "text": "#e8e7e4", "accent": "#a3a098" },
+  "light": { "surface": "#f7f6f3", "text": "#2f2e2b", "accent": "#5a574f" }
+}

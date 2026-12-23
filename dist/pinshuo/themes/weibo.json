@@ -1,0 +1,5 @@
+{
+  "name": "微博",
+  "dark": { "surface": "#1c1617", "text": "#f2e8e9", "accent": "#ff5252" },
+  "light": { "surface": "#faf6f6", "text": "#261819", "accent": "#e6162d" }
+}

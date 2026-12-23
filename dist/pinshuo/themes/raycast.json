@@ -1,0 +1,5 @@
+{
+  "name": "Raycast",
+  "dark": { "surface": "#191516", "text": "#f2eaea", "accent": "#ff7a7a" },
+  "light": { "surface": "#fcf5f5", "text": "#261616", "accent": "#ff6363" }
+}

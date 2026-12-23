@@ -1,0 +1,5 @@
+{
+  "name": "比亚迪",
+  "dark": { "surface": "#1a1414", "text": "#f1e9e9", "accent": "#f04630" },
+  "light": { "surface": "#fbf5f5", "text": "#221515", "accent": "#d81e06" }
+}

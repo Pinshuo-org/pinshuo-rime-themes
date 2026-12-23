@@ -1,0 +1,5 @@
+{
+  "name": "爱马仕",
+  "dark": { "surface": "#1c1613", "text": "#f3ece7", "accent": "#ff8b47" },
+  "light": { "surface": "#fcf6f2", "text": "#261912", "accent": "#f37021" }
+}

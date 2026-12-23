@@ -1,0 +1,5 @@
+{
+  "name": "Reddit",
+  "dark": { "surface": "#0b1416", "text": "#e6eef0", "accent": "#ff6633" },
+  "light": { "surface": "#f8f9fa", "text": "#1a1a1b", "accent": "#ff4500" }
+}

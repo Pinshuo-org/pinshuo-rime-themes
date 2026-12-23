@@ -1,0 +1,5 @@
+{
+  "name": "小米",
+  "dark": { "surface": "#1c1713", "text": "#f4ece4", "accent": "#ff8533" },
+  "light": { "surface": "#fcf7f2", "text": "#261b12", "accent": "#ff6900" }
+}

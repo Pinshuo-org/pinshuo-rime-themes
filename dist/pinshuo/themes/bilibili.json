@@ -1,0 +1,5 @@
+{
+  "name": "哔哩哔哩",
+  "dark": { "surface": "#1a1719", "text": "#f2e9ed", "accent": "#ff85a8" },
+  "light": { "surface": "#fdf6f8", "text": "#21181c", "accent": "#fb7299" }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "抖音",
+  "dark": { "surface": "#161823", "text": "#f1f1f5", "accent": "#ff3b60" },
+  "light": { "surface": "#f8f6f8", "text": "#161823", "accent": "#fe2c55" }
+}

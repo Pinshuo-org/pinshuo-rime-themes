@@ -1,0 +1,5 @@
+{
+  "name": "Slack",
+  "dark": { "surface": "#1a141c", "text": "#f0e8f2", "accent": "#b565c2" },
+  "light": { "surface": "#f9f5fa", "text": "#241426", "accent": "#611f69" }
+}

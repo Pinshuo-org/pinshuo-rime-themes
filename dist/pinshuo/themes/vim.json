@@ -1,0 +1,5 @@
+{
+  "name": "Vim",
+  "dark": { "surface": "#131a15", "text": "#e7f1ea", "accent": "#2ec45c" },
+  "light": { "surface": "#f3faf5", "text": "#132117", "accent": "#019733" }
+}

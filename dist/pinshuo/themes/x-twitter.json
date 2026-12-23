@@ -1,0 +1,5 @@
+{
+  "name": "X",
+  "dark": { "surface": "#15202b", "text": "#f7f9f9", "accent": "#1d9bf0" },
+  "light": { "surface": "#f7f9f9", "text": "#0f1419", "accent": "#1d9bf0" }
+}

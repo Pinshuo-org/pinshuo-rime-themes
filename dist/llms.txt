@@ -1,0 +1,23 @@
+# Pinshuo Rime Themes
+
+> Public Rime themes from Pinshuo: 100 candidate-window colour sets in light and dark pairs. Search by name, colour family or hex, then install on Windows, macOS or Linux.
+
+## Overview
+
+- [Pinshuo Rime Themes](https://rime-themes.hagicode.com/en-US/): Public Rime themes from Pinshuo: 100 candidate-window colour sets in light and dark pairs. Search by name, colour family or hex, then install on Windows, macOS or Linux.
+
+## Editor
+
+- [Pinshuo Rime theme editor](https://rime-themes.hagicode.com/editor/en-US/): Start from a catalog theme or one you saved, change its base colours and style presets, check the contrast, then download the files. Your themes stay in this browser and are never uploaded.
+
+## Optional
+
+- [de-DE](https://rime-themes.hagicode.com/de-DE/)
+- [es-ES](https://rime-themes.hagicode.com/es-ES/)
+- [fr-FR](https://rime-themes.hagicode.com/fr-FR/)
+- [ja-JP](https://rime-themes.hagicode.com/ja-JP/)
+- [ko-KR](https://rime-themes.hagicode.com/ko-KR/)
+- [pt-BR](https://rime-themes.hagicode.com/pt-BR/)
+- [ru-RU](https://rime-themes.hagicode.com/ru-RU/)
+- [zh-CN](https://rime-themes.hagicode.com/zh-CN/)
+- [zh-Hant](https://rime-themes.hagicode.com/zh-Hant/)
